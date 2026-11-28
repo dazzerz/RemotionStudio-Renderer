@@ -24,6 +24,11 @@ import {
   GOOGLE_RUST_FPS,
   GOOGLE_RUST_FRAMES,
 } from "./projects/motion-graphics/google-rust-battery/GoogleRustBatteryNews";
+import {
+  LongestTrainNews,
+  LONGEST_TRAIN_FPS,
+  LONGEST_TRAIN_FRAMES,
+} from "./projects/motion-graphics/longest-train-2026/LongestTrainNews";
 import { HelloWorld } from "./HelloWorld";
 import { Logo } from "./HelloWorld/Logo";
 import { Title } from "./HelloWorld/Title";
@@ -1485,6 +1490,14 @@ export const RemotionRoot: React.FC = () => {
           component={GoogleRustBatteryNews}
           durationInFrames={GOOGLE_RUST_FRAMES}
           fps={GOOGLE_RUST_FPS}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="LongestTrainNews"
+          component={LongestTrainNews}
+          durationInFrames={LONGEST_TRAIN_FRAMES}
+          fps={LONGEST_TRAIN_FPS}
           width={1080}
           height={1920}
         />
