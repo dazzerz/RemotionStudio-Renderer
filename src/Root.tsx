@@ -24,6 +24,11 @@ import {
   GOOGLE_RUST_FPS,
   GOOGLE_RUST_FRAMES,
 } from "./projects/motion-graphics/google-rust-battery/GoogleRustBatteryNews";
+import {
+  YuanchuAirBatteryNews,
+  YUANCHU_FPS,
+  YUANCHU_FRAMES,
+} from "./projects/motion-graphics/yuanchu-air-battery/YuanchuAirBatteryNews";
 import { HelloWorld } from "./HelloWorld";
 import { Logo } from "./HelloWorld/Logo";
 import { Title } from "./HelloWorld/Title";
@@ -1485,6 +1490,14 @@ export const RemotionRoot: React.FC = () => {
           component={GoogleRustBatteryNews}
           durationInFrames={GOOGLE_RUST_FRAMES}
           fps={GOOGLE_RUST_FPS}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="YuanchuAirBatteryNews"
+          component={YuanchuAirBatteryNews}
+          durationInFrames={YUANCHU_FRAMES}
+          fps={YUANCHU_FPS}
           width={1080}
           height={1920}
         />
