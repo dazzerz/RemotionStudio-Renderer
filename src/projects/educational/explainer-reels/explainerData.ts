@@ -1819,7 +1819,7 @@ export const FuelDumpExplainer: React.FC = () =>
 
 export const KURSITEGAK_CONFIG: ExplainerConfig = {
   id: "KursiTegakExplainer",
-  theme: "editorial_toon",
+  theme: "giant_center",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/kursi-tegak/vo_riko.mp3",
   bgmPath: "audio/bgm_ambient_bed.mp3",

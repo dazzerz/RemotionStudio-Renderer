@@ -62,7 +62,7 @@ export interface CtaBannerConfig {
 
 export interface ExplainerConfig {
   id: string;
-  theme?: "default" | "editorial_toon";
+  theme?: "default" | "editorial_toon" | "giant_center";
   channelBadge?: string;
   audioPath: string;
   bgmPath?: string;
@@ -591,6 +591,146 @@ const EditorialSubtitle: React.FC<{
   );
 };
 
+// Design A ("giant_center", preview only): the subtitle is the star.
+// 78px words (keyword 96px+) stacked 1-3 words per line in a band
+// across the middle third, over a dimmed image. Same spread-across-cue
+// word reveal as EditorialSubtitle, but each word pops (scale 0.7 ->
+// 1.15 -> 1.0) with a slight -2deg tilt. Lines are broken greedily by
+// estimated width so no line can overflow the 1080px frame; the word
+// gap stays a margin (never a text-node space inside the masked
+// inline-block, it collapses).
+const GIANT_MAX_LINE_WIDTH = 860;
+
+const giantWordWidth = (w: string, isKeyword: boolean): number => {
+  const size = isKeyword ? 96 : 78;
+  return w.length * 0.54 * size + 22;
+};
+
+const chunkGiantLines = (
+  words: string[],
+  target: string | undefined
+): string[][] => {
+  const lines: string[][] = [];
+  let cur: string[] = [];
+  let curW = 0;
+  for (const w of words) {
+    const clean = w.toLowerCase().replace(/[^a-z0-9]/g, "");
+    const isKw = target ? clean.includes(target) : false;
+    const ww = giantWordWidth(w, isKw);
+    if (cur.length > 0 && (cur.length >= 3 || curW + ww > GIANT_MAX_LINE_WIDTH)) {
+      lines.push(cur);
+      cur = [];
+      curW = 0;
+    }
+    cur.push(w);
+    curW += ww;
+  }
+  if (cur.length > 0) {
+    lines.push(cur);
+  }
+  // Balance: a lone word on the last line reads badly; pull one word
+  // down from the line above when it has words to spare.
+  for (let l = lines.length - 1; l > 0; l--) {
+    if (lines[l].length === 1 && lines[l - 1].length > 1) {
+      const moved = lines[l - 1].pop();
+      if (moved) {
+        lines[l].unshift(moved);
+      }
+    }
+  }
+  return lines;
+};
+
+const GiantCenterSubtitle: React.FC<{
+  cue: SubtitleCue;
+  durationFrames: number;
+}> = ({ cue, durationFrames }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const words = cue.text.split(" ");
+  const target = cue.highlightWord?.toLowerCase();
+  const lines = chunkGiantLines(words, target);
+  let globalIndex = 0;
+
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: 640,
+        bottom: 440,
+        left: 72,
+        right: 72,
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        justifyContent: "center",
+        pointerEvents: "none",
+      }}
+    >
+      {lines.map((line, li) => (
+        <div
+          key={li}
+          style={{
+            display: "flex",
+            justifyContent: "center",
+            fontFamily: "Inter, Montserrat, Arial, sans-serif",
+            fontSize: 78,
+            fontWeight: 900,
+            lineHeight: 1.15,
+            textAlign: "center",
+          }}
+        >
+          {line.map((w, wi) => {
+            const i = globalIndex++;
+            const startF = (i / words.length) * durationFrames * 0.9;
+            const reveal = spring({
+              frame: frame - startF,
+              fps,
+              config: { damping: 12, stiffness: 280 },
+            });
+            const clean = w.toLowerCase().replace(/[^a-z0-9]/g, "");
+            const isMatch = target ? clean.includes(target) : false;
+            const pop = interpolate(reveal, [0, 0.55, 1], [0.7, 1.15, 1], {
+              extrapolateLeft: "clamp",
+              extrapolateRight: "clamp",
+            });
+            return (
+              <span
+                key={i}
+                style={{
+                  display: "inline-block",
+                  overflow: "hidden",
+                  verticalAlign: "top",
+                  paddingBottom: "0.08em",
+                  marginBottom: "-0.08em",
+                  marginRight: wi < line.length - 1 ? "0.28em" : "0",
+                }}
+              >
+                <span
+                  style={{
+                    display: "inline-block",
+                    color: isMatch ? "#FFE600" : "#FFFFFF",
+                    fontSize: isMatch ? 96 : 78,
+                    WebkitTextStroke: isMatch ? "3px #000000" : undefined,
+                    textShadow:
+                      "0 5px 18px rgba(0,0,0,0.95), 0 2px 6px rgba(0,0,0,0.95)",
+                    opacity: reveal,
+                    translate: `0 ${interpolate(reveal, [0, 1], [110, 0])}%`,
+                    scale: String(pop),
+                    rotate: "-2deg",
+                  }}
+                >
+                  {w}
+                </span>
+              </span>
+            );
+          })}
+        </div>
+      ))}
+    </div>
+  );
+};
+
 const KineticSubtitle: React.FC<{ cue: SubtitleCue }> = ({ cue }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -740,6 +880,7 @@ export const Explainer3DReel: React.FC<{ config: ExplainerConfig }> = ({
 }) => {
   const { fps } = useVideoConfig();
   const isEditorial = config.theme === "editorial_toon";
+  const isGiant = config.theme === "giant_center";
 
   return (
     <AbsoluteFill style={{ backgroundColor: isEditorial ? "#F4F2EC" : "#090D16" }}>
@@ -757,6 +898,21 @@ export const Explainer3DReel: React.FC<{ config: ExplainerConfig }> = ({
           </Sequence>
         );
       })}
+
+      {/* Design A: dim the image so the giant centre text reads (image
+          ~40% brightness in the middle third, less at top/bottom). Sits
+          above the scenes but below the hook, subtitles, CTA and footer. */}
+      {isGiant ? (
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            background:
+              "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.6) 35%, rgba(0,0,0,0.6) 65%, rgba(0,0,0,0.35) 100%)",
+            pointerEvents: "none",
+          }}
+        />
+      ) : null}
 
       {isEditorial ? (
         <>
@@ -836,6 +992,13 @@ export const Explainer3DReel: React.FC<{ config: ExplainerConfig }> = ({
           return (
             <Sequence key={idx} from={from} durationInFrames={dur}>
               <EditorialSubtitle cue={cue} durationFrames={dur} />
+            </Sequence>
+          );
+        }
+        if (isGiant) {
+          return (
+            <Sequence key={idx} from={from} durationInFrames={dur}>
+              <GiantCenterSubtitle cue={cue} durationFrames={dur} />
             </Sequence>
           );
         }
