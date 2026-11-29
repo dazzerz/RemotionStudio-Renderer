@@ -62,7 +62,7 @@ export interface CtaBannerConfig {
 
 export interface ExplainerConfig {
   id: string;
-  theme?: "default" | "editorial_toon" | "giant_center";
+  theme?: "default" | "editorial_toon" | "giant_center" | "comic";
   channelBadge?: string;
   audioPath: string;
   bgmPath?: string;
@@ -249,10 +249,11 @@ const AnimatedDiagramLayer: React.FC<{
   );
 };
 
-const ScenePlate: React.FC<{ scene: ExplainerScene; durationFrames: number }> = ({
-  scene,
-  durationFrames,
-}) => {
+const ScenePlate: React.FC<{
+  scene: ExplainerScene;
+  durationFrames: number;
+  comic?: boolean;
+}> = ({ scene, durationFrames, comic }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -321,16 +322,23 @@ const ScenePlate: React.FC<{ scene: ExplainerScene; durationFrames: number }> = 
           }}
         />
       )}
-      {/* Subtle top & bottom gradient scrim so floating typography stays crisp */}
-      <div
-        style={{
-          position: "absolute",
-          inset: 0,
-          background:
-            "linear-gradient(180deg, rgba(0,0,0,0.58) 0%, rgba(0,0,0,0.05) 30%, rgba(0,0,0,0.05) 68%, rgba(0,0,0,0.72) 100%)",
-          pointerEvents: "none",
-        }}
-      />
+      {/* Design B ("comic"): NO scrim — the image stays at full
+          brightness, the whole point after Design A hid it. The comic
+          subtitle's 3px stroke + hard shadow carries readability. */}
+      {comic ? null : (
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            background:
+              "linear-gradient(180deg, rgba(0,0,0,0.58) 0%, rgba(0,0,0,0.05) 30%, rgba(0,0,0,0.05) 68%, rgba(0,0,0,0.72) 100%)",
+            pointerEvents: "none",
+          }}
+        />
+      )}
+      {comic ? (
+        <ComicSpeedLines accent={scene.callouts[0]?.accentColor ?? "#FFE600"} />
+      ) : null}
       {scene.callouts.map((c, idx) => (
         <CalloutLine key={idx} callout={c} />
       ))}
@@ -576,6 +584,215 @@ const EditorialSubtitle: React.FC<{
                 style={{
                   display: "inline-block",
                   color: isMatch ? "#FFE600" : "#FFFFFF",
+                  opacity: reveal,
+                  translate: `0 ${interpolate(reveal, [0, 1], [110, 0])}%`,
+                  scale: String(interpolate(reveal, [0, 1], [0.85, 1])),
+                }}
+              >
+                {w}
+              </span>
+            </span>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
+// Design B ("comic", preview only): the image stays the star — full
+// brightness, no scrim. The subtitle keeps the editorial 40-44px bottom
+// position but gets a comic treatment: 3px black stroke (layered
+// text-shadow), hard offset drop-shadow, and the keyword word sits on a
+// comic starburst in the scene's callout accent color. Speed lines at
+// scene changes live in ComicSpeedLines (rendered by ScenePlate).
+// The starburst is a burst SHAPE, not a box/card (AGENTS.md §7).
+const COMIC_FONT_SIZE = 42;
+
+// Starburst path in pixel space (elliptical when w != h). Outer points
+// at full radius, inner points at 0.72 — comic spikes, not a circle.
+const starburstPath = (w: number, h: number, points = 12): string => {
+  const cx = w / 2;
+  const cy = h / 2;
+  const rx = w / 2;
+  const ry = h / 2;
+  let d = "";
+  for (let i = 0; i < points * 2; i++) {
+    const f = i % 2 === 0 ? 1 : 0.72;
+    const a = (Math.PI * i) / points - Math.PI / 2;
+    const x = cx + rx * f * Math.cos(a);
+    const y = cy + ry * f * Math.sin(a);
+    d += (i === 0 ? "M" : "L") + x.toFixed(1) + " " + y.toFixed(1);
+  }
+  return d + "Z";
+};
+
+const ComicSpeedLines: React.FC<{ accent: string }> = ({ accent }) => {
+  const frame = useCurrentFrame();
+  if (frame > 12) {
+    return null;
+  }
+  const fade = interpolate(frame, [0, 10], [1, 0], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const out = interpolate(frame, [0, 10], [0, 70], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  // Thin diagonal streaks at the left/right edges, first ~10 frames of
+  // each scene only. Subtle: low opacity, 4px tall.
+  const lines: { top: string; side: "left" | "right"; rot: string; len: number }[] = [
+    { top: "27%", side: "left", rot: "-28deg", len: 170 },
+    { top: "43%", side: "left", rot: "-18deg", len: 220 },
+    { top: "59%", side: "left", rot: "-32deg", len: 150 },
+    { top: "29%", side: "right", rot: "24deg", len: 160 },
+    { top: "47%", side: "right", rot: "16deg", len: 210 },
+    { top: "63%", side: "right", rot: "30deg", len: 140 },
+  ];
+  return (
+    <div style={{ position: "absolute", inset: 0, pointerEvents: "none" }}>
+      {lines.map((l, i) => (
+        <div
+          key={i}
+          style={{
+            position: "absolute",
+            top: l.top,
+            left: l.side === "left" ? -30 : undefined,
+            right: l.side === "right" ? -30 : undefined,
+            width: l.len,
+            height: 4,
+            backgroundColor: accent,
+            opacity: 0.5 * fade,
+            rotate: l.rot,
+            translate: `${l.side === "left" ? -out : out}px 0`,
+          }}
+        />
+      ))}
+    </div>
+  );
+};
+
+const ComicSubtitle: React.FC<{
+  cue: SubtitleCue;
+  durationFrames: number;
+  accent: string;
+}> = ({ cue, durationFrames, accent }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const words = cue.text.split(" ");
+  const target = cue.highlightWord?.toLowerCase();
+
+  return (
+    <div
+      style={{
+        position: "absolute",
+        bottom: 245,
+        left: 72,
+        right: 72,
+        display: "flex",
+        justifyContent: "center",
+        pointerEvents: "none",
+      }}
+    >
+      <div
+        style={{
+          color: "#FFFFFF",
+          fontFamily: "Inter, Montserrat, Arial, sans-serif",
+          fontSize: COMIC_FONT_SIZE,
+          fontWeight: 900,
+          lineHeight: 1.28,
+          textAlign: "center",
+          // Comic stroke: 8-way 3px black outline + hard offset shadow.
+          textShadow:
+            "-3px -3px 0 #000000, 3px -3px 0 #000000, -3px 3px 0 #000000, 3px 3px 0 #000000, 0 -3px 0 #000000, 0 3px 0 #000000, -3px 0 0 #000000, 3px 0 0 #000000, 4px 4px 0 rgba(0,0,0,0.9)",
+        }}
+      >
+        {words.map((w, i) => {
+          // Same spread-across-cue reveal as EditorialSubtitle.
+          const startF = (i / words.length) * durationFrames * 0.9;
+          const reveal = spring({
+            frame: frame - startF,
+            fps,
+            config: { damping: 12, stiffness: 280 },
+          });
+          const clean = w.toLowerCase().replace(/[^a-z0-9]/g, "");
+          const isMatch = target ? clean.includes(target) : false;
+          if (isMatch) {
+            // Keyword on a starburst: burst sized to the word + padding,
+            // mask span padded so the burst is not clipped. Text is
+            // near-black on the accent burst (no stroke — the burst's
+            // own black outline carries the contrast).
+            const burstW = Math.round(w.length * 0.54 * COMIC_FONT_SIZE + 24);
+            return (
+              <span
+                key={i}
+                style={{
+                  display: "inline-block",
+                  overflow: "hidden",
+                  verticalAlign: "top",
+                  padding: "0.28em 0.22em",
+                  margin: "-0.28em 0 -0.28em 0.1em",
+                }}
+              >
+                <span
+                  style={{
+                    position: "relative",
+                    display: "inline-block",
+                    opacity: reveal,
+                    translate: `0 ${interpolate(reveal, [0, 1], [110, 0])}%`,
+                    scale: String(interpolate(reveal, [0, 1], [0.85, 1])),
+                  }}
+                >
+                  <svg
+                    width={burstW}
+                    height={76}
+                    viewBox={`0 0 ${burstW} 76`}
+                    style={{
+                      position: "absolute",
+                      left: "50%",
+                      top: "50%",
+                      translate: "-50% -50%",
+                      overflow: "visible",
+                    }}
+                  >
+                    <path
+                      d={starburstPath(burstW, 76)}
+                      fill={accent}
+                      stroke="#000000"
+                      strokeWidth={4}
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                  <span
+                    style={{
+                      position: "relative",
+                      display: "inline-block",
+                      color: "#111111",
+                      textShadow: "none",
+                    }}
+                  >
+                    {w}
+                  </span>
+                </span>
+              </span>
+            );
+          }
+          return (
+            <span
+              key={i}
+              style={{
+                display: "inline-block",
+                overflow: "hidden",
+                verticalAlign: "top",
+                paddingBottom: "0.08em",
+                marginBottom: "-0.08em",
+                // Word gap as margin, NOT a text space (see EditorialSubtitle).
+                marginRight: i < words.length - 1 ? "0.28em" : "0",
+              }}
+            >
+              <span
+                style={{
+                  display: "inline-block",
                   opacity: reveal,
                   translate: `0 ${interpolate(reveal, [0, 1], [110, 0])}%`,
                   scale: String(interpolate(reveal, [0, 1], [0.85, 1])),
@@ -881,6 +1098,7 @@ export const Explainer3DReel: React.FC<{ config: ExplainerConfig }> = ({
   const { fps } = useVideoConfig();
   const isEditorial = config.theme === "editorial_toon";
   const isGiant = config.theme === "giant_center";
+  const isComic = config.theme === "comic";
 
   return (
     <AbsoluteFill style={{ backgroundColor: isEditorial ? "#F4F2EC" : "#090D16" }}>
@@ -894,7 +1112,7 @@ export const Explainer3DReel: React.FC<{ config: ExplainerConfig }> = ({
         const dur = Math.max(1, Math.round((scene.endSec - scene.startSec) * fps));
         return (
           <Sequence key={idx} from={from} durationInFrames={dur}>
-            <ScenePlate scene={scene} durationFrames={dur} />
+            <ScenePlate scene={scene} durationFrames={dur} comic={isComic} />
           </Sequence>
         );
       })}
@@ -992,6 +1210,20 @@ export const Explainer3DReel: React.FC<{ config: ExplainerConfig }> = ({
           return (
             <Sequence key={idx} from={from} durationInFrames={dur}>
               <EditorialSubtitle cue={cue} durationFrames={dur} />
+            </Sequence>
+          );
+        }
+        if (isComic) {
+          // Accent from the scene active when the cue starts, so the
+          // starburst matches the scene's callout color.
+          const sceneAtCue =
+            config.scenes.find(
+              (s) => cue.startSec >= s.startSec && cue.startSec < s.endSec
+            ) ?? config.scenes[0];
+          const accent = sceneAtCue.callouts[0]?.accentColor ?? "#FFE600";
+          return (
+            <Sequence key={idx} from={from} durationInFrames={dur}>
+              <ComicSubtitle cue={cue} durationFrames={dur} accent={accent} />
             </Sequence>
           );
         }
