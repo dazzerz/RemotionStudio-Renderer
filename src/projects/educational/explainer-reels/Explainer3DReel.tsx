@@ -62,7 +62,7 @@ export interface CtaBannerConfig {
 
 export interface ExplainerConfig {
   id: string;
-  theme?: "default" | "editorial_toon" | "giant_center" | "comic";
+  theme?: "default" | "editorial_toon" | "giant_center" | "comic" | "clean_bright";
   channelBadge?: string;
   audioPath: string;
   bgmPath?: string;
@@ -253,7 +253,8 @@ const ScenePlate: React.FC<{
   scene: ExplainerScene;
   durationFrames: number;
   comic?: boolean;
-}> = ({ scene, durationFrames, comic }) => {
+  bright?: boolean;
+}> = ({ scene, durationFrames, comic, bright }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -322,10 +323,11 @@ const ScenePlate: React.FC<{
           }}
         />
       )}
-      {/* Design B ("comic"): NO scrim — the image stays at full
-          brightness, the whole point after Design A hid it. The comic
-          subtitle's 3px stroke + hard shadow carries readability. */}
-      {comic ? null : (
+      {/* Design B ("comic") and Clean B ("clean_bright"): NO scrim -
+          the image stays at full brightness, the whole point after
+          Design A hid it. The subtitle's 3px stroke + hard shadow
+          carries readability. */}
+      {comic || bright ? null : (
         <div
           style={{
             position: "absolute",
@@ -808,6 +810,92 @@ const ComicSubtitle: React.FC<{
   );
 };
 
+// Design B-clean ("clean_bright", preview only): Design B dibersihin,
+// komiknya dibuang. Subtitle polos 42px di bawah (bottom 245, sama
+// seperti comic/editorial) dengan stroke hitam 3px + hard drop-shadow,
+// kata kunci cuma warna #FFE600 polos, TANPA starburst, TANPA bentuk
+// apa pun di belakang kata, TANPA speed lines. Gambar tetap terang
+// penuh tanpa scrim (prop `bright` di ScenePlate). Reveal kata dan
+// aturan margin 0.28em sama seperti ComicSubtitle/EditorialSubtitle.
+const CLEAN_BRIGHT_FONT_SIZE = 42;
+
+const CleanBrightSubtitle: React.FC<{
+  cue: SubtitleCue;
+  durationFrames: number;
+}> = ({ cue, durationFrames }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const words = cue.text.split(" ");
+  const target = cue.highlightWord?.toLowerCase();
+
+  return (
+    <div
+      style={{
+        position: "absolute",
+        bottom: 245,
+        left: 72,
+        right: 72,
+        display: "flex",
+        justifyContent: "center",
+        pointerEvents: "none",
+      }}
+    >
+      <div
+        style={{
+          color: "#FFFFFF",
+          fontFamily: "Inter, Montserrat, Arial, sans-serif",
+          fontSize: CLEAN_BRIGHT_FONT_SIZE,
+          fontWeight: 900,
+          lineHeight: 1.28,
+          textAlign: "center",
+          // 8-way 3px black outline + hard offset shadow, same as comic.
+          textShadow:
+            "-3px -3px 0 #000000, 3px -3px 0 #000000, -3px 3px 0 #000000, 3px 3px 0 #000000, 0 -3px 0 #000000, 0 3px 0 #000000, -3px 0 0 #000000, 3px 0 0 #000000, 4px 4px 0 rgba(0,0,0,0.9)",
+        }}
+      >
+        {words.map((w, i) => {
+          // Same spread-across-cue reveal as EditorialSubtitle.
+          const startF = (i / words.length) * durationFrames * 0.9;
+          const reveal = spring({
+            frame: frame - startF,
+            fps,
+            config: { damping: 12, stiffness: 280 },
+          });
+          const clean = w.toLowerCase().replace(/[^a-z0-9]/g, "");
+          const isMatch = target ? clean.includes(target) : false;
+          return (
+            <span
+              key={i}
+              style={{
+                display: "inline-block",
+                overflow: "hidden",
+                verticalAlign: "top",
+                paddingBottom: "0.08em",
+                marginBottom: "-0.08em",
+                // Word gap as margin, NOT a text space (see EditorialSubtitle).
+                marginRight: i < words.length - 1 ? "0.28em" : "0",
+              }}
+            >
+              <span
+                style={{
+                  display: "inline-block",
+                  opacity: reveal,
+                  translate: `0 ${interpolate(reveal, [0, 1], [110, 0])}%`,
+                  scale: String(interpolate(reveal, [0, 1], [0.85, 1])),
+                  // Keyword: plain #FFE600 only, no shape behind it.
+                  color: isMatch ? "#FFE600" : undefined,
+                }}
+              >
+                {w}
+              </span>
+            </span>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
 // Design A ("giant_center", preview only): the subtitle is the star.
 // 78px words (keyword 96px+) stacked 1-3 words per line in a band
 // across the middle third, over a dimmed image. Same spread-across-cue
@@ -1099,6 +1187,7 @@ export const Explainer3DReel: React.FC<{ config: ExplainerConfig }> = ({
   const isEditorial = config.theme === "editorial_toon";
   const isGiant = config.theme === "giant_center";
   const isComic = config.theme === "comic";
+  const isClean = config.theme === "clean_bright";
 
   return (
     <AbsoluteFill style={{ backgroundColor: isEditorial ? "#F4F2EC" : "#090D16" }}>
@@ -1112,7 +1201,7 @@ export const Explainer3DReel: React.FC<{ config: ExplainerConfig }> = ({
         const dur = Math.max(1, Math.round((scene.endSec - scene.startSec) * fps));
         return (
           <Sequence key={idx} from={from} durationInFrames={dur}>
-            <ScenePlate scene={scene} durationFrames={dur} comic={isComic} />
+            <ScenePlate scene={scene} durationFrames={dur} comic={isComic} bright={isClean} />
           </Sequence>
         );
       })}
@@ -1224,6 +1313,13 @@ export const Explainer3DReel: React.FC<{ config: ExplainerConfig }> = ({
           return (
             <Sequence key={idx} from={from} durationInFrames={dur}>
               <ComicSubtitle cue={cue} durationFrames={dur} accent={accent} />
+            </Sequence>
+          );
+        }
+        if (isClean) {
+          return (
+            <Sequence key={idx} from={from} durationInFrames={dur}>
+              <CleanBrightSubtitle cue={cue} durationFrames={dur} />
             </Sequence>
           );
         }
