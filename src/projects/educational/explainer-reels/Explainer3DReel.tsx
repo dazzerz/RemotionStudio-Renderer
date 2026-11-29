@@ -1184,10 +1184,18 @@ export const Explainer3DReel: React.FC<{ config: ExplainerConfig }> = ({
   config,
 }) => {
   const { fps } = useVideoConfig();
-  const isEditorial = config.theme === "editorial_toon";
-  const isGiant = config.theme === "giant_center";
-  const isComic = config.theme === "comic";
-  const isClean = config.theme === "clean_bright";
+  // House standard (user-approved 29 Nov 2026): clean_bright is the default
+  // theme. A config with no theme field (or theme: "default") renders as
+  // clean_bright; an explicit theme still overrides. There was no
+  // destructuring default before — the flags below are the fallback site.
+  const theme =
+    config.theme === undefined || config.theme === "default"
+      ? "clean_bright"
+      : config.theme;
+  const isEditorial = theme === "editorial_toon";
+  const isGiant = theme === "giant_center";
+  const isComic = theme === "comic";
+  const isClean = theme === "clean_bright";
 
   return (
     <AbsoluteFill style={{ backgroundColor: isEditorial ? "#F4F2EC" : "#090D16" }}>
