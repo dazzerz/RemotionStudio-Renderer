@@ -29,6 +29,11 @@ import {
   LONGEST_TRAIN_FPS,
   LONGEST_TRAIN_FRAMES,
 } from "./projects/motion-graphics/longest-train-2026/LongestTrainNews";
+import {
+  SpaceDataCentersNews,
+  SPACE_DC_FPS,
+  SPACE_DC_FRAMES,
+} from "./projects/motion-graphics/space-data-centers-2026/SpaceDataCentersNews";
 import { HelloWorld } from "./HelloWorld";
 import { Logo } from "./HelloWorld/Logo";
 import { Title } from "./HelloWorld/Title";
@@ -1498,6 +1503,14 @@ export const RemotionRoot: React.FC = () => {
           component={LongestTrainNews}
           durationInFrames={LONGEST_TRAIN_FRAMES}
           fps={LONGEST_TRAIN_FPS}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="SpaceDataCentersNews"
+          component={SpaceDataCentersNews}
+          durationInFrames={SPACE_DC_FRAMES}
+          fps={SPACE_DC_FPS}
           width={1080}
           height={1920}
         />
