@@ -664,7 +664,6 @@ export const TrafficLightCycleExplainer: React.FC = () =>
 
 export const AIRCRAFT_TIRE_CONFIG: ExplainerConfig = {
   id: "AircraftTireExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/aircraft-tire/vo_riko.mp3",
   durationSec: 51.5,
@@ -748,7 +747,6 @@ export const TrainTrackGapExplainer: React.FC = () =>
 
 export const BLACK_BOX_UNDERWATER_CONFIG: ExplainerConfig = {
   id: "BlackBoxUnderwaterExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/black-box-underwater/vo_riko.mp3",
   durationSec: 50.2,
@@ -832,7 +830,6 @@ export const SubseaCableSharkExplainer: React.FC = () =>
 
 export const JENDELA_BULAT_CONFIG: ExplainerConfig = {
   id: "JendelaBulatExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/jendela-bulat/vo_riko.mp3",
   durationSec: 54.5,
@@ -875,7 +872,6 @@ export const JendelaBulatExplainer: React.FC = () =>
 
 export const SAYAP_MELENTUR_CONFIG: ExplainerConfig = {
   id: "SayapMelenturExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/sayap-melentur/vo_riko.mp3",
   durationSec: 50,
@@ -918,7 +914,6 @@ export const SayapMelenturExplainer: React.FC = () =>
 
 export const LAMPU_KABIN_CONFIG: ExplainerConfig = {
   id: "LampuKabinExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/lampu-kabin/vo_riko.mp3",
   durationSec: 49.5,
@@ -1090,7 +1085,6 @@ export const ModePesawatExplainer: React.FC = () =>
 
 export const LUBANG_JENDELA_CONFIG: ExplainerConfig = {
   id: "LubangJendelaExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/lubang-jendela/vo_riko.mp3",
   durationSec: 51.5,
@@ -1133,7 +1127,6 @@ export const LubangJendelaExplainer: React.FC = () =>
 
 export const CAT_PUTIH_CONFIG: ExplainerConfig = {
   id: "CatPutihExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/cat-putih/vo_riko.mp3",
   durationSec: 56.5,
@@ -1176,7 +1169,6 @@ export const CatPutihExplainer: React.FC = () =>
 
 export const TURBULENSI_CONFIG: ExplainerConfig = {
   id: "TurbulensiExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/turbulensi/vo_riko.mp3",
   durationSec: 55.0,
@@ -1219,7 +1211,6 @@ export const TurbulensiExplainer: React.FC = () =>
 
 export const KETINGGIAN_CONFIG: ExplainerConfig = {
   id: "KetinggianExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/ketinggian-35000/vo_riko.mp3",
   durationSec: 52.2,
@@ -1262,7 +1253,6 @@ export const KetinggianExplainer: React.FC = () =>
 
 export const BAHANBAKAR_CONFIG: ExplainerConfig = {
   id: "BahanBakarExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/bahan-bakar-di-sayap/vo_riko.mp3",
   bgmPath: "audio/bgm_ambient_bed.mp3",
@@ -1309,7 +1299,6 @@ export const BahanBakarExplainer: React.FC = () =>
 
 export const SUARAMESIN_CONFIG: ExplainerConfig = {
   id: "SuaraMesinExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/suara-mesin/vo_riko.mp3",
   durationSec: 57,
@@ -1362,7 +1351,6 @@ export const SuaraMesinExplainer: React.FC = () =>
 
 export const KAPALBAJA_CONFIG: ExplainerConfig = {
   id: "KapalBajaExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/kapal-baja/vo_riko.mp3",
   durationSec: 64.4,
@@ -1417,7 +1405,6 @@ export const KapalBajaExplainer: React.FC = () =>
 
 export const RELKERETA_CONFIG: ExplainerConfig = {
   id: "RelKeretaExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/rel-kereta/vo_riko.mp3",
   durationSec: 68,
@@ -1476,7 +1463,6 @@ export const RelKeretaExplainer: React.FC = () =>
 
 export const GEDUNG_CONFIG: ExplainerConfig = {
   id: "GedungExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/gedung/vo_riko.mp3",
   durationSec: 61.5,
@@ -1533,7 +1519,6 @@ export const GedungExplainer: React.FC = () =>
 
 export const JEMBATAN_CONFIG: ExplainerConfig = {
   id: "JembatanExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/jembatan/vo_riko.mp3",
   durationSec: 71.8,
@@ -1589,7 +1574,6 @@ export const JembatanExplainer: React.FC = () =>
 
 export const PETIR_CONFIG: ExplainerConfig = {
   id: "PetirExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/petir/vo_riko.mp3",
   durationSec: 54.4,
@@ -1641,7 +1625,6 @@ export const PetirExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: PETIR_CONFIG });
 export const MESINMATI_CONFIG: ExplainerConfig = {
   id: "MesinMatiExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/mesin-mati/vo_riko.mp3",
   durationSec: 72.9,
@@ -1700,7 +1683,6 @@ export const MesinMatiExplainer: React.FC = () =>
 
 export const MASKER_CONFIG: ExplainerConfig = {
   id: "MaskerOksigenRikoExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/masker-oksigen/vo_riko.mp3",
   bgmPath: "audio/bgm_ambient_bed.mp3",
@@ -1760,7 +1742,6 @@ export const MaskerOksigenRikoExplainer: React.FC = () =>
 
 export const FUELDUMP_CONFIG: ExplainerConfig = {
   id: "FuelDumpExplainer",
-  theme: "editorial_toon",
   channelBadge: "Cerita Teknik",
   audioPath: "audio/fuel-dump/vo_riko.mp3",
   bgmPath: "audio/bgm_ambient_bed.mp3",
