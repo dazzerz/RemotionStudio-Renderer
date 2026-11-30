@@ -2037,3 +2037,64 @@ export const CROSSWIND_CONFIG: ExplainerConfig = {
 
 export const PesawatMendaratMiringExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: CROSSWIND_CONFIG });
+
+export const WINGLET_CONFIG: ExplainerConfig = {
+  id: "WingletExplainer",
+  channelBadge: "Cerita Teknik",
+  audioPath: "audio/winglet/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 51.96,
+  hookLine1: "UJUNG SAYAP BENGKOK",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "KE ATAS?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: HAMBATAN TURUN 20 PERSEN!",
+  sourceText: "NASA Spinoff; Aviation Partners Boeing",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah merhatiin ujung sayap dari jendela?",
+    startSec: 45.88,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/winglet/scene1.jpg", startSec: 0, endSec: 4.52, panDirection: "in", callouts: [{ label: "Kok Bengkok ke Atas?", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/winglet/scene2.jpg", startSec: 4.52, endSec: 9.24, panDirection: "right", callouts: [{ label: "Tekanan Bawah Lebih Tinggi", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/winglet/scene3.jpg", startSec: 9.24, endSec: 18.64, panDirection: "in", callouts: [{ label: "Pusaran Besar di Belakang", labelX: 38, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/winglet/scene4.jpg", startSec: 18.64, endSec: 24.6, panDirection: "left", callouts: [{ label: "Induced Drag", labelX: 62, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/winglet/scene5.jpg", startSec: 24.6, endSec: 29.6, panDirection: "right", callouts: [{ label: "Pusaran Mengecil", labelX: 38, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/winglet/scene6.jpg", startSec: 29.6, endSec: 34.18, panDirection: "in", callouts: [{ label: "Hambatan Turun 20 Persen", labelX: 62, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/winglet/scene7.jpg", startSec: 34.18, endSec: 45.26, panDirection: "in", callouts: [{ label: "Hemat 100 Ribu Galon", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/winglet/scene8.jpg", startSec: 45.26, endSec: 51.96, panDirection: "left", callouts: [{ label: "Lo Pernah Merhatiin?", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 2.34, text: "Ujung sayap pesawat kok bengkok ke atas?", highlightWord: "bengkok ke atas" },
+    { startSec: 2.60, endSec: 4.52, text: "Itu bukan cacat, itu winglet.", highlightWord: "winglet" },
+    { startSec: 4.90, endSec: 6.34, text: "Sayap bikin pesawat terangkat", highlightWord: "terangkat" },
+    { startSec: 6.34, endSec: 8.88, text: "karena tekanan bawah lebih tinggi dari tekanan atas.", highlightWord: "tekanan atas" },
+    { startSec: 9.24, endSec: 12.46, text: "Di ujung sayap, udara bertekanan tinggi itu bocor ke atas.", highlightWord: "bocor ke atas" },
+    { startSec: 12.64, endSec: 15.52, text: "Dia muter jadi pusaran besar di belakang sayap.", highlightWord: "pusaran besar" },
+    { startSec: 15.76, endSec: 16.90, text: "Pusaran itu nyedot energi,", highlightWord: "nyedot energi" },
+    { startSec: 17.22, endSec: 18.64, text: "mesin jadi kerja lebih keras.", highlightWord: "kerja lebih keras" },
+    { startSec: 18.94, endSec: 20.44, text: "Namanya induced drag,", highlightWord: "induced drag" },
+    { startSec: 20.80, endSec: 22.20, text: "hambatan karena sayap itu sendiri.", highlightWord: "sayap itu sendiri" },
+    { startSec: 22.92, endSec: 24.60, text: "Winglet motong pusaran itu.", highlightWord: "motong pusaran" },
+    { startSec: 24.80, endSec: 26.34, text: "Sirip kecil ini belokin udara,", highlightWord: "belokin udara" },
+    { startSec: 26.60, endSec: 27.48, text: "pusarannya mengecil,", highlightWord: "mengecil" },
+    { startSec: 27.48, endSec: 29.60, text: "energinya balik jadi dorongan.", highlightWord: "dorongan" },
+    { startSec: 29.98, endSec: 31.80, text: "Uji NASA tahun 1977,", highlightWord: "NASA" },
+    { startSec: 32.60, endSec: 34.18, text: "hambatan turun 20 persen.", highlightWord: "20 persen" },
+    { startSec: 34.62, endSec: 35.84, text: "Winglet modern hemat BBM", highlightWord: "hemat BBM" },
+    { startSec: 35.98, endSec: 37.96, text: "4 sampai 6 persen tiap penerbangan.", highlightWord: "4 sampai 6 persen" },
+    { startSec: 38.22, endSec: 39.96, text: "Satu Boeing 737 hemat sekitar", highlightWord: "Boeing 737" },
+    { startSec: 39.96, endSec: 41.38, text: "100 ribu galon setahun.", highlightWord: "100 ribu galon" },
+    { startSec: 41.84, endSec: 42.94, text: "Kecil di satu pesawat,", highlightWord: "Kecil" },
+    { startSec: 43.20, endSec: 45.26, text: "raksasa kalau dikali ribuan pesawat.", highlightWord: "ribuan pesawat" },
+    { startSec: 45.88, endSec: 48.00, text: "Lo pernah merhatiin ujung sayap dari jendela pesawat?", highlightWord: "jendela pesawat" },
+    { startSec: 48.44, endSec: 49.10, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 49.68, endSec: 51.68, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const WingletExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: WINGLET_CONFIG });
