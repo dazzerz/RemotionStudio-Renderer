@@ -46,6 +46,11 @@ import {
   FPS as KUCING_OJOL_FPS,
   TOTAL_FRAMES as KUCING_OJOL_FRAMES,
 } from "./projects/character-animation/kucing-ojol-drama/scenes";
+import {
+  AnthropicIpoNews,
+  ANTHROPIC_FPS,
+  ANTHROPIC_FRAMES,
+} from "./projects/motion-graphics/anthropic-ipo/AnthropicIpoNews";
 import { NcekInvestPOV } from "./projects/motion-graphics/ncek-invest/NcekInvestPOV";
 import { GajiHabisPOV } from "./projects/motion-graphics/gaji-habis/GajiHabisPOV";
 import { TOTAL_FRAMES as GAJI_HABIS_FRAMES } from "./projects/motion-graphics/gaji-habis/scenes";
@@ -1292,6 +1297,17 @@ export const RemotionRoot: React.FC = () => {
           component={FuelDumpPart2Explainer}
           durationInFrames={2120}
           fps={30}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
+      <Folder name="Atlas">
+        <Composition
+          id="AnthropicIpoNews"
+          component={AnthropicIpoNews}
+          durationInFrames={ANTHROPIC_FRAMES}
+          fps={ANTHROPIC_FPS}
           width={1080}
           height={1920}
         />
