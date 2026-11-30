@@ -1976,3 +1976,65 @@ export const FUELDUMP2_CONFIG: ExplainerConfig = {
 
 export const FuelDumpPart2Explainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: FUELDUMP2_CONFIG });
+
+export const CROSSWIND_CONFIG: ExplainerConfig = {
+  id: "PesawatMendaratMiringExplainer",
+  channelBadge: "Cerita Teknik",
+  audioPath: "audio/pesawat-mendarat-miring/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 57.84,
+  hookLine1: "MENDARAT MIRING?",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "KOK BISA?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: MIRING ITU TEKNIK YANG DILATIH!",
+  sourceText: "FAA Airplane Flying Handbook; Airbus Safety First; Boeing",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah mendarat miring kayak gini?",
+    startSec: 49.62,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/pesawat-mendarat-miring/scene1.jpg", startSec: 0, endSec: 4.56, panDirection: "in", callouts: [{ label: "Mendarat Miring?", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pesawat-mendarat-miring/scene2.jpg", startSec: 4.56, endSec: 15.88, panDirection: "right", callouts: [{ label: "Crab: 10-20 Derajat", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pesawat-mendarat-miring/scene3.jpg", startSec: 15.88, endSec: 20.32, panDirection: "in", callouts: [{ label: "Ngeri dari Jendela", labelX: 38, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pesawat-mendarat-miring/scene4.jpg", startSec: 20.32, endSec: 24.86, panDirection: "left", callouts: [{ label: "De-Crab: Tendang Rudder", labelX: 62, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pesawat-mendarat-miring/scene5.jpg", startSec: 24.86, endSec: 30.76, panDirection: "right", callouts: [{ label: "Roda Upwind Duluan", labelX: 38, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pesawat-mendarat-miring/scene6.jpg", startSec: 30.76, endSec: 41.5, panDirection: "in", callouts: [{ label: "737: 33 Knot, A320: 38 Knot", labelX: 62, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pesawat-mendarat-miring/scene7.jpg", startSec: 41.5, endSec: 49, panDirection: "in", callouts: [{ label: "Naik Lagi, Coba Lagi", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pesawat-mendarat-miring/scene8.jpg", startSec: 49, endSec: 57.84, panDirection: "left", callouts: [{ label: "Miring Itu Terkendali", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0, endSec: 1.8, text: "Pesawat itu mendarat miring,", highlightWord: "mendarat miring" },
+    { startSec: 2.1, endSec: 4.56, text: "kok bisa? Bukan pilotnya salah belok,", highlightWord: "kok bisa?" },
+    { startSec: 4.92, endSec: 6.94, text: "Angin dari samping dorong pesawat,", highlightWord: "dari samping" },
+    { startSec: 7.18, endSec: 9.58, text: "Jadi hidungnya sengaja diarahkan melawan angin.", highlightWord: "melawan angin" },
+    { startSec: 9.88, endSec: 10.94, text: "Itu namanya crab,", highlightWord: "crab" },
+    { startSec: 11.32, endSec: 13.88, text: "Pesawat terbang miring 10 sampai 20 derajat,", highlightWord: "10 sampai 20 derajat" },
+    { startSec: 14.14, endSec: 15.88, text: "tapi jalurnya tetap lurus ke landasan.", highlightWord: "lurus ke landasan" },
+    { startSec: 16.54, endSec: 17.98, text: "Dari jendela kelihatan ngeri,", highlightWord: "ngeri" },
+    { startSec: 18.2, endSec: 20.32, text: "dari dalam kabin nyaris tidak terasa.", highlightWord: "tidak terasa" },
+    { startSec: 20.88, endSec: 22.36, text: "Di tiga detik terakhir,", highlightWord: "tiga detik terakhir" },
+    { startSec: 22.56, endSec: 24.86, text: "pilot tendang hidungnya lurus pakai rudder.", highlightWord: "rudder" },
+    { startSec: 25.46, endSec: 27.66, text: "Roda yang kena angin duluan mendarat pertama,", highlightWord: "mendarat pertama" },
+    { startSec: 28.02, endSec: 29.24, text: "baru roda satunya menyusul.", highlightWord: "menyusul" },
+    { startSec: 29.24, endSec: 30.76, text: "Ada batasnya,", highlightWord: "batasnya" },
+    { startSec: 31.1, endSec: 34.72, text: "Boeing 737 teruji sampai angin samping 33 knot,", highlightWord: "33 knot" },
+    { startSec: 35.16, endSec: 38.2, text: "Airbus A320 sampai 38 knot,", highlightWord: "38 knot" },
+    { startSec: 38.38, endSec: 40.04, text: "Kalau angin lebih kencang dari itu,", highlightWord: "lebih kencang" },
+    { startSec: 40.26, endSec: 41.5, text: "pilot tidak memaksa mendarat.", highlightWord: "tidak memaksa" },
+    { startSec: 41.9, endSec: 44.04, text: "Dia naik lagi dan coba dari arah lain.", highlightWord: "naik lagi" },
+    { startSec: 44.66, endSec: 46.94, text: "Jadi miring itu bukan pesawat kehilangan kendali,", highlightWord: "kehilangan kendali" },
+    { startSec: 47.22, endSec: 49, text: "itu pilot yang mengendalikan angin.", highlightWord: "mengendalikan angin" },
+    { startSec: 49.62, endSec: 50.94, text: "Pesawat itu mendarat miring,", highlightWord: "mendarat miring" },
+    { startSec: 51.28, endSec: 51.64, text: "kok bisa?", highlightWord: "kok bisa?" },
+    { startSec: 52.3, endSec: 53.12, text: "Ceritain di komentar,", highlightWord: "di komentar" },
+    { startSec: 53.6, endSec: 55.3, text: "lo pernah mendarat miring kayak gini?", highlightWord: "mendarat miring" },
+    { startSec: 55.58, endSec: 57.5, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const PesawatMendaratMiringExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: CROSSWIND_CONFIG });
