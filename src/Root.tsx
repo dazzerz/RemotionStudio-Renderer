@@ -46,6 +46,11 @@ import {
   FPS as KUCING_OJOL_FPS,
   TOTAL_FRAMES as KUCING_OJOL_FRAMES,
 } from "./projects/character-animation/kucing-ojol-drama/scenes";
+import {
+  NasaOhaloNews,
+  NASA_FPS,
+  NASA_FRAMES,
+} from "./projects/motion-graphics/nasa/NasaOhaloNews";
 import { NcekInvestPOV } from "./projects/motion-graphics/ncek-invest/NcekInvestPOV";
 import { GajiHabisPOV } from "./projects/motion-graphics/gaji-habis/GajiHabisPOV";
 import { TOTAL_FRAMES as GAJI_HABIS_FRAMES } from "./projects/motion-graphics/gaji-habis/scenes";
@@ -1310,6 +1315,17 @@ export const RemotionRoot: React.FC = () => {
           component={WingletExplainer}
           durationInFrames={1559}
           fps={30}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
+      <Folder name="Atlas">
+        <Composition
+          id="NasaOhaloNews"
+          component={NasaOhaloNews}
+          durationInFrames={NASA_FRAMES}
+          fps={NASA_FPS}
           width={1080}
           height={1920}
         />
