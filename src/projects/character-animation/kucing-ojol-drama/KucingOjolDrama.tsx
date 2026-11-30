@@ -298,7 +298,7 @@ const KineticSubtitleCue: React.FC<{
 
   const fadeOut = interpolate(
     frame,
-    [Math.max(1, durationFrames - 6), durationFrames],
+    [Math.max(1, durationFrames - 3), durationFrames],
     [1, 0],
     { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
   );
@@ -321,20 +321,20 @@ const KineticSubtitleCue: React.FC<{
     >
       {words.map((word, idx) => {
         const wordStart = Math.floor(
-          (idx / Math.max(1, words.length)) * durationFrames * 0.68
+          (idx / Math.max(1, words.length)) * durationFrames * 0.48
         );
         const localF = Math.max(0, frame - wordStart);
         const reveal = spring({
           frame: localF,
           fps,
-          config: { damping: 16, stiffness: 220 },
+          config: { damping: 16, stiffness: 240 },
         });
         const cleanWord = word.replace(/[.,!?]/g, "").toLowerCase();
         const isHighlighted =
           cleanWord.length > 0 && hlWords.indexOf(cleanWord) !== -1;
 
-        const yOffset = interpolate(reveal, [0, 1], [18, 0]);
-        const wordOpacity = interpolate(localF, [0, 4], [0, 1], {
+        const yOffset = interpolate(reveal, [0, 1], [16, 0]);
+        const wordOpacity = interpolate(localF, [0, 3], [0, 1], {
           extrapolateLeft: "clamp",
           extrapolateRight: "clamp",
         });
@@ -358,7 +358,7 @@ const KineticSubtitleCue: React.FC<{
                 fontWeight: 900,
                 lineHeight: 1.24,
                 color: isHighlighted ? cue.accentColor : "#FFFFFF",
-                WebkitTextStroke: "9px #000000",
+                WebkitTextStroke: "7px #000000",
                 paintOrder: "stroke fill",
                 textShadow: TEXT_SHADOW,
                 opacity: wordOpacity,
