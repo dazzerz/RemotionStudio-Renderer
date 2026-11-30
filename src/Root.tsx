@@ -41,6 +41,11 @@ import { VegaManagementShowcase } from "./projects/motion-graphics/vega-manageme
 import { VegaManagementDeckShowcase } from "./projects/motion-graphics/vega-management-showcase/VegaManagementDeckShowcase";
 import { JarvisConnectedDemo } from "./projects/motion-graphics/jarvis-launch/connected-demo/JarvisConnectedDemo";
 import { MysteryCharacterPreview } from "./projects/character-animation/mystery-investigation/MysteryCharacterPreview";
+import { KucingOjolDrama } from "./projects/character-animation/kucing-ojol-drama/KucingOjolDrama";
+import {
+  FPS as KUCING_OJOL_FPS,
+  TOTAL_FRAMES as KUCING_OJOL_FRAMES,
+} from "./projects/character-animation/kucing-ojol-drama/scenes";
 import { NcekInvestPOV } from "./projects/motion-graphics/ncek-invest/NcekInvestPOV";
 import { GajiHabisPOV } from "./projects/motion-graphics/gaji-habis/GajiHabisPOV";
 import { TOTAL_FRAMES as GAJI_HABIS_FRAMES } from "./projects/motion-graphics/gaji-habis/scenes";
@@ -515,6 +520,17 @@ export const RemotionRoot: React.FC = () => {
           component={MysteryCharacterPreview}
           durationInFrames={300}
           fps={30}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
+      <Folder name="CatDrama">
+        <Composition
+          id="KucingOjolDrama"
+          component={KucingOjolDrama}
+          durationInFrames={KUCING_OJOL_FRAMES}
+          fps={KUCING_OJOL_FPS}
           width={1080}
           height={1920}
         />
