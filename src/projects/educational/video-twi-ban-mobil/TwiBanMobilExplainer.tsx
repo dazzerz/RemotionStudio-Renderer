@@ -46,19 +46,14 @@ import {
 const SKY = "#BFD9E8";
 const SKY_TOP = "#8FBEDD";
 const SKY_HORIZON = "#F2EFE8";
-const GROUND = "#A8C69F";
-const ROAD = "#5A5E66";
-const SIDEWALK = "#C9C4B8";
-const TYRE = "#232323";
-const TYRE_TREAD = "#2E2E2E";
-const RIM = "#9AA0A6";
+const TYRE = "#3A3A3A";
+const TYRE_TREAD = "#404040";
+const RIM = "#B8BEC4";
 const WATER = "#3FA9F5";
 const AMBER = "#FFB300";
 const INK = "#101418";
-const CAR_BLUE = "#5A6B80";
 const TREE_GREEN = "#7FA86B";
 const TRUNK = "#8A6F4D";
-const HOUSE_CREAM = "#EFE7D8";
 const BOARD_BG = "#F2EFE8";
 
 const SHADOW = "0 4px 14px rgba(0,0,0,0.85)";
@@ -73,12 +68,9 @@ const HERO_YAW = Math.PI / 2;
 const TYRE_POS: [number, number, number] = [0, 1.11, -10];
 const TYRE_R = 0.85;
 const TYRE_TUBE = 0.26;
-const TYRE_OUTER = TYRE_R + TYRE_TUBE; // 1.11
 // Tonjolan TWI di sudut 120 derajat dari atas (jam 5): x +0.88, y -0.51
 // relatif pusat ban -> dunia [0.88, 0.60, -9.72] (muka dinding ban).
-const TWI_BUMP: [number, number, number] = [0.88, 0.6, -9.72];
 // Segitiga di dinding ban (S2): kiri-atas dinding ban.
-const TRIANGLE_POS: [number, number, number] = [-0.48, 1.62, -9.7];
 // Papan cutaway S4: berdiri di pinggir jalan kanan.
 const BOARD_POS: [number, number, number] = [3.4, 0, -14];
 const BOARD_YAW = -0.28;
@@ -309,6 +301,9 @@ const LightingRig: React.FC = () => {
       <ambientLight intensity={0.28} />
       <hemisphereLight args={["#DCEEFF", "#5A4E41", 0.55]} />
       <directionalLight position={[20, 30, 10]} intensity={1.45} color="#FFE3B3" />
+      {/* fill dari arah kamera (audit R1): muka ban (+Z) nyaris hitam tanpa ini —
+          matahari dari [20,30,10] hanya menyentuh muka depan ~0.27 */}
+      <directionalLight position={[0, 4, 20]} intensity={0.8} color="#FFF5E0" />
       <directionalLight
         position={[-20, 15, -25]}
         intensity={0.45}
@@ -350,12 +345,12 @@ const HeroTyre: React.FC<{
       {/* dinding ban depan (disc, sumbu Z) */}
       <mesh position={[0, 0, TYRE_TUBE - 0.01]} rotation={[Math.PI / 2, 0, 0]}>
         <cylinderGeometry args={[TYRE_R - 0.02, TYRE_R - 0.02, 0.06, 40]} />
-        <meshStandardMaterial color="#2A2A2A" roughness={0.9} />
+        <meshStandardMaterial color="#454545" roughness={0.9} />
       </mesh>
       {/* pelek */}
       <mesh position={[0, 0, TYRE_TUBE + 0.02]} rotation={[Math.PI / 2, 0, 0]}>
         <cylinderGeometry args={[0.48, 0.48, 0.08, 24]} />
-        <meshStandardMaterial color={RIM} roughness={0.35} metalness={0.55} />
+        <meshStandardMaterial color={RIM} roughness={0.5} metalness={0.15} />
       </mesh>
       {/* 5 jari pelek */}
       {[0, 1, 2, 3, 4].map((k) => {
@@ -367,7 +362,7 @@ const HeroTyre: React.FC<{
             rotation={[0, 0, a]}
           >
             <boxGeometry args={[0.42, 0.09, 0.05]} />
-            <meshStandardMaterial color="#6B7280" roughness={0.5} metalness={0.4} />
+            <meshStandardMaterial color="#8A919C" roughness={0.5} metalness={0.15} />
           </mesh>
         );
       })}
@@ -429,7 +424,7 @@ const Rain: React.FC<{
   frame: number;
   count?: number;
   opacity?: number;
-}> = ({ center, frame, count = 48, opacity = 0.85 }) => {
+}> = ({ center, frame, count = 48, opacity = 0.55 }) => {
   const strips = useMemo(() => {
     const rnd = seededRand(99);
     return Array.from({ length: count }, (_, i) => ({
@@ -486,6 +481,11 @@ const CutawayBoard: React.FC<{ frame: number; local: number }> = ({
         color={BOARD_BG}
         roughness={0.9}
       />
+      {/* bingkai papan (audit R1: muka papan krem polos tanpa definisi) */}
+      <InkBox position={[0, 4.34, 0.1]} size={[5.5, 0.1, 0.06]} color="#8A7D6B" />
+      <InkBox position={[0, 0.86, 0.1]} size={[5.5, 0.1, 0.06]} color="#8A7D6B" />
+      <InkBox position={[-2.74, 2.6, 0.1]} size={[0.1, 3.58, 0.06]} color="#8A7D6B" />
+      <InkBox position={[2.74, 2.6, 0.1]} size={[0.1, 3.58, 0.06]} color="#8A7D6B" />
       {/* ---- panel kiri: BAN BARU, alur dalam ---- */}
       <group position={[-1.35, 2.6, 0.12]}>
         {/* penampang ban: 5 blok tapak tinggi */}
@@ -586,13 +586,40 @@ interface GlbModels {
   car?: THREE.Group;
 }
 
-const normalizeHeight = (scene: THREE.Group, targetH: number): THREE.Group => {
+// ---------- GLB: terang-kan material rumah (audit R1 — aslinya sangat gelap:
+// Grey 0.087, DarkGrey 0.026 — rumah siang hari terlihat muram, melanggar
+// palet terang Profil B). Pola brightenHouse dari CintaTanpaKataExplainer.
+const brightenHouse = (scene: THREE.Group): void => {
+  const REMAP: Record<string, string> = {
+    Grey: "#A9B2BC",
+    DarkGrey: "#4A525E",
+    White: "#F2EFE8",
+    Brown: "#9A7B52",
+  };
+  scene.traverse((o: THREE.Object3D) => {
+    const m = o as THREE.Mesh;
+    if (!m.isMesh) return;
+    const mats = Array.isArray(m.material) ? m.material : [m.material];
+    mats.forEach((mat: THREE.Material) => {
+      const std = mat as THREE.MeshStandardMaterial;
+      if (std && std.name && REMAP[std.name]) std.color.set(REMAP[std.name]);
+      if (std) std.roughness = 0.85;
+    });
+  });
+};
+
+const normalizeHeight = (
+  scene: THREE.Group,
+  targetH: number,
+  brighten?: (scene: THREE.Group) => void
+): THREE.Group => {
   const box = new THREE.Box3().setFromObject(scene);
   const size = new THREE.Vector3();
   box.getSize(size);
   const center = new THREE.Vector3();
   box.getCenter(center);
   const scale = targetH / Math.max(size.y, 0.001);
+  if (brighten) brighten(scene);
   scene.traverse((o: THREE.Object3D) => {
     const m = o as THREE.Mesh;
     if (m.isMesh) {
@@ -786,9 +813,10 @@ const Scene: React.FC<{
           {/* S5: hujan ringan, ban hero + genangan */}
           <HeroTyre showTriangle showBump bumpPulse={bumpPulse} />
           <Rain center={[0, 0, -10]} frame={frame} />
-          {/* genangan di bawah ban */}
+          {/* genangan di bawah ban — bundar (audit R1: bidang kotak terbaca
+              seperti "karpet biru", tepi lurusnya kentara) */}
           <mesh position={[0, 0.07, -9.2]} rotation={[-Math.PI / 2, 0, 0]}>
-            <planeGeometry args={[3.2, 1.6]} />
+            <circleGeometry args={[1.7, 40]} />
             <meshStandardMaterial
               color={WATER}
               transparent
@@ -875,16 +903,20 @@ const CAM_KEYS: CamKey[][] = [
     { t: 0.5, pos: [-3.0, 1.9, -0.5], tgt: [2.2, 0.95, -16] },
     { t: 1, pos: [-1.5, 1.6, -4.0], tgt: [2.2, 0.9, -16] },
   ],
-  // S2 dinding ban: mendekat ke segitiga.
+  // S2 dinding ban: push-in LEMBUT ke segitiga (audit R1 — kamera lama
+  // bergerak jauh, segitiga bergeser ~140px selama scene sehingga dot
+  // statis meleset di ujung; dan frame akhir jarak 4.03 membuat ban
+  // terpotong kiri-kanan di frame portrait. Jarak akhir kini 5.05.)
   [
-    { t: 0, pos: [2.8, 2.0, -3.5], tgt: [0, 1.1, -10] },
-    { t: 0.5, pos: [1.2, 1.6, -5.5], tgt: [-0.2, 1.3, -10] },
-    { t: 1, pos: [0.3, 1.5, -6.0], tgt: [-0.3, 1.4, -10] },
+    { t: 0, pos: [1.6, 1.8, -4.2], tgt: [-0.2, 1.3, -10] },
+    { t: 0.5, pos: [1.0, 1.65, -4.6], tgt: [-0.25, 1.35, -10] },
+    { t: 1, pos: [0.6, 1.55, -5.0], tgt: [-0.3, 1.4, -10] },
   ],
-  // S3 makro tonjolan: dekat + turun ke jam 5.
+  // S3 makro tonjolan: ditarik mundur (audit R1 — jarak 3.6 membuat ban
+  // memenuhi frame dan terpotong berat; tonjolan tetap di tengah).
   [
-    { t: 0, pos: [1.6, 1.0, -6.2], tgt: [0.88, 0.6, -10] },
-    { t: 1, pos: [1.3, 0.85, -6.8], tgt: [0.88, 0.6, -10] },
+    { t: 0, pos: [2.0, 1.2, -5.6], tgt: [0.88, 0.6, -10] },
+    { t: 1, pos: [1.7, 1.0, -6.3], tgt: [0.88, 0.6, -10] },
   ],
   // S4 papan cutaway: orbit dari kanan ke kiri.
   [
@@ -892,10 +924,11 @@ const CAM_KEYS: CamKey[][] = [
     { t: 0.5, pos: [4.5, 3.0, -4.2], tgt: [3.4, 2.5, -14] },
     { t: 1, pos: [0.5, 2.6, -4.5], tgt: [3.4, 2.4, -14] },
   ],
-  // S5 hujan: turun mendekat ke ban + genangan.
+  // S5 hujan: orbit DIPERKECIL (audit R1 — orbit lama menggeser tonjolan
+  // ~200px selama scene sehingga dot statis meleset jauh di akhir).
   [
     { t: 0, pos: [2.5, 1.8, -4.0], tgt: [0, 1.0, -10] },
-    { t: 1, pos: [1.0, 1.4, -5.0], tgt: [0, 0.9, -10] },
+    { t: 1, pos: [1.6, 1.55, -4.5], tgt: [0, 0.9, -10] },
   ],
   // S6 batas aman: wide, mundur lebar.
   [
@@ -1043,6 +1076,8 @@ const BigNumber: React.FC<{
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
+  // Pill gelap di belakang angka+caption (audit R1: "1,6 MM" di atas atap
+  // rumah terang / langit membuat ujung caption putih kontras rendah).
   return (
     <div
       style={{
@@ -1057,27 +1092,36 @@ const BigNumber: React.FC<{
     >
       <div
         style={{
-          fontFamily: EDITORIAL_FONTS.display,
-          fontSize,
-          fontWeight: 800,
-          color: AMBER,
-          lineHeight: 1,
-          textShadow: SHADOW,
+          display: "inline-block",
+          backgroundColor: "rgba(0,0,0,0.5)",
+          padding: "14px 34px 18px",
+          borderRadius: 18,
         }}
       >
-        {value}
-      </div>
-      <div
-        style={{
-          fontFamily: EDITORIAL_FONTS.sans,
-          fontSize: 30,
-          fontWeight: 700,
-          color: "#FFFFFF",
-          marginTop: 10,
-          textShadow: SHADOW,
-        }}
-      >
-        {caption}
+        <div
+          style={{
+            fontFamily: EDITORIAL_FONTS.display,
+            fontSize,
+            fontWeight: 800,
+            color: AMBER,
+            lineHeight: 1,
+            textShadow: SHADOW,
+          }}
+        >
+          {value}
+        </div>
+        <div
+          style={{
+            fontFamily: EDITORIAL_FONTS.sans,
+            fontSize: 30,
+            fontWeight: 700,
+            color: "#FFFFFF",
+            marginTop: 10,
+            textShadow: SHADOW,
+          }}
+        >
+          {caption}
+        </div>
       </div>
     </div>
   );
@@ -1222,7 +1266,11 @@ export const TwiBanMobilExplainer: React.FC = () => {
         staticFile(url),
         (g: { scene: THREE.Group }) => {
           if (cancelled) return;
-          results[key] = normalizeHeight(g.scene, h);
+          results[key] = normalizeHeight(
+            g.scene,
+            h,
+            key === "house" ? brightenHouse : undefined
+          );
           done += 1;
           if (done === jobs.length) {
             setModels(results);
@@ -1279,10 +1327,10 @@ export const TwiBanMobilExplainer: React.FC = () => {
       )}
       {scene === 1 && (
         <Callout
-          dotX={400}
-          dotY={820}
-          labelX={560}
-          labelY={640}
+          dotX={440}
+          dotY={835}
+          labelX={580}
+          labelY={650}
           label="SEGITIGA = TANDA TWI"
           local={local}
         />
@@ -1290,8 +1338,8 @@ export const TwiBanMobilExplainer: React.FC = () => {
       {scene === 2 && (
         <>
           <Callout
-            dotX={640}
-            dotY={1080}
+            dotX={540}
+            dotY={960}
             labelX={420}
             labelY={880}
             label="TONJOLAN TWI"
@@ -1318,6 +1366,9 @@ export const TwiBanMobilExplainer: React.FC = () => {
               fontSize: 40,
               fontWeight: 700,
               color: "#FFFFFF",
+              backgroundColor: "rgba(0,0,0,0.55)",
+              padding: "10px 0",
+              borderRadius: 12,
               textShadow: SHADOW,
             }}
           >
@@ -1334,6 +1385,9 @@ export const TwiBanMobilExplainer: React.FC = () => {
               fontSize: 40,
               fontWeight: 700,
               color: "#FFFFFF",
+              backgroundColor: "rgba(0,0,0,0.55)",
+              padding: "10px 0",
+              borderRadius: 12,
               textShadow: SHADOW,
             }}
           >
@@ -1350,6 +1404,9 @@ export const TwiBanMobilExplainer: React.FC = () => {
               fontSize: 30,
               fontWeight: 700,
               color: "#FFFFFF",
+              backgroundColor: "rgba(0,0,0,0.55)",
+              padding: "8px 0",
+              borderRadius: 12,
               textShadow: SHADOW,
             }}
           >
@@ -1366,6 +1423,9 @@ export const TwiBanMobilExplainer: React.FC = () => {
               fontSize: 30,
               fontWeight: 700,
               color: "#FFFFFF",
+              backgroundColor: "rgba(0,0,0,0.55)",
+              padding: "8px 0",
+              borderRadius: 12,
               textShadow: SHADOW,
             }}
           >
@@ -1375,8 +1435,8 @@ export const TwiBanMobilExplainer: React.FC = () => {
       )}
       {scene === 4 && (
         <Callout
-          dotX={640}
-          dotY={1080}
+          dotX={780}
+          dotY={1130}
           labelX={420}
           labelY={880}
           label="TAPAK RATA = 1,6 MM"
@@ -1417,6 +1477,9 @@ export const TwiBanMobilExplainer: React.FC = () => {
             left: 70,
             right: 70,
             textAlign: "center",
+            backgroundColor: "rgba(0,0,0,0.45)",
+            padding: "24px 20px",
+            borderRadius: 20,
           }}
         >
           <div
@@ -1483,6 +1546,9 @@ export const TwiBanMobilExplainer: React.FC = () => {
               fontWeight: 700,
               color: "#FFFFFF",
               lineHeight: 1.3,
+              backgroundColor: "rgba(0,0,0,0.4)",
+              padding: "14px 28px",
+              borderRadius: 16,
               textShadow: SHADOW,
             }}
           >
