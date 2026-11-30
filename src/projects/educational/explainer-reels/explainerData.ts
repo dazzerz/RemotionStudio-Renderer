@@ -2155,3 +2155,59 @@ export const CONTRAIL_CONFIG: ExplainerConfig = {
 
 export const ContrailExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: CONTRAIL_CONFIG });
+
+export const MAKANAN_PESAWAT_CONFIG: ExplainerConfig = {
+  id: "MakananPesawatExplainer",
+  channelBadge: "Cerita Teknik",
+  audioPath: "audio/makanan-pesawat/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 56.93,
+  hookLine1: "MAKANAN PESAWAT",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "KAYAK BASI?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: LIDAH LO YANG BERUBAH!",
+  sourceText: "Fraunhofer Institute; Lufthansa; Cornell University; Oxford",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo tim jus tomat atau air putih pas terbang?",
+    startSec: 50.44,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/makanan-pesawat/scene1.jpg", startSec: 0, endSec: 4.50, panDirection: "in", callouts: [{ label: "Kok Rasanya Aneh?", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/makanan-pesawat/scene2.jpg", startSec: 4.50, endSec: 8.96, panDirection: "right", callouts: [{ label: "Lidah Lo yang Berubah", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/makanan-pesawat/scene3.jpg", startSec: 8.96, endSec: 18.02, panDirection: "in", callouts: [{ label: "Manis Asin Turun 30 Persen", labelX: 38, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/makanan-pesawat/scene4.jpg", startSec: 18.02, endSec: 25.72, panDirection: "left", callouts: [{ label: "Tekanan Setara 6-8 Ribu Kaki", labelX: 62, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/makanan-pesawat/scene5.jpg", startSec: 25.72, endSec: 34.98, panDirection: "right", callouts: [{ label: "80 Persen Rasa dari Bau", labelX: 38, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/makanan-pesawat/scene6.jpg", startSec: 34.98, endSec: 41.32, panDirection: "in", callouts: [{ label: "Umami Tahan di Ketinggian", labelX: 62, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/makanan-pesawat/scene7.jpg", startSec: 41.32, endSec: 47.42, panDirection: "in", callouts: [{ label: "Jus Tomat Laris Banget", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/makanan-pesawat/scene8.jpg", startSec: 47.42, endSec: 56.93, panDirection: "left", callouts: [{ label: "Lo Tim Jus Tomat?", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 2.62, text: "Makanan pesawat rasanya kayak basi.", highlightWord: "kayak basi" },
+    { startSec: 2.80, endSec: 4.50, text: "Padahal bukan makanannya.", highlightWord: "bukan makanannya" },
+    { startSec: 4.54, endSec: 6.30, text: "Lidah lo yang berubah.", highlightWord: "berubah" },
+    { startSec: 6.54, endSec: 8.56, text: "Di darat, makanan itu terasa normal.", highlightWord: "terasa normal" },
+    { startSec: 8.96, endSec: 13.50, text: "Di kabin, manis dan asin bisa turun sampai tiga puluh persen.", highlightWord: "tiga puluh persen" },
+    { startSec: 13.50, endSec: 17.24, text: "Itu hasil riset Fraunhofer buat Lufthansa tahun dua ribu sepuluh.", highlightWord: "Fraunhofer" },
+    { startSec: 18.02, endSec: 21.58, text: "Tekanan kabin cuma setara enam sampai delapan ribu kaki.", highlightWord: "delapan ribu kaki" },
+    { startSec: 22.00, endSec: 25.72, text: "Udara kabin kering banget, kelembapannya di bawah dua belas persen.", highlightWord: "dua belas persen" },
+    { startSec: 25.72, endSec: 28.32, text: "Hidung lo kering, penciuman melemah.", highlightWord: "penciuman melemah" },
+    { startSec: 28.32, endSec: 32.74, text: "Padahal kata Oxford, delapan puluh persen rasa itu dari bau.", highlightWord: "delapan puluh persen" },
+    { startSec: 32.86, endSec: 34.36, text: "Suara mesin juga ikut campur.", highlightWord: "ikut campur" },
+    { startSec: 34.98, endSec: 37.62, text: "Delapan puluh lima desibel menekan rasa manis.", highlightWord: "Delapan puluh lima desibel" },
+    { startSec: 38.00, endSec: 40.62, text: "Tapi umami tahan, rasa gurih tomat.", highlightWord: "umami" },
+    { startSec: 41.32, endSec: 43.80, text: "Makanya jus tomat laris banget di pesawat.", highlightWord: "jus tomat" },
+    { startSec: 44.38, endSec: 45.40, text: "Bukan makanannya jelek.", highlightWord: "Bukan makanannya" },
+    { startSec: 45.76, endSec: 47.16, text: "Bukan kokinya gagal.", highlightWord: "kokinya gagal" },
+    { startSec: 47.42, endSec: 49.56, text: "Badan lo yang lagi adaptasi di ketinggian.", highlightWord: "adaptasi di ketinggian" },
+    { startSec: 50.44, endSec: 52.80, text: "Lo tim jus tomat atau air putih pas terbang?", highlightWord: "jus tomat" },
+    { startSec: 53.48, endSec: 54.34, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 54.90, endSec: 56.72, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const MakananPesawatExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: MAKANAN_PESAWAT_CONFIG });
