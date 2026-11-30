@@ -2211,3 +2211,59 @@ export const MAKANAN_PESAWAT_CONFIG: ExplainerConfig = {
 
 export const MakananPesawatExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: MAKANAN_PESAWAT_CONFIG });
+
+export const TELINGA_SAKIT_CONFIG: ExplainerConfig = {
+  id: "TelingaSakitExplainer",
+  channelBadge: "Cerita Teknik",
+  audioPath: "audio/telinga-sakit/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 51.81,
+  hookLine1: "TELINGA SAKIT",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "PAS TURUN?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: TEKANAN BELUM SEIMBANG!",
+  sourceText: "KidsHealth; FAA; Pressure Pal",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah telinga berdenging habis landing?",
+    startSec: 45.80,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/telinga-sakit/scene1.jpg", startSec: 0, endSec: 3.80, panDirection: "in", callouts: [{ label: "Telinga Sakit Pas Turun", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/telinga-sakit/scene2.jpg", startSec: 3.80, endSec: 10.76, panDirection: "right", callouts: [{ label: "Tekanan Belum Seimbang", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/telinga-sakit/scene3.jpg", startSec: 10.76, endSec: 16.04, panDirection: "in", callouts: [{ label: "Tekanan Luar Naik Cepat", labelX: 38, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/telinga-sakit/scene4.jpg", startSec: 16.04, endSec: 21.40, panDirection: "left", callouts: [{ label: "Tuba Eustachius", labelX: 62, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/telinga-sakit/scene5.jpg", startSec: 21.40, endSec: 27.50, panDirection: "right", callouts: [{ label: "Turun Lebih Susah", labelX: 38, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/telinga-sakit/scene6.jpg", startSec: 27.50, endSec: 36.68, panDirection: "in", callouts: [{ label: "Bayi Sering Nangis", labelX: 62, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/telinga-sakit/scene7.jpg", startSec: 36.68, endSec: 45.24, panDirection: "in", callouts: [{ label: "Menelan, Menguap, Kunyah", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/telinga-sakit/scene8.jpg", startSec: 45.24, endSec: 51.81, panDirection: "left", callouts: [{ label: "Lo Pernah Berdenging?", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 2.06, text: "Telinga lo sakit pas pesawat turun.", highlightWord: "sakit pas pesawat" },
+    { startSec: 2.52, endSec: 3.80, text: "Itu bukan telinga lo rusak.", highlightWord: "bukan telinga lo rusak" },
+    { startSec: 4.04, endSec: 5.74, text: "Itu tekanan yang belum seimbang.", highlightWord: "belum seimbang" },
+    { startSec: 6.32, endSec: 10.76, text: "Di kabin, tekanan dijaga setara enam sampai delapan ribu kaki, kata FAA.", highlightWord: "delapan ribu kaki" },
+    { startSec: 11.34, endSec: 13.72, text: "Pas pesawat turun, tekanan luar naik cepat.", highlightWord: "naik cepat" },
+    { startSec: 14.08, endSec: 16.04, text: "Gendang telinga lo ketekan dari satu sisi.", highlightWord: "ketekan dari satu sisi" },
+    { startSec: 16.86, endSec: 19.54, text: "Saluran kecil di belakang hidung harus bukain jalan.", highlightWord: "bukain jalan" },
+    { startSec: 19.76, endSec: 21.40, text: "Namanya tuba Eustachius.", highlightWord: "tuba Eustachius" },
+    { startSec: 22.06, endSec: 24.36, text: "Pas naik, udara keluar sendiri, gampang.", highlightWord: "keluar sendiri" },
+    { startSec: 24.80, endSec: 27.50, text: "Pas turun, udara harus masuk, itu yang susah.", highlightWord: "itu yang susah" },
+    { startSec: 28.10, endSec: 29.56, text: "Bayi sering nangis di menit akhir.", highlightWord: "menit akhir" },
+    { startSec: 29.56, endSec: 32.42, text: "Saluran mereka lebih sempit dan belum lentur.", highlightWord: "lebih sempit" },
+    { startSec: 32.68, endSec: 36.68, text: "Nangis justru ngebantu, karena menelan dan gerak mulut membuka saluran itu.", highlightWord: "membuka saluran itu" },
+    { startSec: 37.24, endSec: 38.34, text: "Cara gampangnya sederhana.", highlightWord: "gampangnya sederhana" },
+    { startSec: 38.76, endSec: 41.06, text: "Menelan, menguap, kunyah permen karet.", highlightWord: "kunyah permen karet" },
+    { startSec: 41.66, endSec: 43.12, text: "Tetap bangun pas takeoff dan landing.", highlightWord: "Tetap bangun" },
+    { startSec: 43.52, endSec: 45.24, text: "Rasa sakitnya hilang dalam beberapa menit.", highlightWord: "beberapa menit" },
+    { startSec: 45.80, endSec: 47.76, text: "Lo pernah telinga berdenging habis landing?", highlightWord: "berdenging" },
+    { startSec: 48.16, endSec: 48.92, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 49.58, endSec: 51.50, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const TelingaSakitExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: TELINGA_SAKIT_CONFIG });
