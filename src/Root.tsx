@@ -161,6 +161,25 @@ import {
   MakananPesawatExplainer,
   TelingaSakitExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
+import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
+import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
+import { TemenSaatSusahExplainer } from "./projects/educational/video-relate-5/TemenSaatSusahExplainer";
+import { IbuJanganPulangExplainer } from "./projects/educational/video-relate-5/IbuJanganPulangExplainer";
+import { HariIniNgapainExplainer } from "./projects/educational/video-relate-5/HariIniNgapainExplainer";
+import { CpnsFormasiExplainer } from "./projects/educational/video-cpns-2026/CpnsFormasiExplainer";
+import { CpnsPastiExplainer } from "./projects/educational/video-cpns-2026/CpnsPastiExplainer";
+import { CpnsAdaExplainer } from "./projects/educational/video-cpns-2026/CpnsAdaExplainer";
+import { CpnsHoaksExplainer } from "./projects/educational/video-cpns-2026/CpnsHoaksExplainer";
+import { LututMotogpExplainer } from "./projects/educational/video-motogp-lutut/LututMotogpExplainer";
+import { Motogp360Explainer } from "./projects/educational/video-motogp-360/Motogp360Explainer";
+import { BanSlickExplainer } from "./projects/educational/video-ban-slick/BanSlickExplainer";
+import { StandarSampingExplainer } from "./projects/educational/video-standar-samping/StandarSampingExplainer";
+import { BanBotakExplainer } from "./projects/educational/video-ban-botak/BanBotakExplainer";
+import { CvtMaticExplainer } from "./projects/educational/video-cvt-matic/CvtMaticExplainer";
+import { SoalSkdExplainer } from "./projects/educational/video-soal-skd/SoalSkdExplainer";
+import { JalanRusakExplainer } from "./projects/educational/video-jalan-rusak/JalanRusakExplainer";
+import { LampuRemKetigaExplainer } from "./projects/educational/video-lampu-rem-ketiga/LampuRemKetigaExplainer";
+import { TwiBanMobilExplainer } from "./projects/educational/video-twi-ban-mobil/TwiBanMobilExplainer";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -1337,6 +1356,142 @@ export const RemotionRoot: React.FC = () => {
           component={TelingaSakitExplainer}
           durationInFrames={1555}
           fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="CpnsAdaExplainer"
+          component={CpnsAdaExplainer}
+          durationInFrames={1732}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="CpnsHoaksExplainer"
+          component={CpnsHoaksExplainer}
+          durationInFrames={1392}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="LututMotogpExplainer"
+          component={LututMotogpExplainer}
+          durationInFrames={1190}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="Motogp360Explainer"
+          component={Motogp360Explainer}
+          durationInFrames={1365}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="BanSlickExplainer"
+          component={BanSlickExplainer}
+          durationInFrames={1272}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="StandarSampingExplainer"
+          component={StandarSampingExplainer}
+          durationInFrames={1346}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="BanBotakExplainer"
+          component={BanBotakExplainer}
+          durationInFrames={1544}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="CvtMaticExplainer"
+          component={CvtMaticExplainer}
+          durationInFrames={1339}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="SoalSkdExplainer"
+          component={SoalSkdExplainer}
+          durationInFrames={1552}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="JalanRusakExplainer"
+          component={JalanRusakExplainer}
+          durationInFrames={1684}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="LampuRemKetigaExplainer"
+          component={LampuRemKetigaExplainer}
+          durationInFrames={1666}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="TwiBanMobilExplainer"
+          component={TwiBanMobilExplainer}
+          durationInFrames={1452}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="TolMiringAntigravityV2"
+          component={TolMiringAntigravityV2}
+          durationInFrames={TOL_MIRING_V2_FRAMES}
+          fps={TOL_MIRING_V2_FPS}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="KaliMalangCeritaTeknik"
+          component={KaliMalangCeritaTeknik}
+          durationInFrames={KALIMALANG_CT_FRAMES}
+          fps={KALIMALANG_CT_FPS}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="SayapMelentur3DPro"
+          component={SayapMelentur3DPro}
+          durationInFrames={SAYAP_3D_PRO_FRAMES}
+          fps={SAYAP_3D_PRO_FPS}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="StasiunSummarecon3D"
+          component={StasiunSummarecon3D}
+          durationInFrames={STASIUN_SUMMARECON_FRAMES}
+          fps={STASIUN_SUMMARECON_FPS}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="GoogleRustBatteryNews"
+          component={GoogleRustBatteryNews}
+          durationInFrames={GOOGLE_RUST_FRAMES}
+          fps={GOOGLE_RUST_FPS}
           width={1080}
           height={1920}
         />
