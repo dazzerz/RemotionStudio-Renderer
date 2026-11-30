@@ -1299,7 +1299,7 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="PesawatMendaratMiringExplainer"
           component={PesawatMendaratMiringExplainer}
-          durationInFrames={1735}
+          durationInFrames={1644}
           fps={30}
           width={1080}
           height={1920}
