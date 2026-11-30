@@ -180,6 +180,35 @@ import { SoalSkdExplainer } from "./projects/educational/video-soal-skd/SoalSkdE
 import { JalanRusakExplainer } from "./projects/educational/video-jalan-rusak/JalanRusakExplainer";
 import { LampuRemKetigaExplainer } from "./projects/educational/video-lampu-rem-ketiga/LampuRemKetigaExplainer";
 import { TwiBanMobilExplainer } from "./projects/educational/video-twi-ban-mobil/TwiBanMobilExplainer";
+// Dipulihkan 2026-11-30: 5 import ini hilang (kemungkinan tertimpa overwrite
+// Root.tsx Muse-1), sehingga `npx remotion compositions` crash dengan
+// ReferenceError dan render GH run 46411363279 gagal di step plan.
+// File komponennya ada di repo; import-nya saja yang hilang.
+import {
+  TolMiringAntigravityV2,
+  TOL_MIRING_V2_FPS,
+  TOL_MIRING_V2_FRAMES,
+} from "./projects/educational/tol-miring-v2/TolMiringAntigravityV2";
+import {
+  KaliMalangCeritaTeknik,
+  KALIMALANG_CT_FPS,
+  KALIMALANG_CT_FRAMES,
+} from "./projects/educational/kalimalang-ct/KaliMalangCeritaTeknik";
+import {
+  SayapMelentur3DPro,
+  SAYAP_3D_PRO_FPS,
+  SAYAP_3D_PRO_FRAMES,
+} from "./projects/educational/sayap-3d-pro/SayapMelentur3DPro";
+import {
+  StasiunSummarecon3D,
+  STASIUN_SUMMARECON_FPS,
+  STASIUN_SUMMARECON_FRAMES,
+} from "./projects/educational/stasiun-summarecon-3d/StasiunSummarecon3D";
+import {
+  GoogleRustBatteryNews,
+  GOOGLE_RUST_FPS,
+  GOOGLE_RUST_FRAMES,
+} from "./projects/motion-graphics/google-rust-battery/GoogleRustBatteryNews";
 
 // Each <Composition> is an entry in the sidebar!
 
