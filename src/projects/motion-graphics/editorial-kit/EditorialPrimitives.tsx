@@ -29,6 +29,8 @@ export const PALETTE = {
   steelLight: "#9CA3AF",
   rust: "#D94616",
   rustDark: "#A8330D",
+  teal: "#0F766E",
+  tealDark: "#0B5953",
   white: "#FFFFFF",
 };
 
@@ -233,7 +235,8 @@ export const RustCurtainWipe: React.FC<{
   triggerFrame: number;
   durationFrames?: number;
   direction?: "left-to-right" | "bottom-to-top";
-}> = ({ triggerFrame, durationFrames = 18, direction = "left-to-right" }) => {
+  color?: string;
+}> = ({ triggerFrame, durationFrames = 18, direction = "left-to-right", color = PALETTE.rust }) => {
   const frame = useCurrentFrame();
   const f = frame - triggerFrame;
   if (f < 0 || f > durationFrames) return null;
@@ -261,7 +264,7 @@ export const RustCurtainWipe: React.FC<{
           right: 0,
           top: `${topPct}%`,
           bottom: `${botPct}%`,
-          backgroundColor: PALETTE.rust,
+          backgroundColor: color,
           zIndex: 50,
           pointerEvents: "none",
         }}
@@ -279,7 +282,7 @@ export const RustCurtainWipe: React.FC<{
         bottom: 0,
         left: `${leftPct}%`,
         right: `${rightPct}%`,
-        backgroundColor: PALETTE.rust,
+        backgroundColor: color,
         zIndex: 50,
         pointerEvents: "none",
       }}
@@ -305,8 +308,9 @@ export interface SubtitleGroup {
  */
 export const SyncedKineticSubtitle: React.FC<{
   groups: SubtitleGroup[];
-  surface: "paper" | "ink" | "rust";
-}> = ({ groups, surface }) => {
+  surface: "paper" | "ink" | "rust" | "teal";
+  accentColor?: string;
+}> = ({ groups, surface, accentColor = PALETTE.rust }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -317,13 +321,15 @@ export const SyncedKineticSubtitle: React.FC<{
   const isLight = surface === "paper";
   const baseColor = isLight ? PALETTE.ink : PALETTE.white;
   const activeColor =
-    surface === "rust" ? PALETTE.ink : PALETTE.rust;
+    surface === "rust" || surface === "teal" ? PALETTE.ink : accentColor;
 
   const shadow = isLight
     ? "0 2px 10px rgba(243, 239, 230, 0.96)"
     : surface === "rust"
       ? "0 2px 10px rgba(217, 70, 22, 0.55)"
-      : "0 4px 16px rgba(18, 19, 22, 0.92)";
+      : surface === "teal"
+        ? "0 2px 10px rgba(15, 118, 110, 0.55)"
+        : "0 4px 16px rgba(18, 19, 22, 0.92)";
 
   return (
     <div
