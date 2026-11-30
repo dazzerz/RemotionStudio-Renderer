@@ -46,6 +46,11 @@ import {
   FPS as KUCING_OJOL_FPS,
   TOTAL_FRAMES as KUCING_OJOL_FRAMES,
 } from "./projects/character-animation/kucing-ojol-drama/scenes";
+import {
+  DeepMindNews,
+  DEEPMIND_FPS,
+  DEEPMIND_FRAMES,
+} from "./projects/motion-graphics/deepmind/DeepMindNews";
 import { NcekInvestPOV } from "./projects/motion-graphics/ncek-invest/NcekInvestPOV";
 import { GajiHabisPOV } from "./projects/motion-graphics/gaji-habis/GajiHabisPOV";
 import { TOTAL_FRAMES as GAJI_HABIS_FRAMES } from "./projects/motion-graphics/gaji-habis/scenes";
@@ -1315,6 +1320,16 @@ export const RemotionRoot: React.FC = () => {
         />
       </Folder>
 
-    </>
+      <Folder name="Atlas">
+        <Composition
+          id="DeepMindNews"
+          component={DeepMindNews}
+          durationInFrames={DEEPMIND_FRAMES}
+          fps={DEEPMIND_FPS}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
   );
 };
