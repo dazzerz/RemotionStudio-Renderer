@@ -157,6 +157,7 @@ import {
   FuelDumpPart2Explainer,
   PesawatMendaratMiringExplainer,
   WingletExplainer,
+  ContrailExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 
 // Each <Composition> is an entry in the sidebar!
@@ -1309,6 +1310,14 @@ export const RemotionRoot: React.FC = () => {
           id="WingletExplainer"
           component={WingletExplainer}
           durationInFrames={1559}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="ContrailExplainer"
+          component={ContrailExplainer}
+          durationInFrames={1847}
           fps={30}
           width={1080}
           height={1920}

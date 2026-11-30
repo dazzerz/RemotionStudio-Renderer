@@ -2098,3 +2098,60 @@ export const WINGLET_CONFIG: ExplainerConfig = {
 
 export const WingletExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: WINGLET_CONFIG });
+
+export const CONTRAIL_CONFIG: ExplainerConfig = {
+  id: "ContrailExplainer",
+  channelBadge: "Cerita Teknik",
+  audioPath: "audio/contrail/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 61.55,
+  hookLine1: "GARIS PUTIH",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "DI LANGIT?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: CUMA AWAN ES!",
+  sourceText: "EPA, FAA, NOAA; Trinity College Dublin; RFF",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah lihat garis putih yang nggak hilang berjam-jam?",
+    startSec: 54.48,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/contrail/scene1.jpg", startSec: 0, endSec: 4.20, panDirection: "in", callouts: [{ label: "Kok Ada Garis Putih?", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/contrail/scene2.jpg", startSec: 4.20, endSec: 10.88, panDirection: "right", callouts: [{ label: "Karbon Dioksida + Uap Air", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/contrail/scene3.jpg", startSec: 10.88, endSec: 17.64, panDirection: "in", callouts: [{ label: "1,4 Pon Uap Air", labelX: 38, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/contrail/scene4.jpg", startSec: 17.64, endSec: 25.88, panDirection: "left", callouts: [{ label: "Minus 40 Derajat", labelX: 62, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/contrail/scene5.jpg", startSec: 25.88, endSec: 35.00, panDirection: "right", callouts: [{ label: "Kristal Es Kecil", labelX: 38, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/contrail/scene6.jpg", startSec: 35.00, endSec: 42.92, panDirection: "in", callouts: [{ label: "Kering Hilang, Lembap Awet", labelX: 62, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/contrail/scene7.jpg", startSec: 42.92, endSec: 50.82, panDirection: "in", callouts: [{ label: "EPA, FAA, dan NOAA", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/contrail/scene8.jpg", startSec: 50.82, endSec: 61.55, panDirection: "left", callouts: [{ label: "Lo Pernah Lihat?", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 1.94, text: "Garis putih itu bukan racun.", highlightWord: "bukan racun" },
+    { startSec: 2.20, endSec: 3.66, text: "Itu cuma awan es.", highlightWord: "awan es" },
+    { startSec: 4.20, endSec: 6.22, text: "Pesawat bakar bahan bakar jet di mesinnya.", highlightWord: "bahan bakar jet" },
+    { startSec: 6.68, endSec: 10.22, text: "Hasil bakarnya dua: karbon dioksida dan uap air.", highlightWord: "karbon dioksida" },
+    { startSec: 10.88, endSec: 14.76, text: "Tiap satu pon bahan bakar bikin sekitar 1,4 pon uap air.", highlightWord: "1,4 pon" },
+    { startSec: 15.50, endSec: 17.16, text: "Uap panas itu keluar dari mesin.", highlightWord: "keluar dari mesin" },
+    { startSec: 17.64, endSec: 21.80, text: "Di atas 30 ribu kaki, udara di luar minus 40 derajat.", highlightWord: "minus 40 derajat" },
+    { startSec: 22.44, endSec: 24.18, text: "Uap panas ketemu udara super dingin.", highlightWord: "super dingin" },
+    { startSec: 24.52, endSec: 25.54, text: "Dia langsung mengembun.", highlightWord: "mengembun" },
+    { startSec: 25.88, endSec: 28.04, text: "Terus membeku jadi kristal es kecil.", highlightWord: "kristal es" },
+    { startSec: 28.04, endSec: 30.46, text: "Itulah garis putih di belakang pesawat.", highlightWord: "garis putih" },
+    { startSec: 30.88, endSec: 34.24, text: "Namanya contrail, singkatan dari condensation trail.", highlightWord: "contrail" },
+    { startSec: 35.00, endSec: 37.70, text: "Udara atas yang kering bikin kristal es menguap lagi.", highlightWord: "menguap lagi" },
+    { startSec: 38.24, endSec: 39.12, text: "Hilang dalam hitungan detik.", highlightWord: "hitungan detik" },
+    { startSec: 39.84, endSec: 42.52, text: "Kalau udara atas lembap, dia awet berjam-jam.", highlightWord: "berjam-jam" },
+    { startSec: 42.92, endSec: 45.20, text: "Bahkan bisa gabung jadi awan tipis.", highlightWord: "awan tipis" },
+    { startSec: 45.78, endSec: 50.04, text: "EPA, FAA, dan NOAA udah nerbitin lembar fakta bareng soal ini.", highlightWord: "EPA, FAA, dan NOAA" },
+    { startSec: 50.82, endSec: 53.78, text: "Itu cuma fisika. Air panas ketemu udara dingin.", highlightWord: "cuma fisika" },
+    { startSec: 54.48, endSec: 57.26, text: "Lo pernah lihat garis putih yang nggak hilang berjam-jam?", highlightWord: "nggak hilang" },
+    { startSec: 57.26, endSec: 58.46, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 59.12, endSec: 61.14, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const ContrailExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: CONTRAIL_CONFIG });
