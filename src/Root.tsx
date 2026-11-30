@@ -46,6 +46,11 @@ import {
   FPS as KUCING_OJOL_FPS,
   TOTAL_FRAMES as KUCING_OJOL_FRAMES,
 } from "./projects/character-animation/kucing-ojol-drama/scenes";
+import {
+  BrennerNews,
+  BRENNER_FPS,
+  BRENNER_FRAMES,
+} from "./projects/motion-graphics/brenner/BrennerNews";
 import { NcekInvestPOV } from "./projects/motion-graphics/ncek-invest/NcekInvestPOV";
 import { GajiHabisPOV } from "./projects/motion-graphics/gaji-habis/GajiHabisPOV";
 import { TOTAL_FRAMES as GAJI_HABIS_FRAMES } from "./projects/motion-graphics/gaji-habis/scenes";
@@ -1315,6 +1320,16 @@ export const RemotionRoot: React.FC = () => {
         />
       </Folder>
 
-    </>
+      <Folder name="Atlas">
+        <Composition
+          id="BrennerNews"
+          component={BrennerNews}
+          durationInFrames={BRENNER_FRAMES}
+          fps={BRENNER_FPS}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
   );
 };
