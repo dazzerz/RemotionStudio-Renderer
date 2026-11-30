@@ -1856,3 +1856,60 @@ export const KursiTegakExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: KURSITEGAK_CONFIG });
 
 
+export const TABRAKAN_CONFIG: ExplainerConfig = {
+  id: "PesawatTidakTabrakanExplainer",
+  channelBadge: "Cerita Teknik",
+  audioPath: "audio/pesawat-tidak-tabrakan/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 61.32,
+  hookLine1: "100 RIBU PESAWAT",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "KOK NGGAK TABRAKAN?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: TCAS MENANG ATAS MENARA!",
+  sourceText: "Skycop/OAG; Flightradar24; FAA; Flying by Numbers",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah lihat dua pesawat berpapasan dari jendela?",
+    startSec: 55.3,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/pesawat-tidak-tabrakan/scene1.jpg", startSec: 0, endSec: 3.5, panDirection: "in", callouts: [{ label: "100 Ribu Pesawat Tiap Hari", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pesawat-tidak-tabrakan/scene2.jpg", startSec: 3.5, endSec: 14.34, panDirection: "right", callouts: [{ label: "Tutup 2.000 Km Tiap Jam", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pesawat-tidak-tabrakan/scene3.jpg", startSec: 14.34, endSec: 31.74, panDirection: "in", callouts: [{ label: "Timur: Ganjil, Barat: Genap", labelX: 38, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pesawat-tidak-tabrakan/scene4.jpg", startSec: 31.74, endSec: 35.66, panDirection: "left", callouts: [{ label: "Radar Darat + TCAS", labelX: 62, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pesawat-tidak-tabrakan/scene5.jpg", startSec: 35.66, endSec: 41.08, panDirection: "right", callouts: [{ label: "Satu Naik, Satu Turun", labelX: 38, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pesawat-tidak-tabrakan/scene6.jpg", startSec: 41.08, endSec: 52.28, panDirection: "in", callouts: [{ label: "TCAS Menang Atas Menara", labelX: 62, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 0.6, accentColor: "#FF6B6B" }] },
+    { imagePath: "images/pesawat-tidak-tabrakan/scene7.jpg", startSec: 52.28, endSec: 55.3, panDirection: "in", callouts: [{ label: "Langit Diatur Rapat", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#70FF00" }] },
+    { imagePath: "images/pesawat-tidak-tabrakan/scene8.jpg", startSec: 55.3, endSec: 61.32, panDirection: "left", callouts: [{ label: "Aman Karena Sistem Berlapis", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0, endSec: 3.06, text: "Langit itu penuh, kok pesawat nggak tabrakan?", highlightWord: "nggak tabrakan" },
+    { startSec: 3.5, endSec: 6.66, text: "Tiap hari, 100 ribu pesawat terbang di seluruh dunia.", highlightWord: "100 ribu pesawat" },
+    { startSec: 6.96, endSec: 9.42, text: "Kecepatannya hampir 1.000 kilometer per jam.", highlightWord: "1.000 kilometer" },
+    { startSec: 9.98, endSec: 11.44, text: "Kalau dua pesawat berhadapan,", highlightWord: "berhadapan" },
+    { startSec: 11.54, endSec: 13.78, text: "jaraknya nutup 2.000 kilometer tiap jam.", highlightWord: "2.000 kilometer" },
+    { startSec: 14.34, endSec: 15.86, text: "Tapi langit bukan jalan bebas.", highlightWord: "bukan jalan bebas" },
+    { startSec: 16.34, endSec: 17.98, text: "Langit itu punya jalur tak terlihat.", highlightWord: "jalur tak terlihat" },
+    { startSec: 18.46, endSec: 21.06, text: "Pesawat yang terbang ke timur wajib di ketinggian ganjil.", highlightWord: "ketinggian ganjil" },
+    { startSec: 21.36, endSec: 24.14, text: "35 ribu kaki, 37 ribu kaki.", highlightWord: "37 ribu kaki" },
+    { startSec: 24.46, endSec: 25.84, text: "Yang ke barat wajib genap.", highlightWord: "genap" },
+    { startSec: 26.04, endSec: 28.76, text: "36 ribu kaki, 38 ribu kaki.", highlightWord: "38 ribu kaki" },
+    { startSec: 28.76, endSec: 31.4, text: "Jadi yang berhadapan selalu beda 1.000 kaki.", highlightWord: "beda 1.000 kaki" },
+    { startSec: 31.74, endSec: 35.2, text: "Terus ada penjaga radar di darat, dan ada TCAS di dalam pesawat.", highlightWord: "TCAS" },
+    { startSec: 35.66, endSec: 38.5, text: "Kalau dua pesawat makin dekat, TCAS teriak sendiri.", highlightWord: "TCAS teriak" },
+    { startSec: 38.66, endSec: 40.58, text: "Satu disuruh naik, satunya disuruh turun.", highlightWord: "disuruh naik" },
+    { startSec: 41.08, endSec: 44.54, text: "Perintah TCAS wajib diikuti, bahkan di atas perintah menara.", highlightWord: "wajib diikuti" },
+    { startSec: 45.22, endSec: 47.54, text: "Aturan itu lahir dari tabrakan 2002 di Jerman.", highlightWord: "tabrakan 2002" },
+    { startSec: 48.04, endSec: 51.62, text: "Sejak itu, perintah TCAS menang atas menara jadi hukum wajib.", highlightWord: "hukum wajib" },
+    { startSec: 52.28, endSec: 54.74, text: "Jadi langit yang kelihatan kosong itu sebenarnya diatur rapat.", highlightWord: "diatur rapat" },
+    { startSec: 55.3, endSec: 57.36, text: "Lo pernah lihat dua pesawat berpapasan dari jendela?", highlightWord: "berpapasan" },
+    { startSec: 57.36, endSec: 58.5, text: "Ceritain di komentar.", highlightWord: "komentar" },
+    { startSec: 59.1, endSec: 61.0, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const PesawatTidakTabrakanExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: TABRAKAN_CONFIG });
