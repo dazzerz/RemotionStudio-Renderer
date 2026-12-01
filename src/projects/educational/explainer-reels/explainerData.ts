@@ -2267,3 +2267,61 @@ export const TELINGA_SAKIT_CONFIG: ExplainerConfig = {
 
 export const TelingaSakitExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: TELINGA_SAKIT_CONFIG });
+
+export const JARING_MESIN_JET_CONFIG: ExplainerConfig = {
+  id: "JaringMesinJetExplainer",
+  audioPath: "audio/jaring-mesin-jet/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 68.86,
+  hookLine1: "MESIN BOLONG",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "TANPA JARING?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: JARING LEBIH BAHAYA!",
+  sourceText: "FAA FAR 33.76; Airways Magazine; AirlineFYI",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah lihat burung kesedot mesin pesawat?",
+    startSec: 62.50,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/jaring-mesin-jet/scene1.jpg", startSec: 0, endSec: 5.32, panDirection: "in", callouts: [{ label: "Mesin Bolong Tanpa Jaring", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/jaring-mesin-jet/scene2.jpg", startSec: 5.32, endSec: 9.34, panDirection: "right", callouts: [{ label: "Jaring Justru Lebih Bahaya", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/jaring-mesin-jet/scene3.jpg", startSec: 9.34, endSec: 18.96, panDirection: "in", callouts: [{ label: "Ratusan Kg Udara / Detik", labelX: 38, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 2.62, accentColor: "#FFE600" }] },
+    { imagePath: "images/jaring-mesin-jet/scene4.jpg", startSec: 18.96, endSec: 26.08, panDirection: "left", callouts: [{ label: "Pecahan Jaring Lebih Parah", labelX: 62, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 3.42, accentColor: "#00F2FE" }] },
+    { imagePath: "images/jaring-mesin-jet/scene5.jpg", startSec: 26.08, endSec: 41.94, panDirection: "right", callouts: [{ label: "Burung 1,8 Kilo", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 7.80, accentColor: "#FFE600" }, { label: "Mesin Tetap Jalan", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 12.34, accentColor: "#00F2FE" }] },
+    { imagePath: "images/jaring-mesin-jet/scene6.jpg", startSec: 41.94, endSec: 58.58, panDirection: "in", callouts: [{ label: "17.000 Kali Setahun", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 1.90, accentColor: "#FFE600" }, { label: "155 Orang Selamat", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 14.26, accentColor: "#70FF00" }] },
+    { imagePath: "images/jaring-mesin-jet/scene7.jpg", startSec: 58.58, endSec: 66.42, panDirection: "in", callouts: [{ label: "Bukan Lalai, Itu Dihitung", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/jaring-mesin-jet/scene8.jpg", startSec: 66.42, endSec: 68.86, panDirection: "left", callouts: [{ label: "Like, Komen, Follow", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 2.38, text: "Mesin jet itu bolong, nggak ada jaringnya.", highlightWord: "bolong" },
+    { startSec: 2.90, endSec: 4.82, text: "Burung bisa kesedot langsung ke dalam.", highlightWord: "kesedot" },
+    { startSec: 5.32, endSec: 6.36, text: "Kedengeran nekat, kan?", highlightWord: "nekat" },
+    { startSec: 6.88, endSec: 8.58, text: "Tapi jaring justru lebih bahaya.", highlightWord: "lebih bahaya" },
+    { startSec: 9.34, endSec: 10.60, text: "Jaring ngalangi udara masuk.", highlightWord: "ngalangi udara" },
+    { startSec: 11.26, endSec: 13.54, text: "Mesin butuh ratusan kilo udara tiap detik.", highlightWord: "ratusan kilo" },
+    { startSec: 14.04, endSec: 18.30, text: "Kalau kehalang, tenaganya turun, bahan bakar boros, mesin bisa batuk.", highlightWord: "bahan bakar boros" },
+    { startSec: 18.96, endSec: 22.08, text: "Terus kalau burung nabrak jaringnya, jaringnya pecah.", highlightWord: "jaringnya pecah" },
+    { startSec: 22.38, endSec: 26.08, text: "Pecahannya ikut kesedot, rusaknya lebih parah dari burungnya sendiri.", highlightWord: "lebih parah" },
+    { startSec: 26.08, endSec: 29.40, text: "Jadi mesinnya dibuat kuat, bukan ditutup.", highlightWord: "dibuat kuat" },
+    { startSec: 30.28, endSec: 33.32, text: "Sebelum boleh terbang, tiap mesin ditembak burung beneran.", highlightWord: "ditembak burung" },
+    { startSec: 33.88, endSec: 37.92, text: "Meriam udara nembakin burung 1,8 kilo ke mesin yang lagi nyala penuh.", highlightWord: "1,8 kilo" },
+    { startSec: 38.42, endSec: 40.92, text: "Mesinnya wajib tetap jalan, nggak boleh kebakaran.", highlightWord: "tetap jalan" },
+    { startSec: 41.94, endSec: 45.46, text: "Di Amerika, tabrakan burung kejadian 17.000 kali setahun.", highlightWord: "17.000 kali" },
+    { startSec: 46.10, endSec: 47.56, text: "Kebanyakan nggak bikin rusak apa-apa.", highlightWord: "nggak bikin rusak" },
+    { startSec: 48.10, endSec: 52.96, text: "Yang paling parah, tahun 2009, dua mesin mati sekaligus kena sekawanan angsa.", highlightWord: "dua mesin mati" },
+    { startSec: 52.96, endSec: 55.12, text: "Pesawatnya mendarat di Sungai Hudson.", highlightWord: "Sungai Hudson" },
+    { startSec: 56.20, endSec: 57.84, text: "155 orang selamat semua.", highlightWord: "155 orang" },
+    { startSec: 58.58, endSec: 60.82, text: "Jadi mesin bolong itu bukan lalai.", highlightWord: "bukan lalai" },
+    { startSec: 61.32, endSec: 61.84, text: "Itu dihitung.", highlightWord: "dihitung" },
+    { startSec: 62.50, endSec: 64.38, text: "Lo pernah lihat burung kesedot mesin pesawat?", highlightWord: "kesedot mesin" },
+    { startSec: 64.86, endSec: 65.80, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 66.42, endSec: 68.48, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const JaringMesinJetExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: JARING_MESIN_JET_CONFIG });

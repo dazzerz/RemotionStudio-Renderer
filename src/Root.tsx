@@ -160,6 +160,7 @@ import {
   ContrailExplainer,
   MakananPesawatExplainer,
   TelingaSakitExplainer,
+  JaringMesinJetExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1384,6 +1385,14 @@ export const RemotionRoot: React.FC = () => {
           id="TelingaSakitExplainer"
           component={TelingaSakitExplainer}
           durationInFrames={1555}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="JaringMesinJetExplainer"
+          component={JaringMesinJetExplainer}
+          durationInFrames={2066}
           fps={30}
           width={1080}
           height={1920}
