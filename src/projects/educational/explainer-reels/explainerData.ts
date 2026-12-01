@@ -2291,8 +2291,8 @@ export const JARING_MESIN_JET_CONFIG: ExplainerConfig = {
     { imagePath: "images/jaring-mesin-jet/scene2.jpg", startSec: 5.32, endSec: 9.34, panDirection: "right", callouts: [{ label: "Jaring Justru Lebih Bahaya", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#00F2FE" }] },
     { imagePath: "images/jaring-mesin-jet/scene3.jpg", startSec: 9.34, endSec: 18.96, panDirection: "in", callouts: [{ label: "Ratusan Kg Udara / Detik", labelX: 38, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 2.62, accentColor: "#FFE600" }] },
     { imagePath: "images/jaring-mesin-jet/scene4.jpg", startSec: 18.96, endSec: 26.08, panDirection: "left", callouts: [{ label: "Pecahan Jaring Lebih Parah", labelX: 62, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 3.42, accentColor: "#00F2FE" }] },
-    { imagePath: "images/jaring-mesin-jet/scene5.jpg", startSec: 26.08, endSec: 41.94, panDirection: "right", callouts: [{ label: "Burung 1,8 Kilo", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 7.80, accentColor: "#FFE600" }, { label: "Mesin Tetap Jalan", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 12.34, accentColor: "#00F2FE" }] },
-    { imagePath: "images/jaring-mesin-jet/scene6.jpg", startSec: 41.94, endSec: 58.58, panDirection: "in", callouts: [{ label: "17.000 Kali Setahun", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 1.90, accentColor: "#FFE600" }, { label: "155 Orang Selamat", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 14.26, accentColor: "#70FF00" }] },
+    { imagePath: "images/jaring-mesin-jet/scene5.jpg", startSec: 26.08, endSec: 41.94, panDirection: "right", callouts: [{ label: "Burung 1,8 Kilo", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 7.80, accentColor: "#FFE600" }, { label: "Mesin Tetap Jalan", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 12.34, accentColor: "#00F2FE" }] },
+    { imagePath: "images/jaring-mesin-jet/scene6.jpg", startSec: 41.94, endSec: 58.58, panDirection: "in", callouts: [{ label: "17.000 Kali Setahun", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 1.90, accentColor: "#FFE600" }, { label: "155 Orang Selamat", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 14.26, accentColor: "#70FF00" }] },
     { imagePath: "images/jaring-mesin-jet/scene7.jpg", startSec: 58.58, endSec: 66.42, panDirection: "in", callouts: [{ label: "Bukan Lalai, Itu Dihitung", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
     { imagePath: "images/jaring-mesin-jet/scene8.jpg", startSec: 66.42, endSec: 68.86, panDirection: "left", callouts: [{ label: "Like, Komen, Follow", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#70FF00" }] },
   ],
@@ -2325,3 +2325,61 @@ export const JARING_MESIN_JET_CONFIG: ExplainerConfig = {
 
 export const JaringMesinJetExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: JARING_MESIN_JET_CONFIG });
+
+export const RUTE_MELENGKUNG_CONFIG: ExplainerConfig = {
+  id: "RuteMelengkungExplainer",
+  audioPath: "audio/rute-melengkung/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 55.55,
+  hookLine1: "RUTE MELENGKUNG",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "BUKAN NYASAR?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: LENGKUNG LEBIH PENDEK!",
+  sourceText: "GeoFunGames; SpatialWorkflow; JetLagPlanner",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah lihat rute melengkung di layar kursi?",
+    startSec: 49.56,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/rute-melengkung/scene1.jpg", startSec: 0, endSec: 2.76, panDirection: "in", callouts: [{ label: "Rute Melengkung, Bukan Nyasar", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/rute-melengkung/scene2.jpg", startSec: 2.76, endSec: 7.22, panDirection: "right", callouts: [{ label: "Naik Ke Utara Dulu", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/rute-melengkung/scene3.jpg", startSec: 7.22, endSec: 15.78, panDirection: "in", callouts: [{ label: "Garis Lurus Lebih Jauh", labelX: 38, labelY: 40, anchorX: 50, anchorY: 58, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/rute-melengkung/scene4.jpg", startSec: 15.78, endSec: 21.28, panDirection: "left", callouts: [{ label: "10.850 Kilometer", labelX: 62, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 2.68, accentColor: "#00F2FE" }] },
+    { imagePath: "images/rute-melengkung/scene5.jpg", startSec: 21.28, endSec: 34.02, panDirection: "right", callouts: [{ label: "Selisih 1.940 Km", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 4.22, accentColor: "#FFE600" }, { label: "Lewat Alaska & Kanada", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 8.98, accentColor: "#00F2FE" }] },
+    { imagePath: "images/rute-melengkung/scene6.jpg", startSec: 34.02, endSec: 41.52, panDirection: "in", callouts: [{ label: "11.353 Kilometer", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 2.94, accentColor: "#FFE600" }] },
+    { imagePath: "images/rute-melengkung/scene7.jpg", startSec: 41.52, endSec: 49.56, panDirection: "in", callouts: [{ label: "Paling Hemat Bahan Bakar", labelX: 62, labelY: 39, anchorX: 50, anchorY: 57, delaySec: 0.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/rute-melengkung/scene8.jpg", startSec: 49.56, endSec: 55.55, panDirection: "left", callouts: [{ label: "Like, Komen, Follow", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 2.26, text: "Rute pesawat melengkung, bukan nyasar.", highlightWord: "melengkung" },
+    { startSec: 2.76, endSec: 5.04, text: "Di layar kursi, garisnya naik ke utara dulu.", highlightWord: "naik ke utara" },
+    { startSec: 5.42, endSec: 6.80, text: "Baru turun lagi dekat Jepang.", highlightWord: "dekat Jepang" },
+    { startSec: 7.22, endSec: 8.64, text: "Pilotnya nggak salah belok.", highlightWord: "salah belok" },
+    { startSec: 9.08, endSec: 10.02, text: "Bumi itu bulat.", highlightWord: "bulat" },
+    { startSec: 10.66, endSec: 12.12, text: "Jalan terpendeknya ikut melengkung.", highlightWord: "terpendeknya" },
+    { startSec: 12.50, endSec: 15.34, text: "Garis lurus di peta datar justru lebih jauh.", highlightWord: "lebih jauh" },
+    { startSec: 15.78, endSec: 17.14, text: "Contohnya New York ke Tokyo.", highlightWord: "New York ke Tokyo" },
+    { startSec: 17.72, endSec: 20.60, text: "Rute melengkungnya 10.850 kilometer.", highlightWord: "10.850" },
+    { startSec: 21.28, endSec: 24.86, text: "Garis lurus di peta 12.790 kilometer.", highlightWord: "12.790" },
+    { startSec: 25.50, endSec: 27.84, text: "Selisihnya 1.940 kilometer.", highlightWord: "1.940" },
+    { startSec: 28.40, endSec: 30.08, text: "Padahal kelihatannya muter jauh.", highlightWord: "muter jauh" },
+    { startSec: 30.26, endSec: 31.82, text: "Pesawatnya lewat Alaska dan Kanada.", highlightWord: "Alaska dan Kanada" },
+    { startSec: 32.12, endSec: 33.48, text: "Bukan langsung nyebrang samudra.", highlightWord: "nyebrang samudra" },
+    { startSec: 34.02, endSec: 35.60, text: "Jakarta ke Amsterdam juga begitu.", highlightWord: "Amsterdam" },
+    { startSec: 36.12, endSec: 39.12, text: "Jarak terpendeknya 11.353 kilometer.", highlightWord: "11.353" },
+    { startSec: 39.76, endSec: 40.90, text: "Berangkat ke barat laut dulu.", highlightWord: "barat laut" },
+    { startSec: 41.52, endSec: 43.44, text: "Jadi, lengkungan itu bukan jalan memutar.", highlightWord: "bukan jalan memutar" },
+    { startSec: 43.96, endSec: 45.78, text: "Itu jalan paling hemat bahan bakar.", highlightWord: "hemat bahan bakar" },
+    { startSec: 46.58, endSec: 48.78, text: "Rute pesawat melengkung, bukan nyasar.", highlightWord: "melengkung" },
+    { startSec: 49.56, endSec: 51.30, text: "Lo pernah lihat rute melengkung di layar kursi?", highlightWord: "rute melengkung" },
+    { startSec: 51.88, endSec: 52.64, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 53.20, endSec: 55.14, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const RuteMelengkungExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: RUTE_MELENGKUNG_CONFIG });
