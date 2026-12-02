@@ -2637,3 +2637,63 @@ export const PESAWAT_BISA_TERBANG_CONFIG: ExplainerConfig = {
 
 export const PesawatBisaTerbangExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: PESAWAT_BISA_TERBANG_CONFIG });
+
+export const TIRAI_JENDELA_CONFIG: ExplainerConfig = {
+  id: "TiraiJendelaExplainer",
+  audioPath: "audio/tirai-jendela-pesawat/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 62.29,
+  hookLine1: "KENAPA TIRAI",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "WAJIB DIBUKA?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: EVAKUASI CUMA 90 DETIK!",
+  sourceText: "EASA AMC1 CAT.OP.MPA.170; AirHelp; AeroCorner",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah ditegur pramugari soal tirai?",
+    startSec: 56.98,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/tirai-jendela-pesawat/scene1.jpg", startSec: 0, endSec: 6.16, panDirection: "in", callouts: [{ label: "Bukan Iseng, Ini Soal Nyawa", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 3.26, accentColor: "#FFE600" }] },
+    { imagePath: "images/tirai-jendela-pesawat/scene2.jpg", startSec: 6.16, endSec: 11.76, panDirection: "right", callouts: [{ label: "Fase Paling Rawan", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Kecelakaan Paling Sering", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.94, accentColor: "#00F2FE" }] },
+    { imagePath: "images/tirai-jendela-pesawat/scene3.jpg", startSec: 11.76, endSec: 17.14, panDirection: "in", callouts: [{ label: "Pramugari Lihat ke Luar", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ada Bahaya di Sisi Mana", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.94, accentColor: "#00F2FE" }] },
+    { imagePath: "images/tirai-jendela-pesawat/scene4.jpg", startSec: 17.14, endSec: 22.34, panDirection: "left", callouts: [{ label: "Sisi Bahaya Nggak Dibuka", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Dialihin ke Sisi Aman", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.0, accentColor: "#70FF00" }] },
+    { imagePath: "images/tirai-jendela-pesawat/scene5.jpg", startSec: 22.34, endSec: 31.62, panDirection: "right", callouts: [{ label: "Mata Disiapin Dulu", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Biar Nggak Silau atau Buta", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.5, accentColor: "#00F2FE" }] },
+    { imagePath: "images/tirai-jendela-pesawat/scene6.jpg", startSec: 31.62, endSec: 39.64, panDirection: "in", callouts: [{ label: "Lampu Kabin Direduoin", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.8, accentColor: "#FFE600" }, { label: "Tim Penyelamat Lihat ke Dalam", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.64, accentColor: "#00F2FE" }] },
+    { imagePath: "images/tirai-jendela-pesawat/scene7.jpg", startSec: 39.64, endSec: 46.36, panDirection: "in", callouts: [{ label: "Amerika: Prosedur Maskapai", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 1.3, accentColor: "#FFE600" }, { label: "Eropa: EASA yang Nyantumin", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.7, accentColor: "#00F2FE" }] },
+    { imagePath: "images/tirai-jendela-pesawat/scene8.jpg", startSec: 46.36, endSec: 62.29, panDirection: "left", callouts: [{ label: "Evakuasi Cuma 90 Detik", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 2.18, accentColor: "#FFE600" }, { label: "Cuma Pakai Setengah Pintu", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.72, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 2.82, text: "Kenapa tirai jendela wajib dibuka pas takeoff?", highlightWord: "wajib dibuka" },
+    { startSec: 3.26, endSec: 5.58, text: "Bukan pramugari iseng, ini soal nyawa.", highlightWord: "soal nyawa" },
+    { startSec: 6.16, endSec: 8.70, text: "Takeoff sama landing itu fase paling rawan,", highlightWord: "paling rawan" },
+    { startSec: 9.10, endSec: 11.18, text: "di sanalah kecelakaan paling sering kejadian.", highlightWord: "paling sering" },
+    { startSec: 11.76, endSec: 14.18, text: "Tirai dibuka biar pramugari bisa lihat ke luar,", highlightWord: "lihat ke luar" },
+    { startSec: 14.70, endSec: 16.54, text: "ada bahaya atau halangan di sisi mana.", highlightWord: "bahaya" },
+    { startSec: 17.14, endSec: 19.70, text: "Kalau satu sisi bahaya, pintu sisi itu nggak dibuka,", highlightWord: "nggak dibuka" },
+    { startSec: 20.14, endSec: 21.68, text: "penumpang dialihin ke sisi aman.", highlightWord: "sisi aman" },
+    { startSec: 22.34, endSec: 23.62, text: "Mata lo juga disiapin,", highlightWord: "disiapin" },
+    { startSec: 23.98, endSec: 25.92, text: "dari kabin terang ke siang terik,", highlightWord: "siang terik" },
+    { startSec: 26.18, endSec: 27.84, text: "atau kabin terang ke malam gelap,", highlightWord: "malam gelap" },
+    { startSec: 27.84, endSec: 30.98, text: "biar pas evakuasi lo nggak silau atau buta sesaat.", highlightWord: "nggak silau" },
+    { startSec: 31.62, endSec: 34.64, text: "Di malam hari lampu kabin juga diredupin buat alasan yang sama.", highlightWord: "direduoin" },
+    { startSec: 35.26, endSec: 37.40, text: "Tim penyelamat dari luar juga bisa lihat ke dalam,", highlightWord: "tim penyelamat" },
+    { startSec: 37.80, endSec: 39.00, text: "tahu harus nolong dari mana.", highlightWord: "nolong" },
+    { startSec: 39.64, endSec: 40.58, text: "Aturannya beda-beda,", highlightWord: "beda-beda" },
+    { startSec: 40.94, endSec: 42.96, text: "di Amerika ini prosedur maskapai,", highlightWord: "prosedur maskapai" },
+    { startSec: 43.34, endSec: 45.70, text: "di Eropa EASA yang nyantumin di briefing.", highlightWord: "EASA" },
+    { startSec: 46.36, endSec: 49.76, text: "Dan semua penumpang harus keluar cuma dalam 90 detik,", highlightWord: "90 detik" },
+    { startSec: 50.08, endSec: 51.46, text: "cuma pakai setengah pintu.", highlightWord: "setengah pintu" },
+    { startSec: 52.10, endSec: 54.34, text: "Jadi lain kali disuruh buka tirai, buka aja,", highlightWord: "buka aja" },
+    { startSec: 54.74, endSec: 56.50, text: "itu mata tambahan buat semua orang.", highlightWord: "mata tambahan" },
+    { startSec: 56.98, endSec: 58.80, text: "Lo pernah ditegur pramugari soal tirai?", highlightWord: "ditegur" },
+    { startSec: 59.06, endSec: 59.98, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 60.40, endSec: 61.86, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const TiraiJendelaExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: TIRAI_JENDELA_CONFIG });
