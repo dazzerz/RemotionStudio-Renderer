@@ -164,6 +164,7 @@ import {
   RuteMelengkungExplainer,
   TigaTujuhMaxExplainer,
   ModePesawatRikoExplainer,
+  ParasutPenumpangExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1420,6 +1421,14 @@ export const RemotionRoot: React.FC = () => {
           id="ModePesawatRikoExplainer"
           component={ModePesawatRikoExplainer}
           durationInFrames={1908}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="ParasutPenumpangExplainer"
+          component={ParasutPenumpangExplainer}
+          durationInFrames={2124}
           fps={30}
           width={1080}
           height={1920}

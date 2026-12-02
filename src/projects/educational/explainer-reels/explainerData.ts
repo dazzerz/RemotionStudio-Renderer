@@ -2524,7 +2524,7 @@ export const PARASUT_PENUMPANG_CONFIG: ExplainerConfig = {
   hookLine1Color: "#FFFFFF",
   hookLine2: "PARASUT?",
   hookLine2Color: "#FFE600",
-  bottomBadge: "FAKTANYA: PESAWATNYA SENDIRI JADI PARASUT!",
+  bottomBadge: "FAKTANYA: PINTUNYA AJA NGGAK BISA DIBUKA!",
   sourceText: "Boeing Statistical Summary 2016-2025; AeroCorner; FAA",
   ctaBanner: {
     actionText: "LIKE, KOMEN & FOLLOW!",
