@@ -2697,3 +2697,60 @@ export const TIRAI_JENDELA_CONFIG: ExplainerConfig = {
 
 export const TiraiJendelaExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: TIRAI_JENDELA_CONFIG });
+
+export const KABIN_DINGIN_CONFIG: ExplainerConfig = {
+  id: "KabinDinginExplainer",
+  audioPath: "audio/kabin-dingin/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 62.59,
+  hookLine1: "KENAPA KABIN",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "DINGIN BANGET?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: BUKAN AC-NYA RUSAK!",
+  sourceText: "Popular Science; ASTM International; CrewDaily",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo tim bawa jaket sendiri atau andelin selimut pesawat?",
+    startSec: 55.62,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/kabin-dingin/scene1.jpg", startSec: 0, endSec: 4.64, panDirection: "in", callouts: [{ label: "Bukan AC Rusak, Ini Sengaja", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 2.14, accentColor: "#FFE600" }] },
+    { imagePath: "images/kabin-dingin/scene3.jpg", startSec: 4.64, endSec: 16.5, panDirection: "right", callouts: [{ label: "Suhu Dijaga 21-24 Derajat", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 1.08, accentColor: "#FFE600" }, { label: "Kelembapan Cuma 10-20 Persen", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 6.24, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kabin-dingin/scene4.jpg", startSec: 16.5, endSec: 26.64, panDirection: "in", callouts: [{ label: "Tekanan Setara 6.000-8.000 Kaki", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 3.56, accentColor: "#FFE600" }, { label: "Oksigen Seperempat Lebih Sedikit", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 7.64, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kabin-dingin/scene6.jpg", startSec: 26.64, endSec: 35.08, panDirection: "left", callouts: [{ label: "Udara Hangat Bikin Gampang Pingsan", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.42, accentColor: "#FFE600" }, { label: "Kabin Dingin, Jantung Lebih Tenang", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.34, accentColor: "#70FF00" }] },
+    { imagePath: "images/kabin-dingin/scene7.jpg", startSec: 35.08, endSec: 41.7, panDirection: "in", callouts: [{ label: "Mual Berkurang", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 1.84, accentColor: "#FFE600" }, { label: "Tetap Waspada Saat Evakuasi", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.14, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kabin-dingin/scene5.jpg", startSec: 41.7, endSec: 47.06, panDirection: "right", callouts: [{ label: "Di Luar Minus 50 Derajat", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 1.2, accentColor: "#FFE600" }, { label: "Kursi Jendela Paling Dingin", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.16, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kabin-dingin/scene2.jpg", startSec: 47.06, endSec: 55.12, panDirection: "in", callouts: [{ label: "Pramugari Selalu Pakai Jaket", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.52, accentColor: "#FFE600" }, { label: "Bawa Jaket Sendiri Aja", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.34, accentColor: "#70FF00" }] },
+    { imagePath: "images/kabin-dingin/scene8.jpg", startSec: 55.12, endSec: 62.59, panDirection: "left", callouts: [{ label: "Tim Jaket atau Tim Selimut?", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.5, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.78, accentColor: "#00F2FE" }] },
+  ],
+  subtitles: [
+    { startSec: 0.0, endSec: 1.64, text: "Kenapa kabin pesawat dingin banget?", highlightWord: "dingin banget" },
+    { startSec: 2.14, endSec: 4.02, text: "Bukan AC-nya rusak, ini sengaja.", highlightWord: "ini sengaja" },
+    { startSec: 4.64, endSec: 7.92, text: "Kabin dijaga di 21 sampai 24 derajat,", highlightWord: "21 sampai 24 derajat" },
+    { startSec: 8.08, endSec: 9.68, text: "dan udaranya kering banget,", highlightWord: "kering banget" },
+    { startSec: 10.12, endSec: 12.46, text: "kelembapannya cuma 10 sampai 20 persen.", highlightWord: "10 sampai 20 persen" },
+    { startSec: 13.08, endSec: 15.9, text: "Makanya dinginnya kerasa lebih nusuk dari suhu aslinya.", highlightWord: "lebih nusuk" },
+    { startSec: 16.5, endSec: 17.88, text: "Alasannya soal oksigen,", highlightWord: "oksigen" },
+    { startSec: 18.56, endSec: 21.84, text: "kabin ditekan setara ketinggian 6.000 sampai 8.000 kaki.", highlightWord: "6.000 sampai 8.000 kaki" },
+    { startSec: 22.34, endSec: 25.94, text: "Jadi oksigen yang lo hirup sekitar seperempat lebih sedikit dari di darat.", highlightWord: "seperempat lebih sedikit" },
+    { startSec: 26.52, endSec: 28.62, text: "Di udara hangat, pembuluh darah melebar,", highlightWord: "pembuluh darah" },
+    { startSec: 29.02, endSec: 31.38, text: "tekanan darah turun, dan orang gampang pingsan.", highlightWord: "gampang pingsan" },
+    { startSec: 31.98, endSec: 35.08, text: "Kabin dingin bikin jantung lo lebih tenang dan napas lo stabil.", highlightWord: "lebih tenang" },
+    { startSec: 35.9, endSec: 37.7, text: "Udara dingin juga bikin mual berkurang,", highlightWord: "mual berkurang" },
+    { startSec: 38.0, endSec: 40.84, text: "dan lo tetap waspada kalau ada turbulensi atau evakuasi.", highlightWord: "tetap waspada" },
+    { startSec: 41.7, endSec: 44.3, text: "Di luar jendela suhunya minus 50 derajat,", highlightWord: "minus 50 derajat" },
+    { startSec: 44.64, endSec: 46.68, text: "dan kursi jendela itu yang paling dingin.", highlightWord: "paling dingin" },
+    { startSec: 47.06, endSec: 50.28, text: "Makanya pramugari selalu pakai jaket, walau di luar panas terik.", highlightWord: "pakai jaket" },
+    { startSec: 50.74, endSec: 53.1, text: "Jadi lain kali terbang, bawa jaket sendiri,", highlightWord: "bawa jaket sendiri" },
+    { startSec: 53.56, endSec: 55.12, text: "jangan andelin selimut pesawat.", highlightWord: "selimut pesawat" },
+    { startSec: 55.62, endSec: 58.44, text: "Lo tim bawa jaket sendiri atau andelin selimut pesawat?", highlightWord: "tim bawa jaket" },
+    { startSec: 58.9, endSec: 59.8, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 60.26, endSec: 62.14, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const KabinDinginExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: KABIN_DINGIN_CONFIG });
