@@ -2754,3 +2754,60 @@ export const KABIN_DINGIN_CONFIG: ExplainerConfig = {
 
 export const KabinDinginExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: KABIN_DINGIN_CONFIG });
+
+export const KOPI_PESAWAT_CONFIG: ExplainerConfig = {
+  id: "KopiPesawatExplainer",
+  audioPath: "audio/kopi-pesawat/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 56.30,
+  hookLine1: "PRAMUGARI NGGAK MINUM",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "KOPI?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: BUKAN KARENA PAHIT!",
+  sourceText: "EPA; Hunter College; Int J Environ Res Public Health",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo masih berani minum kopi pesawat abis ini?",
+    startSec: 51.10,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/kopi-pesawat/scene1.jpg", startSec: 0, endSec: 5.16, panDirection: "in", callouts: [{ label: "Bukan Karena Pahit", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 2.18, accentColor: "#FFE600" }] },
+    { imagePath: "images/kopi-pesawat/scene2.jpg", startSec: 5.16, endSec: 10.20, panDirection: "right", callouts: [{ label: "Tangki Air Pesawat", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Sama Dengan Keran Toilet", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.82, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kopi-pesawat/scene3.jpg", startSec: 10.20, endSec: 14.90, panDirection: "in", callouts: [{ label: "Hampir Tidak Pernah Minum", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Pilih Air Botolan", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.18, accentColor: "#70FF00" }] },
+    { imagePath: "images/kopi-pesawat/scene4.jpg", startSec: 14.90, endSec: 25.80, panDirection: "left", callouts: [{ label: "13% Ada Bakteri Coliform", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "2 Pesawat Ada E Coli", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.48, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kopi-pesawat/scene5.jpg", startSec: 25.80, endSec: 32.38, panDirection: "right", callouts: [{ label: "Air Nggak Mendidih Sempurna", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.62, accentColor: "#FFE600" }, { label: "Mendidih Cuma 92 Derajat", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.10, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kopi-pesawat/scene6.jpg", startSec: 32.38, endSec: 39.26, panDirection: "in", callouts: [{ label: "Tes Bakteri Setahun Sekali", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Penerbangan Jauh Lebih Kotor", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.44, accentColor: "#70FF00" }] },
+    { imagePath: "images/kopi-pesawat/scene7.jpg", startSec: 39.26, endSec: 46.22, panDirection: "left", callouts: [{ label: "Belum Ada Laporan Orang Sakit", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 2.48, accentColor: "#FFE600" }, { label: "Air Botolan Itu Aman", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.74, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kopi-pesawat/scene8.jpg", startSec: 46.22, endSec: 56.30, panDirection: "in", callouts: [{ label: "Pesan Air Botolan Aja", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 1.72, text: "Kenapa pramugari nggak minum kopi pesawat?", highlightWord: "kopi pesawat" },
+    { startSec: 2.18, endSec: 4.78, text: "Bukan karena kopinya pahit, tapi karena airnya.", highlightWord: "airnya" },
+    { startSec: 5.16, endSec: 7.80, text: "Kopi dan teh di pesawat itu dari tangki air pesawat,", highlightWord: "tangki air pesawat" },
+    { startSec: 7.98, endSec: 10.20, text: "Tangki yang sama dengan keran toilet.", highlightWord: "keran toilet" },
+    { startSec: 10.70, endSec: 13.10, text: "Pramugari sendiri bilang mereka hampir tidak pernah minum,", highlightWord: "tidak pernah minum" },
+    { startSec: 13.38, endSec: 14.40, text: "Mereka pilih air botolan.", highlightWord: "air botolan" },
+    { startSec: 14.90, endSec: 17.50, text: "Sampel EPA tahun 2004 nemu 13 persen", highlightWord: "13 persen" },
+    { startSec: 17.50, endSec: 20.10, text: "dari 158 pesawat ada bakteri coliform.", highlightWord: "bakteri coliform" },
+    { startSec: 20.38, endSec: 21.78, text: "Dua pesawat malah ada E coli.", highlightWord: "E coli" },
+    { startSec: 22.30, endSec: 25.80, text: "Studi 2019 juga masih nemu E coli di air maskapai besar.", highlightWord: "E coli" },
+    { startSec: 26.42, endSec: 27.90, text: "Airnya juga tidak mendidih sempurna.", highlightWord: "tidak mendidih" },
+    { startSec: 27.90, endSec: 32.10, text: "Di ketinggian, air mendidih di 92 derajat, bukan 100 derajat.", highlightWord: "92 derajat" },
+    { startSec: 32.38, endSec: 35.30, text: "Aturan EPA cuma mewajibkan tes bakteri minimal setahun sekali.", highlightWord: "setahun sekali" },
+    { startSec: 35.82, endSec: 38.84, text: "Dan penerbangan jauh, airnya lebih kotor dari penerbangan pendek.", highlightWord: "lebih kotor" },
+    { startSec: 39.26, endSec: 41.34, text: "Tenang dulu, ini bukan berarti lo pasti sakit.", highlightWord: "pasti sakit" },
+    { startSec: 41.74, endSec: 44.00, text: "Belum ada laporan orang sakit gara-gara kopi pesawat,", highlightWord: "Belum ada laporan" },
+    { startSec: 44.00, endSec: 45.82, text: "Dan air botolan di pesawat itu aman.", highlightWord: "aman" },
+    { startSec: 46.22, endSec: 48.70, text: "Tapi lain kali, lo bisa pesan air botolan aja.", highlightWord: "air botolan" },
+    { startSec: 49.14, endSec: 50.52, text: "Kopinya tunggu sampai mendarat.", highlightWord: "sampai mendarat" },
+    { startSec: 51.10, endSec: 52.80, text: "Lo masih berani minum kopi pesawat abis ini?", highlightWord: "masih berani" },
+    { startSec: 53.32, endSec: 54.12, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 54.68, endSec: 55.94, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const KopiPesawatExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: KOPI_PESAWAT_CONFIG });
