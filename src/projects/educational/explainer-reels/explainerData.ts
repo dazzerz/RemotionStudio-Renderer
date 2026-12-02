@@ -2575,3 +2575,65 @@ export const PARASUT_PENUMPANG_CONFIG: ExplainerConfig = {
 
 export const ParasutPenumpangExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: PARASUT_PENUMPANG_CONFIG });
+
+export const PESAWAT_BISA_TERBANG_CONFIG: ExplainerConfig = {
+  id: "PesawatBisaTerbangExplainer",
+  audioPath: "audio/pesawat-bisa-terbang/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 56.95,
+  hookLine1: "KENAPA PESAWAT",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "BISA TERBANG?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: SAYAPNYA YANG NGATUR UDARA!",
+  sourceText: "Qantas A380; The Engineer's Notebook; LIFE LAPS",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo dulu ngira pesawat bisa terbang karena apa?",
+    startSec: 51.44,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/pesawat-bisa-terbang/scene1.jpg", startSec: 0, endSec: 6.78, panDirection: "in", callouts: [{ label: "570 Ton", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Setara 440 Toyota Corolla", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pesawat-bisa-terbang/scene2.jpg", startSec: 6.78, endSec: 16.5, panDirection: "right", callouts: [{ label: "Thrust = Dorong Maju", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Udara Atas Lebih Cepat", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.3, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pesawat-bisa-terbang/scene3.jpg", startSec: 16.5, endSec: 24.54, panDirection: "in", callouts: [{ label: "Sayap Dorong Udara ke Bawah", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Lift Lebih Gede dari Berat", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.1, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pesawat-bisa-terbang/scene4.jpg", startSec: 24.54, endSec: 30.58, panDirection: "left", callouts: [{ label: "Lift = Berat", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Thrust = Hambatan", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 1.9, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pesawat-bisa-terbang/scene5.jpg", startSec: 30.58, endSec: 36, panDirection: "right", callouts: [{ label: "Kecepatan 2x Lipat", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 2.2, accentColor: "#FFE600" }, { label: "Lift 4x Lipat", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.7, accentColor: "#70FF00" }] },
+    { imagePath: "images/pesawat-bisa-terbang/scene6.jpg", startSec: 36, endSec: 39.3, panDirection: "in", callouts: [{ label: "Butuh Landasan Panjang", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pesawat-bisa-terbang/scene7.jpg", startSec: 39.3, endSec: 44.7, panDirection: "in", callouts: [{ label: "Terlalu Pelan, Udara Lepas", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Lift Hilang = Stall", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pesawat-bisa-terbang/scene8.jpg", startSec: 44.7, endSec: 56.95, panDirection: "left", callouts: [{ label: "Bukan Sulap, Cuma Mainin Udara", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Kirim ke Temen Lo yang Masih Heran", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 8.2, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 2.44, text: "Pesawat 570 ton, kok bisa terbang?", highlightWord: "570 ton" },
+    { startSec: 2.80, endSec: 3.96, text: "Bukan karena ringan,", highlightWord: "ringan" },
+    { startSec: 4.04, endSec: 6.38, text: "tapi karena sayapnya ngatur udara.", highlightWord: "sayapnya ngatur udara" },
+    { startSec: 6.78, endSec: 8.36, text: "Mesin dorong pesawat maju,", highlightWord: "dorong" },
+    { startSec: 8.36, endSec: 9.46, text: "itu namanya thrust.", highlightWord: "thrust" },
+    { startSec: 10.06, endSec: 12.54, text: "Sayap yang melengkung bikin udara di atas lebih cepat.", highlightWord: "lebih cepat" },
+    { startSec: 12.90, endSec: 13.62, text: "Tekanannya turun,", highlightWord: "turun" },
+    { startSec: 13.94, endSec: 16.00, text: "sayap ketarik ke atas, itu lift.", highlightWord: "lift" },
+    { startSec: 16.50, endSec: 18.12, text: "Sayap juga dorong udara ke bawah.", highlightWord: "ke bawah" },
+    { startSec: 18.50, endSec: 20.14, text: "Udara balas dorong sayap ke atas.", highlightWord: "balas dorong" },
+    { startSec: 20.64, endSec: 21.90, text: "Pas lift udah lebih gede", highlightWord: "lebih gede" },
+    { startSec: 21.90, endSec: 23.90, text: "dari berat pesawat, pesawat naik.", highlightWord: "pesawat naik" },
+    { startSec: 24.54, endSec: 26.42, text: "Di udara, lift sama dengan berat.", highlightWord: "sama dengan berat" },
+    { startSec: 26.42, endSec: 28.22, text: "Thrust sama dengan hambatan.", highlightWord: "hambatan" },
+    { startSec: 28.70, endSec: 29.64, text: "Pesawat melayang stabil.", highlightWord: "melayang stabil" },
+    { startSec: 30.58, endSec: 32.42, text: "Makin cepat, lift makin kuat.", highlightWord: "makin kuat" },
+    { startSec: 32.76, endSec: 34.00, text: "Dua kali lipat kecepatan,", highlightWord: "dua kali lipat" },
+    { startSec: 34.30, endSec: 35.66, text: "lift empat kali lipat.", highlightWord: "empat kali lipat" },
+    { startSec: 36.00, endSec: 38.70, text: "Makanya pesawat butuh landasan panjang buat ngebut dulu.", highlightWord: "landasan panjang" },
+    { startSec: 39.30, endSec: 41.52, text: "Kalau terlalu pelan, udara lepas dari sayap.", highlightWord: "terlalu pelan" },
+    { startSec: 41.86, endSec: 44.06, text: "Lift hilang, itu namanya stall.", highlightWord: "stall" },
+    { startSec: 44.70, endSec: 46.24, text: "Jadi pesawat terbang bukan sulap.", highlightWord: "bukan sulap" },
+    { startSec: 46.62, endSec: 47.98, text: "Dia cuma pinter mainin udara.", highlightWord: "pinter mainin udara" },
+    { startSec: 48.54, endSec: 50.98, text: "Pesawat 570 ton, kok bisa terbang?", highlightWord: "570 ton" },
+    { startSec: 51.44, endSec: 52.56, text: "Sekarang lo udah tau jawabannya.", highlightWord: "tau jawabannya" },
+    { startSec: 52.92, endSec: 54.40, text: "Kirim ke temen lo yang masih heran.", highlightWord: "masih heran" },
+    { startSec: 54.40, endSec: 56.52, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const PesawatBisaTerbangExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: PESAWAT_BISA_TERBANG_CONFIG });
