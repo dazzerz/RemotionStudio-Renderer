@@ -46,6 +46,11 @@ import {
   FPS as KUCING_OJOL_FPS,
   TOTAL_FRAMES as KUCING_OJOL_FRAMES,
 } from "./projects/character-animation/kucing-ojol-drama/scenes";
+import {
+  FPS as WARKOP_EP1_FPS,
+  TOTAL_FRAMES as WARKOP_EP1_FRAMES,
+  WarkopMeongEp1,
+} from "./projects/character-animation/warkop-meong-ep1/WarkopMeongEp1";
 import { NcekInvestPOV } from "./projects/motion-graphics/ncek-invest/NcekInvestPOV";
 import { GajiHabisPOV } from "./projects/motion-graphics/gaji-habis/GajiHabisPOV";
 import { TOTAL_FRAMES as GAJI_HABIS_FRAMES } from "./projects/motion-graphics/gaji-habis/scenes";
@@ -594,6 +599,14 @@ export const RemotionRoot: React.FC = () => {
           component={KucingOjolDrama}
           durationInFrames={KUCING_OJOL_FRAMES}
           fps={KUCING_OJOL_FPS}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="WarkopMeongEp1"
+          component={WarkopMeongEp1}
+          durationInFrames={WARKOP_EP1_FRAMES}
+          fps={WARKOP_EP1_FPS}
           width={1080}
           height={1920}
         />
