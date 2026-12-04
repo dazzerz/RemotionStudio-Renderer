@@ -51,6 +51,9 @@ import {
   TOTAL_FRAMES as WARKOP_EP1_FRAMES,
   WarkopMeongEp1,
 } from "./projects/character-animation/warkop-meong-ep1/WarkopMeongEp1";
+import {
+  WarkopMeongEp1V2,
+} from "./projects/character-animation/warkop-meong-ep1-v2/WarkopMeongEp1V2";
 import { NcekInvestPOV } from "./projects/motion-graphics/ncek-invest/NcekInvestPOV";
 import { GajiHabisPOV } from "./projects/motion-graphics/gaji-habis/GajiHabisPOV";
 import { TOTAL_FRAMES as GAJI_HABIS_FRAMES } from "./projects/motion-graphics/gaji-habis/scenes";
@@ -607,6 +610,14 @@ export const RemotionRoot: React.FC = () => {
           component={WarkopMeongEp1}
           durationInFrames={WARKOP_EP1_FRAMES}
           fps={WARKOP_EP1_FPS}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="WarkopMeongEp1V2"
+          component={WarkopMeongEp1V2}
+          durationInFrames={1560}
+          fps={30}
           width={1080}
           height={1920}
         />
