@@ -183,6 +183,7 @@ import {
   PilotTidurKokpitExplainer,
   SabukVentilasiKotorExplainer,
   PowerbankBagasiExplainer,
+  AsbakToiletPesawatExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1246,7 +1247,7 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="JendelaBulatExplainer"
           component={JendelaBulatExplainer}
-          durationInFrames={1635}
+          durationInFrames={1706}
           fps={30}
           width={1080}
           height={1920}
@@ -1543,6 +1544,14 @@ export const RemotionRoot: React.FC = () => {
           id="PowerbankBagasiExplainer"
           component={PowerbankBagasiExplainer}
           durationInFrames={1752}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="AsbakToiletPesawatExplainer"
+          component={AsbakToiletPesawatExplainer}
+          durationInFrames={1761}
           fps={30}
           width={1080}
           height={1920}
