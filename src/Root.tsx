@@ -178,6 +178,9 @@ import {
   KabinDinginExplainer,
   KopiPesawatExplainer,
   PilotMakanBedaExplainer,
+  MejaLipatKotorExplainer,
+  KantongKursiKotorExplainer,
+  PilotTidurKokpitExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1498,6 +1501,30 @@ export const RemotionRoot: React.FC = () => {
           id="PilotMakanBedaExplainer"
           component={PilotMakanBedaExplainer}
           durationInFrames={1831}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="MejaLipatKotorExplainer"
+          component={MejaLipatKotorExplainer}
+          durationInFrames={1982}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="KantongKursiKotorExplainer"
+          component={KantongKursiKotorExplainer}
+          durationInFrames={1668}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="PilotTidurKokpitExplainer"
+          component={PilotTidurKokpitExplainer}
+          durationInFrames={1970}
           fps={30}
           width={1080}
           height={1920}
