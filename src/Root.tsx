@@ -181,6 +181,8 @@ import {
   MejaLipatKotorExplainer,
   KantongKursiKotorExplainer,
   PilotTidurKokpitExplainer,
+  SabukVentilasiKotorExplainer,
+  PowerbankBagasiExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1525,6 +1527,22 @@ export const RemotionRoot: React.FC = () => {
           id="PilotTidurKokpitExplainer"
           component={PilotTidurKokpitExplainer}
           durationInFrames={1970}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="SabukVentilasiKotorExplainer"
+          component={SabukVentilasiKotorExplainer}
+          durationInFrames={1901}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="PowerbankBagasiExplainer"
+          component={PowerbankBagasiExplainer}
+          durationInFrames={1752}
           fps={30}
           width={1080}
           height={1920}
