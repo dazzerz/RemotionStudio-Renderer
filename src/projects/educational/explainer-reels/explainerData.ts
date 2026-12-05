@@ -2811,3 +2811,58 @@ export const KOPI_PESAWAT_CONFIG: ExplainerConfig = {
 
 export const KopiPesawatExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: KOPI_PESAWAT_CONFIG });
+
+export const PILOT_MAKAN_BEDA_CONFIG: ExplainerConfig = {
+  id: "PilotMakanBedaExplainer",
+  audioPath: "audio/pilot-makan-beda/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 61.02,
+  hookLine1: "PILOT NGGAK BOLEH",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "MAKAN SAMA?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: ATURAN DEMI KESELAMATAN!",
+  sourceText: "The Lancet 1975; CDC MMWR; Simple Flying",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah merhatiin pilot makan apa di pesawat?",
+    startSec: 55.30,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/pilot-makan-beda/scene1.jpg", startSec: 0, endSec: 5.02, panDirection: "in", callouts: [{ label: "Pilot Makan Beda Menu", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pilot-makan-beda/scene2.jpg", startSec: 5.02, endSec: 10.38, panDirection: "right", callouts: [{ label: "Makanan Beracun", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Dua Pilot Tumbang", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.14, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pilot-makan-beda/scene3.jpg", startSec: 10.38, endSec: 16.58, panDirection: "in", callouts: [{ label: "Kapten & Kopilot Beda Menu", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Dimasak Juru Masak Beda", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 1.48, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pilot-makan-beda/scene4.jpg", startSec: 16.58, endSec: 21.98, panDirection: "left", callouts: [{ label: "Kejadian 1975", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pilot-makan-beda/scene5.jpg", startSec: 21.98, endSec: 29.76, panDirection: "right", callouts: [{ label: "196 Penumpang Sakit", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "140 Masuk Rumah Sakit", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.50, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pilot-makan-beda/scene6.jpg", startSec: 29.76, endSec: 36.14, panDirection: "in", callouts: [{ label: "Pilot Makan Steak", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pilot-makan-beda/scene7.jpg", startSec: 36.14, endSec: 49.16, panDirection: "left", callouts: [{ label: "Bukan Hukum FAA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Kelas Satu vs Kelas Bisnis", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 8.78, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pilot-makan-beda/scene8.jpg", startSec: 49.16, endSec: 61.02, panDirection: "in", callouts: [{ label: "Like, Komen, Follow", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 1.86, text: "Kenapa pilot nggak makan menu yang sama?", highlightWord: "menu yang sama" },
+    { startSec: 2.30, endSec: 4.42, text: "Bukan soal selera, ini soal keselamatan.", highlightWord: "keselamatan" },
+    { startSec: 5.02, endSec: 7.88, text: "Kalau makanannya beracun, dua pilot bisa tumbang bareng.", highlightWord: "tumbang bareng" },
+    { startSec: 8.16, endSec: 9.76, text: "Dan nggak ada yang nerbangin pesawat.", highlightWord: "nerbangin pesawat" },
+    { startSec: 10.38, endSec: 11.26, text: "Aturannya simpel.", highlightWord: "simpel" },
+    { startSec: 11.86, endSec: 16.06, text: "Kapten dan kopilot harus makan beda menu, dimasak juru masak yang beda.", highlightWord: "beda menu" },
+    { startSec: 16.58, endSec: 18.22, text: "Ini gara-gara kejadian tahun 1975.", highlightWord: "1975" },
+    { startSec: 19.02, endSec: 21.34, text: "Pesawat Japan Airlines terbang dari Tokyo ke Paris.", highlightWord: "Japan Airlines" },
+    { startSec: 21.98, endSec: 26.16, text: "Omelet hamnya kena bakteri staph, 196 penumpang sakit,", highlightWord: "196 penumpang" },
+    { startSec: 26.48, endSec: 29.18, text: "lebih dari 140 di antaranya masuk rumah sakit.", highlightWord: "140" },
+    { startSec: 29.76, endSec: 32.68, text: "Untungnya, pilot waktu itu makan steak, bukan omelet.", highlightWord: "makan steak" },
+    { startSec: 33.08, endSec: 35.48, text: "Mereka tetap sehat, dan pesawat selamat mendarat.", highlightWord: "selamat mendarat" },
+    { startSec: 36.14, endSec: 39.86, text: "Sejak itu, maskapai di seluruh dunia mewajibkan menu yang beda.", highlightWord: "mewajibkan" },
+    { startSec: 40.40, endSec: 44.26, text: "Ini bukan hukum FAA, tapi kebijakan maskapai yang ditaati semua pilot.", highlightWord: "bukan hukum FAA" },
+    { startSec: 44.92, endSec: 48.34, text: "Kapten biasanya dapat menu kelas satu, kopilot menu kelas bisnis.", highlightWord: "kelas satu" },
+    { startSec: 49.16, endSec: 52.14, text: "Jadi lain kali lo lihat pilot makan beda, itu bukan gengsi.", highlightWord: "bukan gengsi" },
+    { startSec: 52.62, endSec: 54.64, text: "Itu supaya pesawat lo tetap ada yang nerbangin.", highlightWord: "nerbangin" },
+    { startSec: 55.30, endSec: 57.26, text: "Lo pernah merhatiin pilot makan apa di pesawat?", highlightWord: "merhatiin pilot" },
+    { startSec: 57.82, endSec: 58.70, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 59.24, endSec: 60.50, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const PilotMakanBedaExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: PILOT_MAKAN_BEDA_CONFIG });
