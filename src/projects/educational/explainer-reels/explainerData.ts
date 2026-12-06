@@ -3324,3 +3324,113 @@ export const PILOT_BERJENGGOT_CONFIG: ExplainerConfig = {
 
 export const PilotBerjenggotExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: PILOT_BERJENGGOT_CONFIG });
+
+export const PINTU_DARURAT_SAYAP_CONFIG: ExplainerConfig = {
+  id: "PintuDaruratSayapExplainer",
+  audioPath: "audio/pintu-darurat-sayap/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 60.41,
+  hookLine1: "PINTU DARURAT",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "ATAS SAYAP",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: 90 DETIK, SETENGAH PINTU!",
+  sourceText: "FAA 14 CFR 25.803; Wikipedia",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah duduk di baris pintu darurat?",
+    startSec: 53.32,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/pintu-darurat-sayap/scene1.jpg", startSec: 0, endSec: 6.00, panDirection: "in", callouts: [{ label: "Pintu Kecil Banget", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 2.2, accentColor: "#FFE600" }] },
+    { imagePath: "images/pintu-darurat-sayap/scene2.jpg", startSec: 6.00, endSec: 10.96, panDirection: "right", callouts: [{ label: "90 DETIK", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 2.5, accentColor: "#FFE600" }, { label: "SETENGAH PINTU", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.2, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pintu-darurat-sayap/scene3.jpg", startSec: 10.96, endSec: 21.18, panDirection: "in", callouts: [{ label: "LO SENDIRI YANG BUKA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 6.5, accentColor: "#FFE600" }, { label: "SELF-HELP EXIT", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 8.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pintu-darurat-sayap/scene4.jpg", startSec: 21.18, endSec: 29.20, panDirection: "left", callouts: [{ label: "HANYA YANG MAMPU", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 5.3, accentColor: "#FFE600" }, { label: "BUKAN ANAK-ANAK", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 7.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pintu-darurat-sayap/scene5.jpg", startSec: 29.20, endSec: 35.34, panDirection: "right", callouts: [{ label: "KAIT KUNING", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 1.3, accentColor: "#FFE600" }, { label: "TALI KE RAKIT", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.3, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pintu-darurat-sayap/scene6.jpg", startSec: 35.34, endSec: 44.68, panDirection: "in", callouts: [{ label: "SAYAP LICIN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.9, accentColor: "#FFE600" }, { label: "ATURAN 1967", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.5, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pintu-darurat-sayap/scene7.jpg", startSec: 44.68, endSec: 52.66, panDirection: "left", callouts: [{ label: "SYARAT UJI, BUKAN JANJI", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 1.8, accentColor: "#FFE600" }, { label: "HITUNGAN NGGAK MASUK", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 6.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pintu-darurat-sayap/scene8.jpg", startSec: 52.66, endSec: 60.41, panDirection: "in", callouts: [{ label: "LO PERNAH DUDUK DI SINI?", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.7, accentColor: "#FFE600" }, { label: "Like, Komen, Follow", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.4, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 1.98, text: "Kenapa ada pintu darurat di atas sayap?", highlightWord: "pintu darurat di atas sayap" },
+    { startSec: 2.22, endSec: 3.52, text: "Padahal pintunya kecil banget.", highlightWord: "kecil banget" },
+    { startSec: 4.16, endSec: 6.00, text: "Jawabannya ada di aturan 90 detik.", highlightWord: "aturan 90 detik" },
+    { startSec: 6.82, endSec: 10.96, text: "Semua penumpang harus bisa keluar dalam 90 detik, cuma pakai setengah pintu.", highlightWord: "setengah pintu" },
+    { startSec: 11.38, endSec: 13.56, text: "Pintu atas sayap ini yang bikin hitungannya masuk.", highlightWord: "hitungannya masuk" },
+    { startSec: 14.18, endSec: 15.28, text: "Tapi ada yang bikin kaget.", highlightWord: "bikin kaget" },
+    { startSec: 15.72, endSec: 18.96, text: "Pintu ini bukan dibuka pramugari. Lo sendiri yang buka.", highlightWord: "Lo sendiri yang buka" },
+    { startSec: 19.38, endSec: 21.18, text: "Itu namanya self-help exit.", highlightWord: "self-help exit" },
+    { startSec: 21.56, endSec: 23.98, text: "Pramugari cuma ngajarin, sisanya tugas lo.", highlightWord: "cuma ngajarin" },
+    { startSec: 24.52, endSec: 28.22, text: "Makanya kursi baris pintu darurat cuma buat yang mampu bantu evakuasi,", highlightWord: "mampu bantu evakuasi" },
+    { startSec: 28.52, endSec: 29.20, text: "bukan anak-anak.", highlightWord: "bukan anak-anak" },
+    { startSec: 29.20, endSec: 32.00, text: "Terus kait kuning kecil di atas sayap.", highlightWord: "kait kuning" },
+    { startSec: 32.26, endSec: 35.34, text: "Itu buat tali menuju rakit penyelamat pas pendaratan di air.", highlightWord: "tali menuju rakit" },
+    { startSec: 35.72, endSec: 38.46, text: "Sayapnya licin, talinya yang nuntun lo ke rakit.", highlightWord: "talinya yang nuntun" },
+    { startSec: 39.16, endSec: 41.86, text: "Aturan 90 detik ditetapkan tahun 1967,", highlightWord: "tahun 1967" },
+    { startSec: 42.64, endSec: 44.68, text: "diuji dalam gelap dengan pesawat penuh.", highlightWord: "dalam gelap" },
+    { startSec: 45.22, endSec: 48.32, text: "Jujur, 90 detik itu syarat uji sertifikasi,", highlightWord: "syarat uji sertifikasi" },
+    { startSec: 48.54, endSec: 49.90, text: "bukan janji evakuasi nyata.", highlightWord: "bukan janji" },
+    { startSec: 50.40, endSec: 52.66, text: "Tapi tanpa pintu ini, hitungannya nggak masuk.", highlightWord: "hitungannya nggak masuk" },
+    { startSec: 53.32, endSec: 54.78, text: "Lo pernah duduk di baris pintu darurat?", highlightWord: "baris pintu darurat" },
+    { startSec: 55.24, endSec: 56.46, text: "Pramugari nanya apa ke lo?", highlightWord: "nanya apa ke lo" },
+    { startSec: 56.98, endSec: 57.76, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 57.76, endSec: 60.04, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const PintuDaruratSayapExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: PINTU_DARURAT_SAYAP_CONFIG });
+
+export const PINTU_TOILET_LUAR_CONFIG: ExplainerConfig = {
+  id: "PintuToiletLuarExplainer",
+  audioPath: "audio/pintu-toilet-luar/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 53.03,
+  hookLine1: "PINTU TOILET",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "BISA DIBUKA",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: TIDAK ADA YANG BOLEH TERJEBAK!",
+  sourceText: "FAA 14 CFR 25.820; Islands",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo baru tahu soal kait rahasia ini?",
+    startSec: 44.42,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/pintu-toilet-luar/scene1.jpg", startSec: 0, endSec: 7.00, panDirection: "in", callouts: [{ label: "Kait Rahasia di Balik Tanda", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 5.0, accentColor: "#FFE600" }] },
+    { imagePath: "images/pintu-toilet-luar/scene2.jpg", startSec: 7.00, endSec: 11.28, panDirection: "right", callouts: [{ label: "Di Balik Papan Lavatory", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pintu-toilet-luar/scene3.jpg", startSec: 11.28, endSec: 15.80, panDirection: "in", callouts: [{ label: "2 DETIK", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pintu-toilet-luar/scene4.jpg", startSec: 15.80, endSec: 20.88, panDirection: "left", callouts: [{ label: "Tidak Boleh Terjebak", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pintu-toilet-luar/scene5.jpg", startSec: 20.88, endSec: 28.86, panDirection: "right", callouts: [{ label: "BISA PINGSAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "ANAK TERKUNCI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pintu-toilet-luar/scene6.jpg", startSec: 28.86, endSec: 33.92, panDirection: "in", callouts: [{ label: "KRU NGGAK BISA NUNGGU", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "NGGAK ASAL BUKA", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.2, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pintu-toilet-luar/scene7.jpg", startSec: 33.92, endSec: 43.64, panDirection: "left", callouts: [{ label: "KETUK DULU", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "JANGAN COBA SENDIRI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 6.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pintu-toilet-luar/scene8.jpg", startSec: 43.64, endSec: 53.03, panDirection: "in", callouts: [{ label: "LO BARU TAHU?", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Like, Komen, Follow", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 7.0, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 4.24, text: "Kenapa pintu toilet pesawat bisa dibuka dari luar? Padahal lo kunci dari dalam.", highlightWord: "bisa dibuka dari luar" },
+    { startSec: 4.94, endSec: 7.00, text: "Jawabannya ada di kait rahasia.", highlightWord: "kait rahasia" },
+    { startSec: 7.66, endSec: 11.28, text: "Di banyak pesawat, di balik papan tanda Lavatory ada kait kecil.", highlightWord: "papan tanda Lavatory" },
+    { startSec: 11.82, endSec: 15.80, text: "Kru yang terlatih bisa buka pintu itu dalam dua detik, tanpa alat apa pun.", highlightWord: "dalam dua detik" },
+    { startSec: 16.32, endSec: 20.88, text: "Aturannya jelas dari FAA: tidak ada yang boleh terjebak di dalam toilet.", highlightWord: "tidak ada yang boleh terjebak" },
+    { startSec: 21.48, endSec: 26.84, text: "Alasannya masuk akal. Penumpang bisa pingsan, anak kecil bisa terkunci dan tidak bisa keluar,", highlightWord: "bisa pingsan" },
+    { startSec: 27.30, endSec: 28.86, text: "atau alarm asap berbunyi.", highlightWord: "alarm asap" },
+    { startSec: 28.86, endSec: 31.02, text: "Kru tidak bisa menunggu sampai mendarat.", highlightWord: "tidak bisa menunggu" },
+    { startSec: 31.48, endSec: 33.92, text: "Tapi tenang, pramugari tidak asal buka.", highlightWord: "tidak asal buka" },
+    { startSec: 34.24, endSec: 35.82, text: "Mereka ketuk dan panggil dulu,", highlightWord: "ketuk dan panggil" },
+    { startSec: 36.34, endSec: 38.90, text: "cuma dipakai kalau ada masalah, bukan buat ngintip.", highlightWord: "bukan buat ngintip" },
+    { startSec: 39.54, endSec: 40.68, text: "Dan jangan coba-coba sendiri.", highlightWord: "jangan coba-coba" },
+    { startSec: 41.32, endSec: 43.64, text: "Kalau ada yang aneh di dalam toilet, panggil kru.", highlightWord: "panggil kru" },
+    { startSec: 44.42, endSec: 46.06, text: "Lo baru tahu soal kait rahasia ini?", highlightWord: "kait rahasia ini" },
+    { startSec: 46.46, endSec: 49.00, text: "Atau udah pernah lihat pramugari bukain pintu toilet?", highlightWord: "bukain pintu toilet" },
+    { startSec: 49.50, endSec: 50.42, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 50.88, endSec: 52.56, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const PintuToiletLuarExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: PINTU_TOILET_LUAR_CONFIG });

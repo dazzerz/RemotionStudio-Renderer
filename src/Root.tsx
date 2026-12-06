@@ -185,6 +185,8 @@ import {
   PowerbankBagasiExplainer,
   AsbakToiletPesawatExplainer,
   PilotBerjenggotExplainer,
+  PintuDaruratSayapExplainer,
+  PintuToiletLuarExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1562,6 +1564,22 @@ export const RemotionRoot: React.FC = () => {
           id="PilotBerjenggotExplainer"
           component={PilotBerjenggotExplainer}
           durationInFrames={1630}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="PintuDaruratSayapExplainer"
+          component={PintuDaruratSayapExplainer}
+          durationInFrames={1813}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="PintuToiletLuarExplainer"
+          component={PintuToiletLuarExplainer}
+          durationInFrames={1591}
           fps={30}
           width={1080}
           height={1920}
