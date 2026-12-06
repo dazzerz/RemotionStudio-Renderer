@@ -3219,3 +3219,108 @@ export const ASBAK_TOILET_PESAWAT_CONFIG: ExplainerConfig = {
 
 export const AsbakToiletPesawatExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: ASBAK_TOILET_PESAWAT_CONFIG });
+
+export const PETIR_PESAWAT_CONFIG: ExplainerConfig = {
+  id: "PetirPesawatExplainer",
+  audioPath: "audio/petir-pesawat/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 63.10,
+  hookLine1: "KENA PETIR",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "TETAP AMAN",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: ARUS MENGALIR DI KULIT LUAR!",
+  sourceText: "ONERA; Flight Safety Foundation; FAA",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah ngerasain pesawat kena petir?",
+    startSec: 57.10,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/petir-pesawat/scene1.jpg", startSec: 0, endSec: 8.12, panDirection: "in", callouts: [{ label: "1 MILIAR VOLT", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 3.7, accentColor: "#FFE600" }] },
+    { imagePath: "images/petir-pesawat/scene2.jpg", startSec: 8.12, endSec: 12.72, panDirection: "right", callouts: [{ label: "20 RIBU AMPERE", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/petir-pesawat/scene3.jpg", startSec: 12.72, endSec: 21.76, panDirection: "in", callouts: [{ label: "SANGKAR FARADAY", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 3.0, accentColor: "#FFE600" }, { label: "ARUS DI KULIT LUAR", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.7, accentColor: "#00F2FE" }] },
+    { imagePath: "images/petir-pesawat/scene4.jpg", startSec: 21.76, endSec: 27.10, panDirection: "left", callouts: [{ label: "JARING KONDUKTIF", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/petir-pesawat/scene5.jpg", startSec: 27.10, endSec: 37.16, panDirection: "right", callouts: [{ label: "0 JET HILANG", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 5.6, accentColor: "#FFE600" }, { label: "50 TAHUN", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 8.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/petir-pesawat/scene6.jpg", startSec: 37.16, endSec: 49.28, panDirection: "in", callouts: [{ label: "PAN AM 214, 1963", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "BEKAS BAKAR KECIL", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 6.1, accentColor: "#00F2FE" }] },
+    { imagePath: "images/petir-pesawat/scene7.jpg", startSec: 49.28, endSec: 58.84, panDirection: "left", callouts: [{ label: "PILOT HINDARI BADAI", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.7, accentColor: "#FFE600" }, { label: "LO PERNAH NGERASAIN?", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 7.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/petir-pesawat/scene8.jpg", startSec: 58.84, endSec: 63.10, panDirection: "in", callouts: [{ label: "Ceritain di Komentar", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Like, Komen, Follow", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.0, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 1.82, text: "Kenapa pesawat kena petir tetap aman?", highlightWord: "kena petir tetap aman" },
+    { startSec: 2.40, endSec: 5.24, text: "Padahal satu sambaran bisa satu miliar volt.", highlightWord: "satu miliar volt" },
+    { startSec: 6.06, endSec: 8.12, text: "Tiap pesawat kena petir sekitar sekali setahun.", highlightWord: "sekali setahun" },
+    { startSec: 8.58, endSec: 10.72, text: "Arusnya sekitar 20 ribu ampere.", highlightWord: "20 ribu ampere" },
+    { startSec: 11.22, endSec: 12.72, text: "Tapi penumpangnya aman-aman saja.", highlightWord: "aman-aman saja" },
+    { startSec: 13.72, endSec: 15.20, text: "Rahasiannya di badan pesawat.", highlightWord: "badan pesawat" },
+    { startSec: 15.68, endSec: 17.92, text: "Aluminium bekerja sebagai sangkar Faraday.", highlightWord: "sangkar Faraday" },
+    { startSec: 18.44, endSec: 21.76, text: "Arus petir mengalir di kulit luar, tidak masuk ke kabin.", highlightWord: "kulit luar" },
+    { startSec: 22.38, endSec: 25.86, text: "Pesawat baru yang badannya komposit menanam jaring konduktif di kulitnya,", highlightWord: "jaring konduktif" },
+    { startSec: 26.42, endSec: 27.10, text: "jalurnya sama.", highlightWord: "jalurnya sama" },
+    { startSec: 27.86, endSec: 32.10, text: "90 persen sambaran justru dipicu pesawatnya sendiri, bukan diterima pasif.", highlightWord: "dipicu pesawatnya sendiri" },
+    { startSec: 32.74, endSec: 37.16, text: "Dan tidak ada jet komersial yang hilang karena petir dalam 50 tahun terakhir.", highlightWord: "50 tahun terakhir" },
+    { startSec: 37.82, endSec: 42.40, text: "Kecelakaan fatal terakhir tahun 1963, pesawat Pan Am 214.", highlightWord: "Pan Am 214" },
+    { startSec: 43.30, endSec: 47.30, text: "Jujur, petir tetap bisa ninggalin bekas bakar kecil di titik masuk dan keluar,", highlightWord: "bekas bakar kecil" },
+    { startSec: 47.78, endSec: 49.28, text: "lalu pesawat masuk inspeksi.", highlightWord: "masuk inspeksi" },
+    { startSec: 50.02, endSec: 52.68, text: "Tapi pilot tetap menghindari badai petir kalau bisa.", highlightWord: "menghindari badai" },
+    { startSec: 53.50, endSec: 56.56, text: "Jadi sambaran itu bukan akhir cerita, itu cuma goresan.", highlightWord: "cuma goresan" },
+    { startSec: 57.10, endSec: 58.84, text: "Lo pernah ngerasain pesawat kena petir?", highlightWord: "ngerasain pesawat kena petir" },
+    { startSec: 59.28, endSec: 60.34, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 60.88, endSec: 62.92, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const PetirPesawatExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: PETIR_PESAWAT_CONFIG });
+
+export const PILOT_BERJENGGOT_CONFIG: ExplainerConfig = {
+  id: "PilotBerjenggotExplainer",
+  audioPath: "audio/pilot-berjenggot/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 54.33,
+  hookLine1: "PILOT DILARANG",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "BERJENGGOT",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: MASKER BOCOR 16-67%!",
+  sourceText: "FAA 1987; IFLScience; Reader's Digest",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Aturan ini masih masuk akal?",
+    startSec: 46.74,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/pilot-berjenggot/scene1.jpg", startSec: 0, endSec: 5.76, panDirection: "in", callouts: [{ label: "Penumpang Boleh Berjenggot", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 1.9, accentColor: "#FFE600" }] },
+    { imagePath: "images/pilot-berjenggot/scene2.jpg", startSec: 5.76, endSec: 14.90, panDirection: "right", callouts: [{ label: "16-67% BOCOR", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 5.6, accentColor: "#FFE600" }, { label: "DI 18 RIBU KAKI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 8.1, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pilot-berjenggot/scene3.jpg", startSec: 14.90, endSec: 24.12, panDirection: "in", callouts: [{ label: "5 DETIK", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 2.4, accentColor: "#FFE600" }, { label: "30-60 DETIK SADAR", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 7.3, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pilot-berjenggot/scene4.jpg", startSec: 24.12, endSec: 30.72, panDirection: "left", callouts: [{ label: "4 MASKAPAI MELARANG", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "KUMIS BOLEH, JENGGOT TIDAK", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pilot-berjenggot/scene5.jpg", startSec: 30.72, endSec: 39.96, panDirection: "right", callouts: [{ label: "BUKAN HUKUM FAA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "RISET BARU 2025", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.1, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pilot-berjenggot/scene6.jpg", startSec: 39.96, endSec: 46.20, panDirection: "in", callouts: [{ label: "BERSANDAR STUDI 1987", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "ATURANNYA MASIH JALAN", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pilot-berjenggot/scene7.jpg", startSec: 46.20, endSec: 50.12, panDirection: "left", callouts: [{ label: "MASIH MASUK AKAL?", labelX: 38, labelY: 38, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pilot-berjenggot/scene8.jpg", startSec: 50.12, endSec: 54.33, panDirection: "in", callouts: [{ label: "Ceritain di Komentar", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Like, Komen, Follow", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 1.8, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 1.46, text: "Kenapa pilot dilarang pakai jenggot?", highlightWord: "dilarang pakai jenggot" },
+    { startSec: 1.92, endSec: 3.32, text: "Padahal penumpangnya boleh berjenggot.", highlightWord: "boleh berjenggot" },
+    { startSec: 3.68, endSec: 5.76, text: "Jawabannya ada di masker oksigen.", highlightWord: "masker oksigen" },
+    { startSec: 6.48, endSec: 14.90, text: "Studi FAA tahun 1987 menemukan jenggot bikin masker bocor 16 sampai 67 persen di ketinggian 18 ribu kaki.", highlightWord: "bocor 16 sampai 67 persen" },
+    { startSec: 15.52, endSec: 17.86, text: "Masker pilot wajib terpasang dalam 5 detik.", highlightWord: "dalam 5 detik" },
+    { startSec: 18.24, endSec: 24.12, text: "Tanpa segel yang rapat, di 35 ribu kaki waktu sadar lo cuma 30 sampai 60 detik.", highlightWord: "30 sampai 60 detik" },
+    { startSec: 24.28, endSec: 27.96, text: "Makanya Delta, United, American, dan JetBlue melarang jenggot.", highlightWord: "melarang jenggot" },
+    { startSec: 28.52, endSec: 30.72, text: "Kumis boleh, asal tidak melewati sudut mulut.", highlightWord: "tidak melewati sudut mulut" },
+    { startSec: 31.10, endSec: 34.38, text: "Tapi jujur, ini kebijakan maskapai, bukan hukum FAA.", highlightWord: "kebijakan maskapai" },
+    { startSec: 34.78, endSec: 39.96, text: "Dan riset baru tahun 2025 menemukan masker modern tidak terganggu jenggot sepanjang apa pun.", highlightWord: "riset baru tahun 2025" },
+    { startSec: 40.52, endSec: 42.54, text: "Aturannya bersandar pada studi 1987,", highlightWord: "studi 1987" },
+    { startSec: 43.32, endSec: 46.20, text: "riset baru mempertanyakannya, tapi aturannya masih jalan.", highlightWord: "aturannya masih jalan" },
+    { startSec: 46.74, endSec: 50.12, text: "Menurut lo, aturan ini masih masuk akal atau udah ketinggalan zaman?", highlightWord: "masih masuk akal" },
+    { startSec: 50.62, endSec: 51.48, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 51.96, endSec: 53.82, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const PilotBerjenggotExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: PILOT_BERJENGGOT_CONFIG });
