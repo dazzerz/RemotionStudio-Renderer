@@ -237,6 +237,11 @@ import {
   GOOGLE_RUST_FPS,
   GOOGLE_RUST_FRAMES,
 } from "./projects/motion-graphics/google-rust-battery/GoogleRustBatteryNews";
+import {
+  EutelsatNews,
+  EUTELSAT_FPS,
+  EUTELSAT_FRAMES,
+} from "./projects/motion-graphics/eutelsat/EutelsatNews";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -1725,6 +1730,16 @@ export const RemotionRoot: React.FC = () => {
           component={GoogleRustBatteryNews}
           durationInFrames={GOOGLE_RUST_FRAMES}
           fps={GOOGLE_RUST_FPS}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+      <Folder name="Atlas">
+        <Composition
+          id="EutelsatNews"
+          component={EutelsatNews}
+          durationInFrames={EUTELSAT_FRAMES}
+          fps={EUTELSAT_FPS}
           width={1080}
           height={1920}
         />
