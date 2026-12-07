@@ -188,6 +188,8 @@ import {
   PintuDaruratSayapExplainer,
   PintuToiletLuarExplainer,
   PesawatMiringBelokExplainer,
+  Cairan100mlExplainer,
+  PilotAlkoholExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1589,6 +1591,22 @@ export const RemotionRoot: React.FC = () => {
           id="PesawatMiringBelokExplainer"
           component={PesawatMiringBelokExplainer}
           durationInFrames={1605}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="Cairan100mlExplainer"
+          component={Cairan100mlExplainer}
+          durationInFrames={1913}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="PilotAlkoholExplainer"
+          component={PilotAlkoholExplainer}
+          durationInFrames={1898}
           fps={30}
           width={1080}
           height={1920}
