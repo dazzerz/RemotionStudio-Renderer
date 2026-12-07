@@ -187,6 +187,7 @@ import {
   PilotBerjenggotExplainer,
   PintuDaruratSayapExplainer,
   PintuToiletLuarExplainer,
+  PetirPesawatExplainer,
   PesawatMiringBelokExplainer,
   Cairan100mlExplainer,
   PilotAlkoholExplainer,
@@ -1583,6 +1584,14 @@ export const RemotionRoot: React.FC = () => {
           id="PintuToiletLuarExplainer"
           component={PintuToiletLuarExplainer}
           durationInFrames={1591}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="PetirPesawatExplainer"
+          component={PetirPesawatExplainer}
+          durationInFrames={1893}
           fps={30}
           width={1080}
           height={1920}
