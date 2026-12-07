@@ -3434,3 +3434,58 @@ export const PINTU_TOILET_LUAR_CONFIG: ExplainerConfig = {
 
 export const PintuToiletLuarExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: PINTU_TOILET_LUAR_CONFIG });
+
+export const PESAWAT_MIRING_BELOK_CONFIG: ExplainerConfig = {
+  id: "PesawatMiringBelokExplainer",
+  audioPath: "audio/pesawat-miring-belok/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 53.49,
+  hookLine1: "MIRING TAPI",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "NGGAK JATUH",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: 30 DERAJAT CUMA 1,15x BERAT!",
+  sourceText: "FAA PHAK; GroundScholar; Qantas",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah ngerasa pesawat mau kebalik pas belok?",
+    startSec: 47.28,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/pesawat-miring-belok/scene1.jpg", startSec: 0, endSec: 5.90, panDirection: "in", callouts: [{ label: "SAYAP MIRING", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 2.2, accentColor: "#FFE600" }] },
+    { imagePath: "images/pesawat-miring-belok/scene2.jpg", startSec: 5.90, endSec: 11.50, panDirection: "right", callouts: [{ label: "LIFT IKUT MIRING", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 2.5, accentColor: "#FFE600" }] },
+    { imagePath: "images/pesawat-miring-belok/scene3.jpg", startSec: 11.50, endSec: 15.96, panDirection: "in", callouts: [{ label: "LIFT NARIK BELOK", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 1.2, accentColor: "#FFE600" }] },
+    { imagePath: "images/pesawat-miring-belok/scene4.jpg", startSec: 15.96, endSec: 28.76, panDirection: "left", callouts: [{ label: "30 DERAJAT = 1,15x BERAT", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 4.0, accentColor: "#FFE600" }, { label: "MINUMAN TETAP RATA", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 8.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pesawat-miring-belok/scene5.jpg", startSec: 28.76, endSec: 35.46, panDirection: "right", callouts: [{ label: "60 DERAJAT = 2x BERAT", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 2.0, accentColor: "#FFE600" }, { label: "STALL NAIK 41%", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.2, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pesawat-miring-belok/scene7.jpg", startSec: 35.46, endSec: 42.16, panDirection: "in", callouts: [{ label: "BANK ANGLE 35 DERAJAT", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "NGGAK PERNAH BELOK TAJAM", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pesawat-miring-belok/scene6.jpg", startSec: 42.16, endSec: 47.28, panDirection: "left", callouts: [{ label: "ITU CARA BELOK", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.8, accentColor: "#FFE600" }] },
+    { imagePath: "images/pesawat-miring-belok/scene8.jpg", startSec: 47.28, endSec: 53.49, panDirection: "in", callouts: [{ label: "LO PERNAH NGERASA MAU KEBALIK?", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Like, Komen, Follow", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.0, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 1.74, text: "Kenapa pesawat miring pas belok?", highlightWord: "miring pas belok" },
+    { startSec: 2.28, endSec: 5.12, text: "Padahal mobil belok pakai setir, pesawat nggak.", highlightWord: "pesawat nggak" },
+    { startSec: 5.90, endSec: 7.98, text: "Pesawat belok justru dengan cara miring.", highlightWord: "dengan cara miring" },
+    { startSec: 8.40, endSec: 11.06, text: "Sayapnya dimiringin, liftnya ikut miring.", highlightWord: "liftnya ikut miring" },
+    { startSec: 11.50, endSec: 13.40, text: "Sebagian lift nahan berat pesawat,", highlightWord: "nahan berat pesawat" },
+    { startSec: 13.76, endSec: 15.50, text: "sebagian lagi narik pesawat belok.", highlightWord: "narik pesawat belok" },
+    { startSec: 15.96, endSec: 19.42, text: "Makanya pesawat penumpang cuma miring 25 sampai 30 derajat.", highlightWord: "25 sampai 30 derajat" },
+    { startSec: 19.94, endSec: 23.90, text: "Di 30 derajat, badan lo cuma terasa 1,15 kali lebih berat.", highlightWord: "1,15 kali lebih berat" },
+    { startSec: 24.36, endSec: 25.74, text: "Minuman di meja lo tetap rata,", highlightWord: "tetap rata" },
+    { startSec: 26.22, endSec: 28.76, text: "karena gaya yang lo rasain tetap lurus ke kursi.", highlightWord: "lurus ke kursi" },
+    { startSec: 28.76, endSec: 31.06, text: "Kalau miringnya sampai 60 derajat,", highlightWord: "60 derajat" },
+    { startSec: 31.40, endSec: 32.94, text: "berat lo jadi dua kali lipat,", highlightWord: "dua kali lipat" },
+    { startSec: 32.98, endSec: 35.46, text: "dan kecepatan stall naik 41 persen.", highlightWord: "stall naik 41 persen" },
+    { startSec: 35.84, endSec: 39.10, text: "Makanya ada peringatan BANK ANGLE di 35 derajat.", highlightWord: "BANK ANGLE" },
+    { startSec: 39.50, endSec: 42.16, text: "Pilot nggak pernah belok tajam di ketinggian jelajah.", highlightWord: "belok tajam" },
+    { startSec: 42.52, endSec: 45.06, text: "Jadi miring itu bukan pesawat kehilangan kendali,", highlightWord: "bukan kehilangan kendali" },
+    { startSec: 45.44, endSec: 46.84, text: "itu cara pesawat belok.", highlightWord: "cara pesawat belok" },
+    { startSec: 47.28, endSec: 49.54, text: "Lo pernah ngerasa pesawat mau kebalik pas belok?", highlightWord: "mau kebalik pas belok" },
+    { startSec: 49.86, endSec: 50.84, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 51.32, endSec: 53.02, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const PesawatMiringBelokExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: PESAWAT_MIRING_BELOK_CONFIG });
