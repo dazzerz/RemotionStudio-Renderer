@@ -3752,3 +3752,105 @@ export const MOBIL_RINGSEK_CONFIG: ExplainerConfig = {
 
 export const MobilRingsekExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: MOBIL_RINGSEK_CONFIG });
+export const ESKALATOR_CONFIG: ExplainerConfig = {
+  id: "EskalatorExplainer",
+  audioPath: "audio/eskalator-tidak-menelan-kaki/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 59.46,
+  hookLine1: "NGGAK",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "DITELAN",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: ANAK TANGGA ITU LANTAI YANG MELIPAT!",
+  sourceText: "USC Viterbi Illumin; NPR; Elevators Explained",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah ngerasa eskalator nyaris nelen sepatu lo?",
+    startSec: 52.56,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/eskalator-tidak-menelan-kaki/scene1.jpg", startSec: 0, endSec: 5.70, panDirection: "in", callouts: [{ label: "NGGAK DITELAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/eskalator-tidak-menelan-kaki/scene2.jpg", startSec: 5.70, endSec: 13.92, panDirection: "right", callouts: [{ label: "RANTAI LOOP MUTER TERUS", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/eskalator-tidak-menelan-kaki/scene3.jpg", startSec: 13.92, endSec: 24.58, panDirection: "in", callouts: [{ label: "DUA PASANG RODA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "REL BIKIN PIJAKAN DATAR", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/eskalator-tidak-menelan-kaki/scene4.jpg", startSec: 24.58, endSec: 32.18, panDirection: "left", callouts: [{ label: "GIGI SISIR NUTUP CELAH", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "TALI SEPATU NGGAK KESEDOT", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/eskalator-tidak-menelan-kaki/scene5.jpg", startSec: 32.18, endSec: 37.30, panDirection: "right", callouts: [{ label: "SAKLAR MATIIN OTOMATIS", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/eskalator-tidak-menelan-kaki/scene6.jpg", startSec: 37.30, endSec: 41.46, panDirection: "in", callouts: [{ label: "PEGANGAN SECEPAT PIJAKAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/eskalator-tidak-menelan-kaki/scene7.jpg", startSec: 41.46, endSec: 45.44, panDirection: "left", callouts: [{ label: "BULU SIKAT JAGA CELAH", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/eskalator-tidak-menelan-kaki/scene8.jpg", startSec: 45.44, endSec: 59.46, panDirection: "in", callouts: [{ label: "KERETA PENEGANG JAGA RANTAI", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 7.1, accentColor: "#00F2FE" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 2.94, text: "Eskalator itu kelihatannya mau nelen kaki lo pas sampai ujung.", highlightWord: "nelen kaki lo" },
+    { startSec: 3.30, endSec: 5.70, text: "Padahal ujungnya itu sengaja dibikin begitu.", highlightWord: "sengaja dibikin begitu" },
+    { startSec: 6.70, endSec: 9.18, text: "Rahasianya, anak tangganya bukan tangga beneran.", highlightWord: "bukan tangga beneran" },
+    { startSec: 9.70, endSec: 13.92, text: "Puluhan pijakan logam terpisah, dirangkai satu rantai loop yang muter terus.", highlightWord: "satu rantai loop" },
+    { startSec: 14.82, endSec: 17.74, text: "Tiap pijakan punya dua pasang roda di dua rel berbeda.", highlightWord: "dua pasang roda" },
+    { startSec: 18.34, endSec: 20.56, text: "Rel itulah yang bikin pijakan selalu datar.", highlightWord: "selalu datar" },
+    { startSec: 21.00, endSec: 24.58, text: "Berubah jadi tangga pas di tanjakan, lalu rata lagi pas di ujung.", highlightWord: "rata lagi" },
+    { startSec: 25.18, endSec: 29.22, text: "Di ujung, alur pijakan yang bergerigi selip masuk ke gigi pelat sisir.", highlightWord: "gigi pelat sisir" },
+    { startSec: 29.22, endSec: 32.18, text: "Jadi tidak ada celah buat tali sepatu kesedot ke dalam.", highlightWord: "tidak ada celah" },
+    { startSec: 32.74, endSec: 37.30, text: "Kalau ada benda nyangkut di sisir, ada saklar yang langsung matiin eskalator.", highlightWord: "saklar" },
+    { startSec: 38.04, endSec: 41.46, text: "Pegangan tangannya juga jalan secepat pijakan, digerakin motor yang sama.", highlightWord: "secepat pijakan" },
+    { startSec: 42.34, endSec: 45.44, text: "Bulu sikat di pinggir pagar bikin kaki lo menjauh dari celah.", highlightWord: "menjauh dari celah" },
+    { startSec: 46.08, endSec: 48.30, text: "Rantai juga bisa meregang seiring pemakaian.", highlightWord: "bisa meregang" },
+    { startSec: 48.60, endSec: 52.06, text: "Makanya ada kereta penegang yang menjaga rantainya tetap kencang.", highlightWord: "kereta penegang" },
+    { startSec: 52.56, endSec: 55.24, text: "Lo pernah ngerasa eskalator nyaris nelen sepatu lo?", highlightWord: "nyaris nelen" },
+    { startSec: 55.78, endSec: 56.52, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 56.52, endSec: 59.06, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const EskalatorExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: ESKALATOR_CONFIG });
+
+
+export const PANCI_PRESTO_CONFIG: ExplainerConfig = {
+  id: "PanciPrestoExplainer",
+  audioPath: "audio/panci-presto-tidak-meledak/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 53.36,
+  hookLine1: "PANCI PRESTO",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "NGGAK MELEDAK",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: AIR MENDIDIH DI 121 DERAJAT!",
+  sourceText: "USDA; National Presto; Colorado State Extension",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo tim presto atau tim panci biasa?",
+    startSec: 48.02,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/panci-presto-tidak-meledak/scene1.jpg", startSec: 0, endSec: 6.18, panDirection: "in", callouts: [{ label: "NGGAK MELEDAK", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/panci-presto-tidak-meledak/scene2.jpg", startSec: 6.40, endSec: 14.38, panDirection: "right", callouts: [{ label: "TEKANAN UAP", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "15 PSI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 6.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/panci-presto-tidak-meledak/scene3.jpg", startSec: 15.04, endSec: 21.72, panDirection: "in", callouts: [{ label: "121 DERAJAT", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "BUKAN 100 DERAJAT", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/panci-presto-tidak-meledak/scene4.jpg", startSec: 22.30, endSec: 28.86, panDirection: "left", callouts: [{ label: "PENGAMAN BERLAPIS 3", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "KATUP REGULATOR", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/panci-presto-tidak-meledak/scene5.jpg", startSec: 28.86, endSec: 38.78, panDirection: "right", callouts: [{ label: "SUMBAT OVERPRESSURE", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "KUNCI TUTUP", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.3, accentColor: "#00F2FE" }] },
+    { imagePath: "images/panci-presto-tidak-meledak/scene6.jpg", startSec: 39.44, endSec: 47.52, panDirection: "in", callouts: [{ label: "BUKAN JAMINAN MUTLAK", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "SEMBURAN UAP PANAS", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 6.5, accentColor: "#00F2FE" }] },
+    { imagePath: "images/panci-presto-tidak-meledak/scene7.jpg", startSec: 48.02, endSec: 49.74, panDirection: "left", callouts: [{ label: "LO TIM PRESTO?", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/panci-presto-tidak-meledak/scene8.jpg", startSec: 50.16, endSec: 53.36, panDirection: "in", callouts: [{ label: "Ceritain di Komentar", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Like, Komen, Follow", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 1.5, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 2.60, text: "Panci presto itu kelihatannya kayak bom di dapur.", highlightWord: "kayak bom" },
+    { startSec: 2.90, endSec: 6.18, text: "Padahal itu panci yang paling dijaga.", highlightWord: "paling dijaga" },
+    { startSec: 6.40, endSec: 8.14, text: "Rahasianya ada di tekanan uap.", highlightWord: "tekanan uap" },
+    { startSec: 8.66, endSec: 14.38, text: "Presto menjebak uap di panci tertutup, tekanannya naik lima belas psi di atas tekanan udara luar.", highlightWord: "lima belas psi" },
+    { startSec: 15.04, endSec: 18.58, text: "Air di dalam mendidih di seratus dua puluh satu derajat, bukan seratus.", highlightWord: "seratus dua puluh satu derajat" },
+    { startSec: 19.16, endSec: 21.72, text: "Itu yang bikin masakan matang jauh lebih cepat.", highlightWord: "jauh lebih cepat" },
+    { startSec: 22.30, endSec: 23.38, text: "Pengamannya berlapis tiga.", highlightWord: "berlapis tiga" },
+    { startSec: 23.88, endSec: 28.86, text: "Pertama, katup regulator yang menjaga tekanan di lima belas psi dan membuang uap berlebih.", highlightWord: "katup regulator" },
+    { startSec: 28.86, endSec: 33.70, text: "Kedua, sumbat overpressure yang otomatis lepas kalau pipa ventilasi tersumbat.", highlightWord: "sumbat overpressure" },
+    { startSec: 34.14, endSec: 38.78, text: "Ketiga, kunci tutup yang bikin tutup tidak bisa dibuka selama tekanan masih ada.", highlightWord: "kunci tutup" },
+    { startSec: 39.44, endSec: 41.12, text: "Tapi presto bukan jaminan mutlak.", highlightWord: "bukan jaminan mutlak" },
+    { startSec: 41.58, endSec: 47.52, text: "Alat rusak atau katup tersumbat tetap bisa gagal, dan yang paling sering terjadi adalah semburan uap panas.", highlightWord: "semburan uap panas" },
+    { startSec: 48.02, endSec: 49.74, text: "Lo tim presto atau tim panci biasa?", highlightWord: "tim presto" },
+    { startSec: 50.16, endSec: 51.06, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 51.54, endSec: 52.90, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const PanciPrestoExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: PANCI_PRESTO_CONFIG });

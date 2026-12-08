@@ -1,0 +1,1063 @@
+{
+ "audio_sec": 59.46,
+ "verdict": "LOLOS",
+ "bad": [],
+ "per_sentence": [
+  {
+   "i": 1,
+   "sentence": "Eskalator itu kelihatannya mau nelen kaki lo pas sampai ujung.",
+   "cov": 1.0,
+   "matched": 10,
+   "total": 10,
+   "span_sec": 2.94,
+   "span_start": 0.0,
+   "span_end": 2.94,
+   "exp_min": 1.2,
+   "exp_max": 12.0,
+   "missed_words": [],
+   "status": "HADIR"
+  },
+  {
+   "i": 2,
+   "sentence": "Padahal ujungnya itu sengaja dibikin begitu.",
+   "cov": 1.0,
+   "matched": 6,
+   "total": 6,
+   "span_sec": 2.4,
+   "span_start": 3.3,
+   "span_end": 5.7,
+   "exp_min": 0.72,
+   "exp_max": 7.2,
+   "missed_words": [],
+   "status": "HADIR"
+  },
+  {
+   "i": 3,
+   "sentence": "Rahasianya, anak tangganya bukan tangga beneran.",
+   "cov": 1.0,
+   "matched": 6,
+   "total": 6,
+   "span_sec": 2.48,
+   "span_start": 6.7,
+   "span_end": 9.18,
+   "exp_min": 0.72,
+   "exp_max": 7.2,
+   "missed_words": [],
+   "status": "HADIR"
+  },
+  {
+   "i": 4,
+   "sentence": "Puluhan pijakan logam terpisah, dirangkai satu rantai loop yang muter terus.",
+   "cov": 1.0,
+   "matched": 11,
+   "total": 11,
+   "span_sec": 4.22,
+   "span_start": 9.7,
+   "span_end": 13.92,
+   "exp_min": 1.32,
+   "exp_max": 13.2,
+   "missed_words": [],
+   "status": "HADIR"
+  },
+  {
+   "i": 5,
+   "sentence": "Tiap pijakan punya dua pasang roda di dua rel berbeda.",
+   "cov": 1.0,
+   "matched": 10,
+   "total": 10,
+   "span_sec": 2.92,
+   "span_start": 14.82,
+   "span_end": 17.74,
+   "exp_min": 1.2,
+   "exp_max": 12.0,
+   "missed_words": [],
+   "status": "HADIR"
+  },
+  {
+   "i": 6,
+   "sentence": "Rel itulah yang bikin pijakan selalu datar, berubah jadi tangga pas di tanjakan, lalu rata lagi pas di ujung.",
+   "cov": 0.95,
+   "matched": 18,
+   "total": 19,
+   "span_sec": 6.24,
+   "span_start": 18.34,
+   "span_end": 24.58,
+   "exp_min": 2.28,
+   "exp_max": 22.8,
+   "missed_words": [
+    "datar"
+   ],
+   "status": "HADIR"
+  },
+  {
+   "i": 7,
+   "sentence": "Di ujung, alur pijakan yang bergerigi selip masuk ke gigi pelat sisir.",
+   "cov": 1.0,
+   "matched": 12,
+   "total": 12,
+   "span_sec": 4.04,
+   "span_start": 25.18,
+   "span_end": 29.22,
+   "exp_min": 1.44,
+   "exp_max": 14.4,
+   "missed_words": [],
+   "status": "HADIR"
+  },
+  {
+   "i": 8,
+   "sentence": "Jadi tidak ada celah buat tali sepatu kesedot ke dalam.",
+   "cov": 1.0,
+   "matched": 10,
+   "total": 10,
+   "span_sec": 2.96,
+   "span_start": 29.22,
+   "span_end": 32.18,
+   "exp_min": 1.2,
+   "exp_max": 12.0,
+   "missed_words": [],
+   "status": "HADIR"
+  },
+  {
+   "i": 9,
+   "sentence": "Kalau ada benda nyangkut di sisir, ada saklar yang langsung matiin eskalator.",
+   "cov": 1.0,
+   "matched": 12,
+   "total": 12,
+   "span_sec": 4.56,
+   "span_start": 32.74,
+   "span_end": 37.3,
+   "exp_min": 1.44,
+   "exp_max": 14.4,
+   "missed_words": [],
+   "status": "HADIR"
+  },
+  {
+   "i": 10,
+   "sentence": "Pegangan tangannya juga jalan secepat pijakan, digerakin motor yang sama.",
+   "cov": 1.0,
+   "matched": 10,
+   "total": 10,
+   "span_sec": 3.42,
+   "span_start": 38.04,
+   "span_end": 41.46,
+   "exp_min": 1.2,
+   "exp_max": 12.0,
+   "missed_words": [],
+   "status": "HADIR"
+  },
+  {
+   "i": 11,
+   "sentence": "Bulu sikat di pinggir pagar bikin kaki lo menjauh dari celah.",
+   "cov": 1.0,
+   "matched": 11,
+   "total": 11,
+   "span_sec": 3.1,
+   "span_start": 42.34,
+   "span_end": 45.44,
+   "exp_min": 1.32,
+   "exp_max": 13.2,
+   "missed_words": [],
+   "status": "HADIR"
+  },
+  {
+   "i": 12,
+   "sentence": "Rantai juga bisa meregang seiring pemakaian, makanya ada kereta penegang yang menjaga rantainya tetap kencang.",
+   "cov": 0.93,
+   "matched": 14,
+   "total": 15,
+   "span_sec": 5.98,
+   "span_start": 46.08,
+   "span_end": 52.06,
+   "exp_min": 1.8,
+   "exp_max": 18.0,
+   "missed_words": [
+    "pemakaian"
+   ],
+   "status": "HADIR"
+  },
+  {
+   "i": 13,
+   "sentence": "Lo pernah ngerasa eskalator nyaris nelen sepatu lo?",
+   "cov": 1.0,
+   "matched": 8,
+   "total": 8,
+   "span_sec": 2.68,
+   "span_start": 52.56,
+   "span_end": 55.24,
+   "exp_min": 0.96,
+   "exp_max": 9.6,
+   "missed_words": [],
+   "status": "HADIR"
+  },
+  {
+   "i": 14,
+   "sentence": "Ceritain di komentar.",
+   "cov": 1.0,
+   "matched": 3,
+   "total": 3,
+   "span_sec": 0.74,
+   "span_start": 55.78,
+   "span_end": 56.52,
+   "exp_min": 0.36,
+   "exp_max": 3.6,
+   "missed_words": [],
+   "status": "HADIR"
+  },
+  {
+   "i": 15,
+   "sentence": "Jangan lupa Like, Komen, dan Follow.",
+   "cov": 1.0,
+   "matched": 6,
+   "total": 6,
+   "span_sec": 2.54,
+   "span_start": 56.52,
+   "span_end": 59.06,
+   "exp_min": 0.72,
+   "exp_max": 7.2,
+   "missed_words": [],
+   "status": "HADIR"
+  }
+ ],
+ "transcript": "Eskalator itu keliatannya mau nelan kakilo pas sampai ujung. Padahal ujungnya itu sengaja dibikin begitu. Rangasianya, anak tangganya bukan tangga beneran. Puluhan pijakan logam terpisah, dirangkai satu rantai lup yang muter terus. Tiap pijakan punya dua pasang roda di dua real berbeda. Real itulah yang bikin pijakan selalu datar. Berubah jadi tangga pas ditanjakan, lalu rata lagi pas di ujung. Di ujung, alur pijakan yang bergerigi selip masuk ke gigi pelat sisir. Jadi tidak ada celah buat tali sepatu kesedot ke dalam. Kalau ada benda yang kutis sisir, ada saklar yang langsung matiin eskalator. Pegang tangannya juga jalan secepat bijakan, digerakin motor yang sama. Bulusikat tiping girpagar bikin kakilo menjauh dari celah. Rantai juga bisa meregang seiring pemakaian. Makanya ada kereta penegang yang menjaga rantainya tetap kencang. Lo pernah ngerasa eskalator nyaris nelan sepatu lo? Ceritain di komentar. Jangan lupa like, komen dan follow.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.94,
+   "text": "Eskalator itu keliatannya mau nelan kakilo pas sampai ujung.",
+   "words": [
+    {
+     "word": " Eskalator",
+     "start": 0.0,
+     "end": 0.54
+    },
+    {
+     "word": " itu",
+     "start": 0.54,
+     "end": 0.86
+    },
+    {
+     "word": " keliatannya",
+     "start": 0.86,
+     "end": 1.38
+    },
+    {
+     "word": " mau",
+     "start": 1.38,
+     "end": 1.56
+    },
+    {
+     "word": " nelan",
+     "start": 1.56,
+     "end": 1.82
+    },
+    {
+     "word": " kakilo",
+     "start": 1.82,
+     "end": 2.22
+    },
+    {
+     "word": " pas",
+     "start": 2.22,
+     "end": 2.44
+    },
+    {
+     "word": " sampai",
+     "start": 2.44,
+     "end": 2.62
+    },
+    {
+     "word": " ujung.",
+     "start": 2.62,
+     "end": 2.94
+    }
+   ]
+  },
+  {
+   "start": 3.3,
+   "end": 5.7,
+   "text": "Padahal ujungnya itu sengaja dibikin begitu.",
+   "words": [
+    {
+     "word": " Padahal",
+     "start": 3.3,
+     "end": 3.92
+    },
+    {
+     "word": " ujungnya",
+     "start": 3.92,
+     "end": 4.42
+    },
+    {
+     "word": " itu",
+     "start": 4.42,
+     "end": 4.62
+    },
+    {
+     "word": " sengaja",
+     "start": 4.62,
+     "end": 5.06
+    },
+    {
+     "word": " dibikin",
+     "start": 5.06,
+     "end": 5.48
+    },
+    {
+     "word": " begitu.",
+     "start": 5.48,
+     "end": 5.7
+    }
+   ]
+  },
+  {
+   "start": 6.7,
+   "end": 9.18,
+   "text": "Rangasianya, anak tangganya bukan tangga beneran.",
+   "words": [
+    {
+     "word": " Rangasianya,",
+     "start": 6.7,
+     "end": 7.36
+    },
+    {
+     "word": " anak",
+     "start": 7.66,
+     "end": 7.76
+    },
+    {
+     "word": " tangganya",
+     "start": 7.76,
+     "end": 8.2
+    },
+    {
+     "word": " bukan",
+     "start": 8.2,
+     "end": 8.38
+    },
+    {
+     "word": " tangga",
+     "start": 8.38,
+     "end": 8.7
+    },
+    {
+     "word": " beneran.",
+     "start": 8.7,
+     "end": 9.18
+    }
+   ]
+  },
+  {
+   "start": 9.7,
+   "end": 13.92,
+   "text": "Puluhan pijakan logam terpisah, dirangkai satu rantai lup yang muter terus.",
+   "words": [
+    {
+     "word": " Puluhan",
+     "start": 9.7,
+     "end": 10.14
+    },
+    {
+     "word": " pijakan",
+     "start": 10.14,
+     "end": 10.52
+    },
+    {
+     "word": " logam",
+     "start": 10.52,
+     "end": 10.86
+    },
+    {
+     "word": " terpisah,",
+     "start": 10.86,
+     "end": 11.42
+    },
+    {
+     "word": " dirangkai",
+     "start": 11.58,
+     "end": 12.18
+    },
+    {
+     "word": " satu",
+     "start": 12.18,
+     "end": 12.5
+    },
+    {
+     "word": " rantai",
+     "start": 12.5,
+     "end": 12.86
+    },
+    {
+     "word": " lup",
+     "start": 12.86,
+     "end": 13.08
+    },
+    {
+     "word": " yang",
+     "start": 13.08,
+     "end": 13.3
+    },
+    {
+     "word": " muter",
+     "start": 13.3,
+     "end": 13.74
+    },
+    {
+     "word": " terus.",
+     "start": 13.74,
+     "end": 13.92
+    }
+   ]
+  },
+  {
+   "start": 14.82,
+   "end": 17.74,
+   "text": "Tiap pijakan punya dua pasang roda di dua real berbeda.",
+   "words": [
+    {
+     "word": " Tiap",
+     "start": 14.82,
+     "end": 15.1
+    },
+    {
+     "word": " pijakan",
+     "start": 15.1,
+     "end": 15.44
+    },
+    {
+     "word": " punya",
+     "start": 15.44,
+     "end": 15.78
+    },
+    {
+     "word": " dua",
+     "start": 15.78,
+     "end": 16.1
+    },
+    {
+     "word": " pasang",
+     "start": 16.1,
+     "end": 16.44
+    },
+    {
+     "word": " roda",
+     "start": 16.44,
+     "end": 16.7
+    },
+    {
+     "word": " di",
+     "start": 16.7,
+     "end": 16.88
+    },
+    {
+     "word": " dua",
+     "start": 16.88,
+     "end": 17.1
+    },
+    {
+     "word": " real",
+     "start": 17.1,
+     "end": 17.26
+    },
+    {
+     "word": " berbeda.",
+     "start": 17.26,
+     "end": 17.74
+    }
+   ]
+  },
+  {
+   "start": 18.34,
+   "end": 20.56,
+   "text": "Real itulah yang bikin pijakan selalu datar.",
+   "words": [
+    {
+     "word": " Real",
+     "start": 18.34,
+     "end": 18.56
+    },
+    {
+     "word": " itulah",
+     "start": 18.56,
+     "end": 18.98
+    },
+    {
+     "word": " yang",
+     "start": 18.98,
+     "end": 19.14
+    },
+    {
+     "word": " bikin",
+     "start": 19.14,
+     "end": 19.4
+    },
+    {
+     "word": " pijakan",
+     "start": 19.4,
+     "end": 19.74
+    },
+    {
+     "word": " selalu",
+     "start": 19.74,
+     "end": 20.06
+    },
+    {
+     "word": " datar.",
+     "start": 20.06,
+     "end": 20.56
+    }
+   ]
+  },
+  {
+   "start": 21.0,
+   "end": 24.58,
+   "text": "Berubah jadi tangga pas ditanjakan, lalu rata lagi pas di ujung.",
+   "words": [
+    {
+     "word": " Berubah",
+     "start": 21.0,
+     "end": 21.48
+    },
+    {
+     "word": " jadi",
+     "start": 21.48,
+     "end": 21.68
+    },
+    {
+     "word": " tangga",
+     "start": 21.68,
+     "end": 22.08
+    },
+    {
+     "word": " pas",
+     "start": 22.08,
+     "end": 22.28
+    },
+    {
+     "word": " ditanjakan,",
+     "start": 22.28,
+     "end": 22.82
+    },
+    {
+     "word": " lalu",
+     "start": 23.16,
+     "end": 23.38
+    },
+    {
+     "word": " rata",
+     "start": 23.38,
+     "end": 23.64
+    },
+    {
+     "word": " lagi",
+     "start": 23.64,
+     "end": 24.0
+    },
+    {
+     "word": " pas",
+     "start": 24.0,
+     "end": 24.2
+    },
+    {
+     "word": " di",
+     "start": 24.2,
+     "end": 24.32
+    },
+    {
+     "word": " ujung.",
+     "start": 24.32,
+     "end": 24.58
+    }
+   ]
+  },
+  {
+   "start": 25.18,
+   "end": 29.22,
+   "text": "Di ujung, alur pijakan yang bergerigi selip masuk ke gigi pelat sisir.",
+   "words": [
+    {
+     "word": " Di",
+     "start": 25.18,
+     "end": 25.36
+    },
+    {
+     "word": " ujung,",
+     "start": 25.36,
+     "end": 25.76
+    },
+    {
+     "word": " alur",
+     "start": 26.12,
+     "end": 26.34
+    },
+    {
+     "word": " pijakan",
+     "start": 26.34,
+     "end": 26.66
+    },
+    {
+     "word": " yang",
+     "start": 26.66,
+     "end": 26.82
+    },
+    {
+     "word": " bergerigi",
+     "start": 26.82,
+     "end": 27.3
+    },
+    {
+     "word": " selip",
+     "start": 27.3,
+     "end": 27.74
+    },
+    {
+     "word": " masuk",
+     "start": 27.74,
+     "end": 28.04
+    },
+    {
+     "word": " ke",
+     "start": 28.04,
+     "end": 28.28
+    },
+    {
+     "word": " gigi",
+     "start": 28.28,
+     "end": 28.52
+    },
+    {
+     "word": " pelat",
+     "start": 28.52,
+     "end": 28.78
+    },
+    {
+     "word": " sisir.",
+     "start": 28.78,
+     "end": 29.22
+    }
+   ]
+  },
+  {
+   "start": 29.22,
+   "end": 32.18,
+   "text": "Jadi tidak ada celah buat tali sepatu kesedot ke dalam.",
+   "words": [
+    {
+     "word": " Jadi",
+     "start": 29.22,
+     "end": 29.92
+    },
+    {
+     "word": " tidak",
+     "start": 29.92,
+     "end": 30.22
+    },
+    {
+     "word": " ada",
+     "start": 30.22,
+     "end": 30.42
+    },
+    {
+     "word": " celah",
+     "start": 30.42,
+     "end": 30.74
+    },
+    {
+     "word": " buat",
+     "start": 30.74,
+     "end": 30.9
+    },
+    {
+     "word": " tali",
+     "start": 30.9,
+     "end": 31.16
+    },
+    {
+     "word": " sepatu",
+     "start": 31.16,
+     "end": 31.5
+    },
+    {
+     "word": " kesedot",
+     "start": 31.5,
+     "end": 31.82
+    },
+    {
+     "word": " ke",
+     "start": 31.82,
+     "end": 31.94
+    },
+    {
+     "word": " dalam.",
+     "start": 31.94,
+     "end": 32.18
+    }
+   ]
+  },
+  {
+   "start": 32.74,
+   "end": 37.3,
+   "text": "Kalau ada benda yang kutis sisir, ada saklar yang langsung matiin eskalator.",
+   "words": [
+    {
+     "word": " Kalau",
+     "start": 32.74,
+     "end": 33.3
+    },
+    {
+     "word": " ada",
+     "start": 33.3,
+     "end": 33.7
+    },
+    {
+     "word": " benda",
+     "start": 33.7,
+     "end": 33.98
+    },
+    {
+     "word": " yang",
+     "start": 33.98,
+     "end": 34.14
+    },
+    {
+     "word": " kutis",
+     "start": 34.14,
+     "end": 34.44
+    },
+    {
+     "word": " sisir,",
+     "start": 34.44,
+     "end": 34.86
+    },
+    {
+     "word": " ada",
+     "start": 35.06,
+     "end": 35.4
+    },
+    {
+     "word": " saklar",
+     "start": 35.4,
+     "end": 35.8
+    },
+    {
+     "word": " yang",
+     "start": 35.8,
+     "end": 36.0
+    },
+    {
+     "word": " langsung",
+     "start": 36.0,
+     "end": 36.4
+    },
+    {
+     "word": " matiin",
+     "start": 36.4,
+     "end": 36.74
+    },
+    {
+     "word": " eskalator.",
+     "start": 36.74,
+     "end": 37.3
+    }
+   ]
+  },
+  {
+   "start": 38.04,
+   "end": 41.46,
+   "text": "Pegang tangannya juga jalan secepat bijakan, digerakin motor yang sama.",
+   "words": [
+    {
+     "word": " Pegang",
+     "start": 38.04,
+     "end": 38.38
+    },
+    {
+     "word": " tangannya",
+     "start": 38.38,
+     "end": 38.74
+    },
+    {
+     "word": " juga",
+     "start": 38.74,
+     "end": 38.92
+    },
+    {
+     "word": " jalan",
+     "start": 38.92,
+     "end": 39.2
+    },
+    {
+     "word": " secepat",
+     "start": 39.2,
+     "end": 39.52
+    },
+    {
+     "word": " bijakan,",
+     "start": 39.52,
+     "end": 39.88
+    },
+    {
+     "word": " digerakin",
+     "start": 40.26,
+     "end": 40.7
+    },
+    {
+     "word": " motor",
+     "start": 40.7,
+     "end": 40.96
+    },
+    {
+     "word": " yang",
+     "start": 40.96,
+     "end": 41.18
+    },
+    {
+     "word": " sama.",
+     "start": 41.18,
+     "end": 41.46
+    }
+   ]
+  },
+  {
+   "start": 42.34,
+   "end": 45.44,
+   "text": "Bulusikat tiping girpagar bikin kakilo menjauh dari celah.",
+   "words": [
+    {
+     "word": " Bulusikat",
+     "start": 42.34,
+     "end": 42.96
+    },
+    {
+     "word": " tiping",
+     "start": 42.96,
+     "end": 43.22
+    },
+    {
+     "word": " girpagar",
+     "start": 43.22,
+     "end": 43.68
+    },
+    {
+     "word": " bikin",
+     "start": 43.68,
+     "end": 44.04
+    },
+    {
+     "word": " kakilo",
+     "start": 44.04,
+     "end": 44.34
+    },
+    {
+     "word": " menjauh",
+     "start": 44.34,
+     "end": 44.92
+    },
+    {
+     "word": " dari",
+     "start": 44.92,
+     "end": 45.08
+    },
+    {
+     "word": " celah.",
+     "start": 45.08,
+     "end": 45.44
+    }
+   ]
+  },
+  {
+   "start": 46.08,
+   "end": 48.3,
+   "text": "Rantai juga bisa meregang seiring pemakaian.",
+   "words": [
+    {
+     "word": " Rantai",
+     "start": 46.08,
+     "end": 46.54
+    },
+    {
+     "word": " juga",
+     "start": 46.54,
+     "end": 46.76
+    },
+    {
+     "word": " bisa",
+     "start": 46.76,
+     "end": 46.96
+    },
+    {
+     "word": " meregang",
+     "start": 46.96,
+     "end": 47.4
+    },
+    {
+     "word": " seiring",
+     "start": 47.4,
+     "end": 47.7
+    },
+    {
+     "word": " pemakaian.",
+     "start": 47.7,
+     "end": 48.3
+    }
+   ]
+  },
+  {
+   "start": 48.6,
+   "end": 52.06,
+   "text": "Makanya ada kereta penegang yang menjaga rantainya tetap kencang.",
+   "words": [
+    {
+     "word": " Makanya",
+     "start": 48.6,
+     "end": 49.04
+    },
+    {
+     "word": " ada",
+     "start": 49.04,
+     "end": 49.42
+    },
+    {
+     "word": " kereta",
+     "start": 49.42,
+     "end": 49.7
+    },
+    {
+     "word": " penegang",
+     "start": 49.7,
+     "end": 50.24
+    },
+    {
+     "word": " yang",
+     "start": 50.24,
+     "end": 50.44
+    },
+    {
+     "word": " menjaga",
+     "start": 50.44,
+     "end": 50.84
+    },
+    {
+     "word": " rantainya",
+     "start": 50.84,
+     "end": 51.42
+    },
+    {
+     "word": " tetap",
+     "start": 51.42,
+     "end": 51.66
+    },
+    {
+     "word": " kencang.",
+     "start": 51.66,
+     "end": 52.06
+    }
+   ]
+  },
+  {
+   "start": 52.56,
+   "end": 55.24,
+   "text": "Lo pernah ngerasa eskalator nyaris nelan sepatu lo?",
+   "words": [
+    {
+     "word": " Lo",
+     "start": 52.56,
+     "end": 52.84
+    },
+    {
+     "word": " pernah",
+     "start": 52.84,
+     "end": 53.14
+    },
+    {
+     "word": " ngerasa",
+     "start": 53.14,
+     "end": 53.48
+    },
+    {
+     "word": " eskalator",
+     "start": 53.48,
+     "end": 54.06
+    },
+    {
+     "word": " nyaris",
+     "start": 54.06,
+     "end": 54.4
+    },
+    {
+     "word": " nelan",
+     "start": 54.4,
+     "end": 54.78
+    },
+    {
+     "word": " sepatu",
+     "start": 54.78,
+     "end": 55.12
+    },
+    {
+     "word": " lo?",
+     "start": 55.12,
+     "end": 55.24
+    }
+   ]
+  },
+  {
+   "start": 55.78,
+   "end": 56.52,
+   "text": "Ceritain di komentar.",
+   "words": [
+    {
+     "word": " Ceritain",
+     "start": 55.78,
+     "end": 56.08
+    },
+    {
+     "word": " di",
+     "start": 56.08,
+     "end": 56.2
+    },
+    {
+     "word": " komentar.",
+     "start": 56.2,
+     "end": 56.52
+    }
+   ]
+  },
+  {
+   "start": 56.52,
+   "end": 59.06,
+   "text": "Jangan lupa like, komen dan follow.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 56.52,
+     "end": 57.24
+    },
+    {
+     "word": " lupa",
+     "start": 57.24,
+     "end": 57.46
+    },
+    {
+     "word": " like,",
+     "start": 57.46,
+     "end": 57.68
+    },
+    {
+     "word": " komen",
+     "start": 57.94,
+     "end": 58.36
+    },
+    {
+     "word": " dan",
+     "start": 58.36,
+     "end": 58.84
+    },
+    {
+     "word": " follow.",
+     "start": 58.84,
+     "end": 59.06
+    }
+   ]
+  }
+ ]
+}

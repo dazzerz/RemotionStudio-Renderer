@@ -1,0 +1,943 @@
+{
+ "audio_sec": 53.36,
+ "verdict": "LOLOS",
+ "bad": [],
+ "per_sentence": [
+  {
+   "i": 1,
+   "sentence": "Panci presto itu kelihatannya kayak bom di dapur.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 0.0,
+   "span_end": 2.6,
+   "span_sec": 2.6,
+   "sec_per_word": 0.33,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 2,
+   "sentence": "Padahal itu panci yang paling dijaga.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 2.9,
+   "span_end": 6.18,
+   "span_sec": 3.28,
+   "sec_per_word": 0.55,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 3,
+   "sentence": "Rahasianya ada di tekanan uap.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 6.4,
+   "span_end": 8.14,
+   "span_sec": 1.74,
+   "sec_per_word": 0.35,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 4,
+   "sentence": "Presto menjebak uap di panci tertutup, tekanannya naik lima belas psi di atas tekanan udara luar.",
+   "cov": 1.0,
+   "hit": 16,
+   "total": 16,
+   "span_start": 8.66,
+   "span_end": 14.38,
+   "span_sec": 5.72,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 5,
+   "sentence": "Air di dalam mendidih di seratus dua puluh satu derajat, bukan seratus.",
+   "cov": 1.0,
+   "hit": 12,
+   "total": 12,
+   "span_start": 15.04,
+   "span_end": 18.58,
+   "span_sec": 3.54,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 6,
+   "sentence": "Itu yang bikin masakan matang jauh lebih cepat.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 19.16,
+   "span_end": 21.72,
+   "span_sec": 2.56,
+   "sec_per_word": 0.32,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 7,
+   "sentence": "Pengamannya berlapis tiga.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 22.3,
+   "span_end": 23.38,
+   "span_sec": 1.08,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 8,
+   "sentence": "Pertama, katup regulator yang menjaga tekanan di lima belas psi dan membuang uap berlebih.",
+   "cov": 1.0,
+   "hit": 14,
+   "total": 14,
+   "span_start": 23.88,
+   "span_end": 28.86,
+   "span_sec": 4.98,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 9,
+   "sentence": "Kedua, sumbat overpressure yang otomatis lepas kalau pipa ventilasi tersumbat.",
+   "cov": 1.0,
+   "hit": 10,
+   "total": 10,
+   "span_start": 28.86,
+   "span_end": 33.7,
+   "span_sec": 4.84,
+   "sec_per_word": 0.48,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 10,
+   "sentence": "Ketiga, kunci tutup yang bikin tutup tidak bisa dibuka selama tekanan masih ada.",
+   "cov": 1.0,
+   "hit": 13,
+   "total": 13,
+   "span_start": 34.14,
+   "span_end": 38.78,
+   "span_sec": 4.64,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 11,
+   "sentence": "Tapi presto bukan jaminan mutlak.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 39.44,
+   "span_end": 41.12,
+   "span_sec": 1.68,
+   "sec_per_word": 0.34,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 12,
+   "sentence": "Alat rusak atau katup tersumbat tetap bisa gagal, dan yang paling sering terjadi adalah semburan uap panas.",
+   "cov": 1.0,
+   "hit": 17,
+   "total": 17,
+   "span_start": 41.58,
+   "span_end": 47.52,
+   "span_sec": 5.94,
+   "sec_per_word": 0.35,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 13,
+   "sentence": "Lo tim presto atau tim panci biasa?",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 48.02,
+   "span_end": 49.74,
+   "span_sec": 1.72,
+   "sec_per_word": 0.25,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 14,
+   "sentence": "Ceritain di komentar.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 50.16,
+   "span_end": 51.06,
+   "span_sec": 0.9,
+   "sec_per_word": 0.3,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 15,
+   "sentence": "Jangan lupa Like, Komen, dan Follow.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 51.54,
+   "span_end": 52.9,
+   "span_sec": 1.36,
+   "sec_per_word": 0.23,
+   "fits": true,
+   "ok": true
+  }
+ ],
+ "transcript": "Pancipresto itu keliatannya kayak bomb di dapur, padahal itu panci yang paling di jaga. Rahasianya ada di tekanan uap. Presto menjebak uap di panci tertutup. Tekanannya naik 15 PSI di atas tekanan udara luar. Air di dalam mendidih di 121 derajat, bukan 100. Itu yang bikin masakan matang jauh lebih cepat. Pengamanya berlapis 3. Pertama, katu regulator yang menjaga tekanan di 15 PSI dan membuang uap berlebih. Kedua, sumat overpressure yang otomatis lepas kalau pipa ventilasi tersumbat. Ketiga, kunci tutup yang bikin tutup tidak bisa dibuka selama tekanan masih ada. Tapi presto bukan jaminan mutlak. Alat rusak atau katup tersumbat tetap bisa gagal. Dan yang paling sering terjadi adalah semburan uap panas. Loh tim presto atau tim panci biasa? Ceritain di komentar. Jangan lupa like, komen dan follow.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.18,
+   "text": "Pancipresto itu keliatannya kayak bomb di dapur, padahal itu panci yang paling di jaga.",
+   "words": [
+    {
+     "word": " Pancipresto",
+     "start": 0.0,
+     "end": 0.72
+    },
+    {
+     "word": " itu",
+     "start": 0.72,
+     "end": 0.88
+    },
+    {
+     "word": " keliatannya",
+     "start": 0.88,
+     "end": 1.4
+    },
+    {
+     "word": " kayak",
+     "start": 1.4,
+     "end": 1.6
+    },
+    {
+     "word": " bomb",
+     "start": 1.6,
+     "end": 1.96
+    },
+    {
+     "word": " di",
+     "start": 1.96,
+     "end": 2.14
+    },
+    {
+     "word": " dapur,",
+     "start": 2.14,
+     "end": 2.6
+    },
+    {
+     "word": " padahal",
+     "start": 2.9,
+     "end": 3.66
+    },
+    {
+     "word": " itu",
+     "start": 3.66,
+     "end": 3.88
+    },
+    {
+     "word": " panci",
+     "start": 3.88,
+     "end": 4.44
+    },
+    {
+     "word": " yang",
+     "start": 4.44,
+     "end": 4.6
+    },
+    {
+     "word": " paling",
+     "start": 4.6,
+     "end": 5.16
+    },
+    {
+     "word": " di",
+     "start": 5.16,
+     "end": 5.38
+    },
+    {
+     "word": " jaga.",
+     "start": 5.38,
+     "end": 6.18
+    }
+   ]
+  },
+  {
+   "start": 6.4,
+   "end": 10.86,
+   "text": "Rahasianya ada di tekanan uap. Presto menjebak uap di panci tertutup.",
+   "words": [
+    {
+     "word": " Rahasianya",
+     "start": 6.4,
+     "end": 7.12
+    },
+    {
+     "word": " ada",
+     "start": 7.12,
+     "end": 7.32
+    },
+    {
+     "word": " di",
+     "start": 7.32,
+     "end": 7.5
+    },
+    {
+     "word": " tekanan",
+     "start": 7.5,
+     "end": 7.88
+    },
+    {
+     "word": " uap.",
+     "start": 7.88,
+     "end": 8.14
+    },
+    {
+     "word": " Presto",
+     "start": 8.66,
+     "end": 9.16
+    },
+    {
+     "word": " menjebak",
+     "start": 9.16,
+     "end": 9.5
+    },
+    {
+     "word": " uap",
+     "start": 9.5,
+     "end": 9.82
+    },
+    {
+     "word": " di",
+     "start": 9.82,
+     "end": 9.98
+    },
+    {
+     "word": " panci",
+     "start": 9.98,
+     "end": 10.28
+    },
+    {
+     "word": " tertutup.",
+     "start": 10.28,
+     "end": 10.86
+    }
+   ]
+  },
+  {
+   "start": 11.24,
+   "end": 14.38,
+   "text": "Tekanannya naik 15 PSI di atas tekanan udara luar.",
+   "words": [
+    {
+     "word": " Tekanannya",
+     "start": 11.24,
+     "end": 11.64
+    },
+    {
+     "word": " naik",
+     "start": 11.64,
+     "end": 11.88
+    },
+    {
+     "word": " 15",
+     "start": 11.88,
+     "end": 12.26
+    },
+    {
+     "word": " PSI",
+     "start": 12.26,
+     "end": 12.9
+    },
+    {
+     "word": " di",
+     "start": 12.9,
+     "end": 13.06
+    },
+    {
+     "word": " atas",
+     "start": 13.06,
+     "end": 13.26
+    },
+    {
+     "word": " tekanan",
+     "start": 13.26,
+     "end": 13.72
+    },
+    {
+     "word": " udara",
+     "start": 13.72,
+     "end": 13.98
+    },
+    {
+     "word": " luar.",
+     "start": 13.98,
+     "end": 14.38
+    }
+   ]
+  },
+  {
+   "start": 15.04,
+   "end": 18.58,
+   "text": "Air di dalam mendidih di 121 derajat, bukan 100.",
+   "words": [
+    {
+     "word": " Air",
+     "start": 15.04,
+     "end": 15.34
+    },
+    {
+     "word": " di",
+     "start": 15.34,
+     "end": 15.54
+    },
+    {
+     "word": " dalam",
+     "start": 15.54,
+     "end": 15.72
+    },
+    {
+     "word": " mendidih",
+     "start": 15.72,
+     "end": 16.16
+    },
+    {
+     "word": " di",
+     "start": 16.16,
+     "end": 16.32
+    },
+    {
+     "word": " 121",
+     "start": 16.32,
+     "end": 17.18
+    },
+    {
+     "word": " derajat,",
+     "start": 17.18,
+     "end": 17.78
+    },
+    {
+     "word": " bukan",
+     "start": 18.02,
+     "end": 18.22
+    },
+    {
+     "word": " 100.",
+     "start": 18.22,
+     "end": 18.58
+    }
+   ]
+  },
+  {
+   "start": 19.16,
+   "end": 21.72,
+   "text": "Itu yang bikin masakan matang jauh lebih cepat.",
+   "words": [
+    {
+     "word": " Itu",
+     "start": 19.16,
+     "end": 19.48
+    },
+    {
+     "word": " yang",
+     "start": 19.48,
+     "end": 19.66
+    },
+    {
+     "word": " bikin",
+     "start": 19.66,
+     "end": 19.9
+    },
+    {
+     "word": " masakan",
+     "start": 19.9,
+     "end": 20.2
+    },
+    {
+     "word": " matang",
+     "start": 20.2,
+     "end": 20.82
+    },
+    {
+     "word": " jauh",
+     "start": 20.82,
+     "end": 21.16
+    },
+    {
+     "word": " lebih",
+     "start": 21.16,
+     "end": 21.32
+    },
+    {
+     "word": " cepat.",
+     "start": 21.32,
+     "end": 21.72
+    }
+   ]
+  },
+  {
+   "start": 22.3,
+   "end": 23.38,
+   "text": "Pengamanya berlapis 3.",
+   "words": [
+    {
+     "word": " Pengamanya",
+     "start": 22.3,
+     "end": 22.76
+    },
+    {
+     "word": " berlapis",
+     "start": 22.76,
+     "end": 23.14
+    },
+    {
+     "word": " 3.",
+     "start": 23.14,
+     "end": 23.38
+    }
+   ]
+  },
+  {
+   "start": 23.88,
+   "end": 28.86,
+   "text": "Pertama, katu regulator yang menjaga tekanan di 15 PSI dan membuang uap berlebih.",
+   "words": [
+    {
+     "word": " Pertama,",
+     "start": 23.88,
+     "end": 24.34
+    },
+    {
+     "word": " katu",
+     "start": 24.6,
+     "end": 24.72
+    },
+    {
+     "word": " regulator",
+     "start": 24.72,
+     "end": 25.1
+    },
+    {
+     "word": " yang",
+     "start": 25.1,
+     "end": 25.58
+    },
+    {
+     "word": " menjaga",
+     "start": 25.58,
+     "end": 25.98
+    },
+    {
+     "word": " tekanan",
+     "start": 25.98,
+     "end": 26.5
+    },
+    {
+     "word": " di",
+     "start": 26.5,
+     "end": 26.6
+    },
+    {
+     "word": " 15",
+     "start": 26.6,
+     "end": 26.8
+    },
+    {
+     "word": " PSI",
+     "start": 26.8,
+     "end": 27.5
+    },
+    {
+     "word": " dan",
+     "start": 27.5,
+     "end": 27.7
+    },
+    {
+     "word": " membuang",
+     "start": 27.7,
+     "end": 28.12
+    },
+    {
+     "word": " uap",
+     "start": 28.12,
+     "end": 28.36
+    },
+    {
+     "word": " berlebih.",
+     "start": 28.36,
+     "end": 28.86
+    }
+   ]
+  },
+  {
+   "start": 28.86,
+   "end": 33.7,
+   "text": "Kedua, sumat overpressure yang otomatis lepas kalau pipa ventilasi tersumbat.",
+   "words": [
+    {
+     "word": " Kedua,",
+     "start": 28.86,
+     "end": 29.8
+    },
+    {
+     "word": " sumat",
+     "start": 30.04,
+     "end": 30.28
+    },
+    {
+     "word": " overpressure",
+     "start": 30.28,
+     "end": 30.94
+    },
+    {
+     "word": " yang",
+     "start": 30.94,
+     "end": 31.12
+    },
+    {
+     "word": " otomatis",
+     "start": 31.12,
+     "end": 31.68
+    },
+    {
+     "word": " lepas",
+     "start": 31.68,
+     "end": 32.08
+    },
+    {
+     "word": " kalau",
+     "start": 32.08,
+     "end": 32.4
+    },
+    {
+     "word": " pipa",
+     "start": 32.4,
+     "end": 32.72
+    },
+    {
+     "word": " ventilasi",
+     "start": 32.72,
+     "end": 33.14
+    },
+    {
+     "word": " tersumbat.",
+     "start": 33.14,
+     "end": 33.7
+    }
+   ]
+  },
+  {
+   "start": 34.14,
+   "end": 38.78,
+   "text": "Ketiga, kunci tutup yang bikin tutup tidak bisa dibuka selama tekanan masih ada.",
+   "words": [
+    {
+     "word": " Ketiga,",
+     "start": 34.14,
+     "end": 34.76
+    },
+    {
+     "word": " kunci",
+     "start": 35.0,
+     "end": 35.26
+    },
+    {
+     "word": " tutup",
+     "start": 35.26,
+     "end": 35.68
+    },
+    {
+     "word": " yang",
+     "start": 35.68,
+     "end": 35.88
+    },
+    {
+     "word": " bikin",
+     "start": 35.88,
+     "end": 36.18
+    },
+    {
+     "word": " tutup",
+     "start": 36.18,
+     "end": 36.5
+    },
+    {
+     "word": " tidak",
+     "start": 36.5,
+     "end": 36.8
+    },
+    {
+     "word": " bisa",
+     "start": 36.8,
+     "end": 37.08
+    },
+    {
+     "word": " dibuka",
+     "start": 37.08,
+     "end": 37.52
+    },
+    {
+     "word": " selama",
+     "start": 37.52,
+     "end": 37.86
+    },
+    {
+     "word": " tekanan",
+     "start": 37.86,
+     "end": 38.3
+    },
+    {
+     "word": " masih",
+     "start": 38.3,
+     "end": 38.5
+    },
+    {
+     "word": " ada.",
+     "start": 38.5,
+     "end": 38.78
+    }
+   ]
+  },
+  {
+   "start": 39.44,
+   "end": 41.12,
+   "text": "Tapi presto bukan jaminan mutlak.",
+   "words": [
+    {
+     "word": " Tapi",
+     "start": 39.44,
+     "end": 39.78
+    },
+    {
+     "word": " presto",
+     "start": 39.78,
+     "end": 40.16
+    },
+    {
+     "word": " bukan",
+     "start": 40.16,
+     "end": 40.32
+    },
+    {
+     "word": " jaminan",
+     "start": 40.32,
+     "end": 40.72
+    },
+    {
+     "word": " mutlak.",
+     "start": 40.72,
+     "end": 41.12
+    }
+   ]
+  },
+  {
+   "start": 41.58,
+   "end": 44.5,
+   "text": "Alat rusak atau katup tersumbat tetap bisa gagal.",
+   "words": [
+    {
+     "word": " Alat",
+     "start": 41.58,
+     "end": 41.86
+    },
+    {
+     "word": " rusak",
+     "start": 41.86,
+     "end": 42.32
+    },
+    {
+     "word": " atau",
+     "start": 42.32,
+     "end": 42.5
+    },
+    {
+     "word": " katup",
+     "start": 42.5,
+     "end": 42.88
+    },
+    {
+     "word": " tersumbat",
+     "start": 42.88,
+     "end": 43.42
+    },
+    {
+     "word": " tetap",
+     "start": 43.42,
+     "end": 43.82
+    },
+    {
+     "word": " bisa",
+     "start": 43.82,
+     "end": 43.94
+    },
+    {
+     "word": " gagal.",
+     "start": 43.94,
+     "end": 44.5
+    }
+   ]
+  },
+  {
+   "start": 44.84,
+   "end": 47.52,
+   "text": "Dan yang paling sering terjadi adalah semburan uap panas.",
+   "words": [
+    {
+     "word": " Dan",
+     "start": 44.84,
+     "end": 44.88
+    },
+    {
+     "word": " yang",
+     "start": 44.88,
+     "end": 45.02
+    },
+    {
+     "word": " paling",
+     "start": 45.02,
+     "end": 45.3
+    },
+    {
+     "word": " sering",
+     "start": 45.3,
+     "end": 45.56
+    },
+    {
+     "word": " terjadi",
+     "start": 45.56,
+     "end": 45.94
+    },
+    {
+     "word": " adalah",
+     "start": 45.94,
+     "end": 46.2
+    },
+    {
+     "word": " semburan",
+     "start": 46.2,
+     "end": 46.72
+    },
+    {
+     "word": " uap",
+     "start": 46.72,
+     "end": 47.02
+    },
+    {
+     "word": " panas.",
+     "start": 47.02,
+     "end": 47.52
+    }
+   ]
+  },
+  {
+   "start": 48.02,
+   "end": 49.74,
+   "text": "Loh tim presto atau tim panci biasa?",
+   "words": [
+    {
+     "word": " Loh",
+     "start": 48.02,
+     "end": 48.22
+    },
+    {
+     "word": " tim",
+     "start": 48.22,
+     "end": 48.34
+    },
+    {
+     "word": " presto",
+     "start": 48.34,
+     "end": 48.76
+    },
+    {
+     "word": " atau",
+     "start": 48.76,
+     "end": 48.9
+    },
+    {
+     "word": " tim",
+     "start": 48.9,
+     "end": 49.14
+    },
+    {
+     "word": " panci",
+     "start": 49.14,
+     "end": 49.38
+    },
+    {
+     "word": " biasa?",
+     "start": 49.38,
+     "end": 49.74
+    }
+   ]
+  },
+  {
+   "start": 50.16,
+   "end": 52.9,
+   "text": "Ceritain di komentar. Jangan lupa like, komen dan follow.",
+   "words": [
+    {
+     "word": " Ceritain",
+     "start": 50.16,
+     "end": 50.58
+    },
+    {
+     "word": " di",
+     "start": 50.58,
+     "end": 50.7
+    },
+    {
+     "word": " komentar.",
+     "start": 50.7,
+     "end": 51.06
+    },
+    {
+     "word": " Jangan",
+     "start": 51.54,
+     "end": 51.72
+    },
+    {
+     "word": " lupa",
+     "start": 51.72,
+     "end": 51.96
+    },
+    {
+     "word": " like,",
+     "start": 51.96,
+     "end": 52.18
+    },
+    {
+     "word": " komen",
+     "start": 52.38,
+     "end": 52.46
+    },
+    {
+     "word": " dan",
+     "start": 52.46,
+     "end": 52.66
+    },
+    {
+     "word": " follow.",
+     "start": 52.66,
+     "end": 52.9
+    }
+   ]
+  }
+ ]
+}

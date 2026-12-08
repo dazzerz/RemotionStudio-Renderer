@@ -194,6 +194,8 @@ import {
   RollerCoasterExplainer,
   MicrowaveExplainer,
   MobilRingsekExplainer,
+  EskalatorExplainer,
+  PanciPrestoExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1627,6 +1629,22 @@ export const RemotionRoot: React.FC = () => {
           id="MobilRingsekExplainer"
           component={MobilRingsekExplainer}
           durationInFrames={1677}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="EskalatorExplainer"
+          component={EskalatorExplainer}
+          durationInFrames={1784}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="PanciPrestoExplainer"
+          component={PanciPrestoExplainer}
+          durationInFrames={1601}
           fps={30}
           width={1080}
           height={1920}
