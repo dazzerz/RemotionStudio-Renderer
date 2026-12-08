@@ -191,6 +191,9 @@ import {
   PesawatMiringBelokExplainer,
   Cairan100mlExplainer,
   PilotAlkoholExplainer,
+  RollerCoasterExplainer,
+  MicrowaveExplainer,
+  MobilRingsekExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1600,6 +1603,30 @@ export const RemotionRoot: React.FC = () => {
           id="PesawatMiringBelokExplainer"
           component={PesawatMiringBelokExplainer}
           durationInFrames={1605}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="RollerCoasterExplainer"
+          component={RollerCoasterExplainer}
+          durationInFrames={1710}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="MicrowaveExplainer"
+          component={MicrowaveExplainer}
+          durationInFrames={1921}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="MobilRingsekExplainer"
+          component={MobilRingsekExplainer}
+          durationInFrames={1677}
           fps={30}
           width={1080}
           height={1920}

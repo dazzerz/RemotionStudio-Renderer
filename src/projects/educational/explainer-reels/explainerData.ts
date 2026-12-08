@@ -3600,3 +3600,155 @@ export const PILOT_ALKOHOL_CONFIG: ExplainerConfig = {
 
 export const PilotAlkoholExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: PILOT_ALKOHOL_CONFIG });
+
+export const ROLLER_COASTER_CONFIG: ExplainerConfig = {
+  id: "RollerCoasterExplainer",
+  audioPath: "audio/roller-coaster-tidak-lepas-rel/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 56.98,
+  hookLine1: "NGGAK PERNAH",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "LEPAS",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: RODA BAWAH NYANGKUT DI REL!",
+  sourceText: "ASTM F770; Wikipedia; Curious Expeditions",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo berani duduk di baris depan?",
+    startSec: 50.98,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/roller-coaster-tidak-lepas-rel/scene1.jpg", startSec: 0, endSec: 5.24, panDirection: "in", callouts: [{ label: "NGGAK PERNAH LEPAS", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/roller-coaster-tidak-lepas-rel/scene2.jpg", startSec: 5.24, endSec: 12.60, panDirection: "right", callouts: [{ label: "DIJEPIT 3 SET RODA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/roller-coaster-tidak-lepas-rel/scene3.jpg", startSec: 12.60, endSec: 20.00, panDirection: "in", callouts: [{ label: "RODA ATAS, SAMPING, BAWAH", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/roller-coaster-tidak-lepas-rel/scene4.jpg", startSec: 20.00, endSec: 25.86, panDirection: "left", callouts: [{ label: "UP-STOP WHEEL NYANGKUT", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/roller-coaster-tidak-lepas-rel/scene5.jpg", startSec: 25.86, endSec: 30.56, panDirection: "right", callouts: [{ label: "PENAHAN DOBEL", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "SATU GAGAL, SATU MEGANG", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/roller-coaster-tidak-lepas-rel/scene6.jpg", startSec: 30.56, endSec: 39.28, panDirection: "in", callouts: [{ label: "GIGI ANTI-MUNDUR", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "INSPEKSI TIAP PAGI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/roller-coaster-tidak-lepas-rel/scene7.jpg", startSec: 39.28, endSec: 50.84, panDirection: "left", callouts: [{ label: "1 PER 15,5 JUTA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "BUKAN JAMINAN MUTLAK", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/roller-coaster-tidak-lepas-rel/scene8.jpg", startSec: 50.84, endSec: 56.98, panDirection: "in", callouts: [{ label: "Ceritain di Komentar", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Like, Komen, Follow", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.0, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 2.18, text: "Kereta roller coaster nggak pernah lepas dari rel.", highlightWord: "nggak pernah lepas" },
+    { startSec: 2.70, endSec: 5.24, text: "Padahal tiap kali muter balik, kelihatannya mau jatuh.", highlightWord: "mau jatuh" },
+    { startSec: 5.98, endSec: 7.26, text: "Rahasianya ada di roda.", highlightWord: "di roda" },
+    { startSec: 7.84, endSec: 12.60, text: "Kereta itu nggak cuma duduk di atas rel, tapi dijepit tiga set roda dari tiga arah.", highlightWord: "tiga set roda" },
+    { startSec: 12.86, endSec: 20.00, text: "Roda atas nahan beban, roda samping nahan goyangan, dan roda bawah yang namanya up-stop wheel nyangkut di bawah rel.", highlightWord: "up-stop wheel" },
+    { startSec: 20.82, endSec: 24.30, text: "Jadi pas kereta kebalik, roda bawah itu yang nahan biar nggak jatuh.", highlightWord: "roda bawah" },
+    { startSec: 24.30, endSec: 25.86, text: "Penahannya juga dobel.", highlightWord: "dobel" },
+    { startSec: 26.36, endSec: 30.56, text: "Lap bar dikunci dua mekanisme, satu gagal yang satu tetap megang.", highlightWord: "dua mekanisme" },
+    { startSec: 31.12, endSec: 35.46, text: "Kalau kereta berhenti di tanjakan, ada gigi anti-mundur yang langsung nyangkut.", highlightWord: "gigi anti-mundur" },
+    { startSec: 35.98, endSec: 39.28, text: "Tiap pagi, petugas inspeksi rel dan kereta kosong dites dulu.", highlightWord: "inspeksi" },
+    { startSec: 39.84, endSec: 42.96, text: "Satu cedera serius per lima belas setengah juta wahana.", highlightWord: "lima belas setengah juta" },
+    { startSec: 43.64, endSec: 45.22, text: "Tapi sistem ini bukan jaminan mutlak.", highlightWord: "bukan jaminan mutlak" },
+    { startSec: 45.82, endSec: 50.84, text: "Tahun dua ribu lima belas, kecelakaan Smiler terjadi karena operator ngelewatin sistemnya sendiri.", highlightWord: "Smiler" },
+    { startSec: 51.72, endSec: 52.74, text: "Lo berani duduk di baris depan?", highlightWord: "baris depan" },
+    { startSec: 53.22, endSec: 54.02, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 54.50, endSec: 56.58, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const RollerCoasterExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: ROLLER_COASTER_CONFIG });
+
+export const MICROWAVE_CONFIG: ExplainerConfig = {
+  id: "MicrowaveExplainer",
+  audioPath: "audio/microwave-tidak-beracun/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 64.01,
+  hookLine1: "MICROWAVE ITU",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "BERACUN?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: GELOMBANGNYA BUKAN RADIASI PENGION!",
+  sourceText: "FDA; 21 CFR 1030.10",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo masih takut pakai microwave?",
+    startSec: 58.01,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/microwave-tidak-beracun/scene1.jpg", startSec: 0, endSec: 6.32, panDirection: "in", callouts: [{ label: "PANAS PAKAI GELOMBANG", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/microwave-tidak-beracun/scene2.jpg", startSec: 6.32, endSec: 14.98, panDirection: "right", callouts: [{ label: "BUKAN RADIASI PENGION", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "2,45 GHZ, 12 CM", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/microwave-tidak-beracun/scene3.jpg", startSec: 14.98, endSec: 27.34, panDirection: "in", callouts: [{ label: "500 RIBU KALI LEMAH", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "NGGAK ADA RADIASI NYISA", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 6.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/microwave-tidak-beracun/scene4.jpg", startSec: 27.34, endSec: 35.88, panDirection: "left", callouts: [{ label: "PENGAMAN BERLAPIS", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "LUBANG LEBIH KECIL", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.5, accentColor: "#00F2FE" }] },
+    { imagePath: "images/microwave-tidak-beracun/scene5.jpg", startSec: 35.88, endSec: 46.26, panDirection: "right", callouts: [{ label: "2-3 SAKLAR PENGAMAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "BATAS FDA 5 mW/cm2", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/microwave-tidak-beracun/scene6.jpg", startSec: 46.26, endSec: 50.52, panDirection: "in", callouts: [{ label: "BAHAYA BUKAN RADIASI", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/microwave-tidak-beracun/scene7.jpg", startSec: 50.52, endSec: 58.94, panDirection: "left", callouts: [{ label: "MAKANAN BISA GOSONG", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "PINTU RUSAK WAJIB DICEK", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/microwave-tidak-beracun/scene8.jpg", startSec: 58.94, endSec: 64.01, panDirection: "in", callouts: [{ label: "Ceritain di Komentar", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Like, Komen, Follow", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.0, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 3.02, text: "Microwave itu bikin makanan panas pakai gelombang.", highlightWord: "pakai gelombang" },
+    { startSec: 3.36, endSec: 6.32, text: "Dan banyak yang takut gelombangnya bikin makanan jadi beracun.", highlightWord: "jadi beracun" },
+    { startSec: 6.88, endSec: 9.34, text: "Padahal gelombangnya bukan radiasi pengion.", highlightWord: "bukan radiasi pengion" },
+    { startSec: 9.98, endSec: 14.98, text: "Gelombang microwave itu dua koma empat lima gigahertz, panjangnya sekitar dua belas senti.", highlightWord: "dua koma empat lima gigahertz" },
+    { startSec: 15.72, endSec: 20.38, text: "Energinya lima ratus ribu kali lebih lemah dari yang dibutuhkan buat ngerusak DNA.", highlightWord: "lima ratus ribu kali" },
+    { startSec: 21.24, endSec: 27.34, text: "Jadi makanan lo nggak berubah jadi radioaktif, dan nggak ada radiasi yang nyisa setelah microwave mati.", highlightWord: "nggak berubah jadi radioaktif" },
+    { startSec: 28.16, endSec: 30.36, text: "Pintunya juga punya pengaman berlapis.", highlightWord: "pengaman berlapis" },
+    { startSec: 30.96, endSec: 35.88, text: "Kawat di kaca punya lubang jauh lebih kecil dari panjang gelombangnya, jadi gelombang nggak bisa keluar.", highlightWord: "jauh lebih kecil" },
+    { startSec: 36.56, endSec: 41.34, text: "Terus ada dua sampai tiga saklar pengaman yang langsung matiin magnetron begitu pintu dibuka.", highlightWord: "saklar pengaman" },
+    { startSec: 41.98, endSec: 46.26, text: "FDA ngebatasin kebocoran maksimal lima miliwatt per sentimeter persegi.", highlightWord: "lima miliwatt" },
+    { startSec: 46.86, endSec: 50.52, text: "Tapi hati-hati, bahaya benerannya bukan radiasi.", highlightWord: "bukan radiasi" },
+    { startSec: 51.22, endSec: 56.96, text: "Makanan bisa gosong, wadah plastik yang nggak tahan panas bisa leleh, dan pintu yang rusak wajib dicek.", highlightWord: "wajib dicek" },
+    { startSec: 57.52, endSec: 58.94, text: "Lo masih takut pakai microwave?", highlightWord: "masih takut" },
+    { startSec: 59.72, endSec: 60.68, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 61.36, endSec: 63.62, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const MicrowaveExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: MICROWAVE_CONFIG });
+
+export const MOBIL_RINGSEK_CONFIG: ExplainerConfig = {
+  id: "MobilRingsekExplainer",
+  audioPath: "audio/mobil-ringsek-tabrakan/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 55.90,
+  hookLine1: "SENGAJA",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "RINGSEK",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: RINGSEK ITU YANG NYELAMETIN LO!",
+  sourceText: "Mercedes-Benz; IIHS; Wikipedia",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah lihat mobil ringsek tapi penumpangnya selamat?",
+    startSec: 49.90,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/mobil-ringsek-tabrakan/scene1.jpg", startSec: 0, endSec: 4.78, panDirection: "in", callouts: [{ label: "RINGSEKNYA SENGAJA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/mobil-ringsek-tabrakan/scene2.jpg", startSec: 4.78, endSec: 10.40, panDirection: "right", callouts: [{ label: "PATEN TAHUN 1951", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "BELA BARENYI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.5, accentColor: "#00F2FE" }] },
+    { imagePath: "images/mobil-ringsek-tabrakan/scene3.jpg", startSec: 10.40, endSec: 17.32, panDirection: "in", callouts: [{ label: "DIBAGI TIGA BAGIAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "DEPAN LUNAK, TENGAH KAKU", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.5, accentColor: "#00F2FE" }] },
+    { imagePath: "images/mobil-ringsek-tabrakan/scene4.jpg", startSec: 17.32, endSec: 24.20, panDirection: "left", callouts: [{ label: "MELIPAT PELAN-PELAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "FISIKANYA SEDERHANA", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.5, accentColor: "#00F2FE" }] },
+    { imagePath: "images/mobil-ringsek-tabrakan/scene5.jpg", startSec: 24.20, endSec: 33.86, panDirection: "right", callouts: [{ label: "MAKIN LAMA MAKIN KECIL", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "10 KALI LEBIH KECIL", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.5, accentColor: "#00F2FE" }] },
+    { imagePath: "images/mobil-ringsek-tabrakan/scene6.jpg", startSec: 33.86, endSec: 43.00, panDirection: "in", callouts: [{ label: "TES TABRAKAN 2009", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "YANG BARU KABIN UTUH", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.5, accentColor: "#00F2FE" }] },
+    { imagePath: "images/mobil-ringsek-tabrakan/scene7.jpg", startSec: 43.00, endSec: 48.78, panDirection: "left", callouts: [{ label: "BUKAN SIHIR", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "SAMPING TETAP BERBAHAYA", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.5, accentColor: "#00F2FE" }] },
+    { imagePath: "images/mobil-ringsek-tabrakan/scene8.jpg", startSec: 48.78, endSec: 55.90, panDirection: "in", callouts: [{ label: "Ceritain di Komentar", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Like, Komen, Follow", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.0, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 2.76, text: "Mobil zaman sekarang kelihatannya gampang ringsek pas tabrakan.", highlightWord: "gampang ringsek" },
+    { startSec: 3.08, endSec: 4.78, text: "Padahal ringseknya itu sengaja.", highlightWord: "sengaja" },
+    { startSec: 5.46, endSec: 10.40, text: "Insinyur Mercedes bernama Béla Barényi ngajuin patennya tahun seribu sembilan ratus lima puluh satu.", highlightWord: "patennya" },
+    { startSec: 10.94, endSec: 12.10, text: "Mobil dibagi tiga bagian.", highlightWord: "tiga bagian" },
+    { startSec: 12.54, endSec: 17.32, text: "Depan dan belakang sengaja dibikin lunak, tengahnya kaku banget buat lindungin penumpang.", highlightWord: "kaku banget" },
+    { startSec: 17.86, endSec: 22.72, text: "Pas tabrakan, bagian depan melipat pelan-pelan dan nyerap energi sebelum sampai ke kabin.", highlightWord: "melipat pelan-pelan" },
+    { startSec: 23.32, endSec: 24.20, text: "Fisikanya sederhana.", highlightWord: "sederhana" },
+    { startSec: 24.78, endSec: 28.02, text: "Makin lama mobil berhenti, makin kecil gaya yang kena badan lo.", highlightWord: "makin kecil" },
+    { startSec: 28.50, endSec: 33.86, text: "Kalau mobil berhenti dalam enam puluh senti, gayanya sepuluh kali lebih kecil daripada berhenti dalam enam senti.", highlightWord: "sepuluh kali lebih kecil" },
+    { startSec: 35.20, endSec: 36.80, text: "Tes tabrakan tahun dua ribu sembilan ngebuktiin ini.", highlightWord: "dua ribu sembilan" },
+    { startSec: 37.04, endSec: 43.00, text: "Mobil baru lawan mobil tahun lima puluh sembilan, yang baru kabinnya utuh, yang lama hancur.", highlightWord: "kabinnya utuh" },
+    { startSec: 43.46, endSec: 44.72, text: "Tapi crumple zone bukan sihir.", highlightWord: "bukan sihir" },
+    { startSec: 45.58, endSec: 48.78, text: "Tabrakan samping dan kecepatan ekstrem tetap berbahaya.", highlightWord: "tetap berbahaya" },
+    { startSec: 49.66, endSec: 52.12, text: "Lo pernah lihat mobil ringsek parah tapi penumpangnya selamat?", highlightWord: "penumpangnya selamat" },
+    { startSec: 52.56, endSec: 53.36, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 53.80, endSec: 55.48, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const MobilRingsekExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: MOBIL_RINGSEK_CONFIG });
