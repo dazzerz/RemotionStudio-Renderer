@@ -1,0 +1,1041 @@
+{
+ "audio_sec": 58.66,
+ "verdict": "LOLOS",
+ "bad": [],
+ "per_sentence": [
+  {
+   "i": 1,
+   "sentence": "Nasi sisa jangan dipanaskan berkali-kali.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 0.0,
+   "span_end": 2.68,
+   "span_sec": 2.68,
+   "sec_per_word": 0.45,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 2,
+   "sentence": "Masalahnya bukan panasnya, tapi waktunya.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 3.1,
+   "span_end": 5.44,
+   "span_sec": 2.34,
+   "sec_per_word": 0.47,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 3,
+   "sentence": "Beras bisa membawa spora Bacillus cereus.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 6.04,
+   "span_end": 8.62,
+   "span_sec": 2.58,
+   "sec_per_word": 0.43,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 4,
+   "sentence": "Spora itu bisa selamat saat dimasak.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 9.1,
+   "span_end": 11.12,
+   "span_sec": 2.02,
+   "sec_per_word": 0.34,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 5,
+   "sentence": "Kalau nasi lama hangat di meja, spora bangun lalu bakterinya berkembang.",
+   "cov": 1.0,
+   "hit": 11,
+   "total": 11,
+   "span_start": 11.64,
+   "span_end": 15.98,
+   "span_sec": 4.34,
+   "sec_per_word": 0.39,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 6,
+   "sentence": "Mereka bisa membuat racun penyebab muntah.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 16.42,
+   "span_end": 18.96,
+   "span_sec": 2.54,
+   "sec_per_word": 0.42,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 7,
+   "sentence": "Racun itu tidak hilang dipanaskan lagi.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 19.36,
+   "span_end": 21.38,
+   "span_sec": 2.02,
+   "sec_per_word": 0.34,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 8,
+   "sentence": "Jadi nasi goreng panas belum tentu aman.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 21.7,
+   "span_end": 23.76,
+   "span_sec": 2.06,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 9,
+   "sentence": "Gejalanya bisa muntah, sakit perut, diare.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 24.44,
+   "span_end": 27.1,
+   "span_sec": 2.66,
+   "sec_per_word": 0.44,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 10,
+   "sentence": "Bau normal juga bukan jaminan aman.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 27.1,
+   "span_end": 29.28,
+   "span_sec": 2.18,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 11,
+   "sentence": "Food Standards Agency menyarankan dinginkan cepat.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 29.9,
+   "span_end": 32.9,
+   "span_sec": 3.0,
+   "sec_per_word": 0.5,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 12,
+   "sentence": "Idealnya masuk kulkas dalam satu jam.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 33.16,
+   "span_end": 34.88,
+   "span_sec": 1.72,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 13,
+   "sentence": "Simpan maksimal satu hari sebelum dipanaskan.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 35.36,
+   "span_end": 37.74,
+   "span_sec": 2.38,
+   "sec_per_word": 0.4,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 14,
+   "sentence": "Pindahkan ke wadah dangkal supaya cepat dingin.",
+   "cov": 0.86,
+   "hit": 6,
+   "total": 7,
+   "span_start": 38.2,
+   "span_end": 40.56,
+   "span_sec": 2.36,
+   "sec_per_word": 0.34,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 15,
+   "sentence": "Ambil porsi yang mau dimakan saja.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 41.02,
+   "span_end": 42.8,
+   "span_sec": 1.78,
+   "sec_per_word": 0.3,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 16,
+   "sentence": "Panaskan sampai mengepul merata, cukup sekali.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 43.28,
+   "span_end": 45.94,
+   "span_sec": 2.66,
+   "sec_per_word": 0.44,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 17,
+   "sentence": "Kalau semalaman di suhu ruang, buang.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 46.46,
+   "span_end": 48.68,
+   "span_sec": 2.22,
+   "sec_per_word": 0.37,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 18,
+   "sentence": "Sayang dibuang tetap lebih murah daripada sakit.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 49.1,
+   "span_end": 51.9,
+   "span_sec": 2.8,
+   "sec_per_word": 0.4,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 19,
+   "sentence": "Lo tim nasi sisa atau masak baru?",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 51.9,
+   "span_end": 54.52,
+   "span_sec": 2.62,
+   "sec_per_word": 0.37,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 20,
+   "sentence": "Ceritain kebiasaan lo di komentar.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 54.84,
+   "span_end": 56.4,
+   "span_sec": 1.56,
+   "sec_per_word": 0.31,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 21,
+   "sentence": "Jangan lupa Like, Komen, dan Follow.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 56.66,
+   "span_end": 58.48,
+   "span_sec": 1.82,
+   "sec_per_word": 0.3,
+   "fits": true,
+   "ok": true
+  }
+ ],
+ "transcript": "Nasi sisa jangan dipanaskan berkali-kali. Masalahnya bukan panasnya, tapi waktunya. Beras bisa membawa spora basilus cereus. Spora itu bisa selamat saat dimasak. Kalau nasi lama hangat di meja, spora bangun, lalu bakterinya berkembang. Mereka bisa membuat racun penyebab muntah. Racun itu tidak hilang dipanaskan lagi. Jadi nasi goreng panas belum tentu aman. Gejalannya bisa muntah, sakit perut, diare. Bau normal juga bukan jaminan aman. Food Standards Agency menyerangkan dinginkan cepat. Idealnya masuk kulkas dalam 1 jam. Simpan maksimal 1 hari sebelum dipanaskan. Pindahkan kewadah dankal supaya cepat dingin. Ambil porsi yang mau dimakan saja. Panaskan sampai mengepul merata. Cukup sekali. Kalau semalaman di suhu ruang, buang. Sayang dibuang, tetap lebih murah daripada sakit. Lo tim nasi sisa atau masak baru? Ceritain kebiasaan lo di komentar. Jangan lupa like, komen dan follow.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 5.44,
+   "text": "Nasi sisa jangan dipanaskan berkali-kali. Masalahnya bukan panasnya, tapi waktunya.",
+   "words": [
+    {
+     "word": " Nasi",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "word": " sisa",
+     "start": 0.36,
+     "end": 0.8
+    },
+    {
+     "word": " jangan",
+     "start": 0.8,
+     "end": 1.24
+    },
+    {
+     "word": " dipanaskan",
+     "start": 1.24,
+     "end": 1.94
+    },
+    {
+     "word": " berkali",
+     "start": 1.94,
+     "end": 2.32
+    },
+    {
+     "word": "-kali.",
+     "start": 2.32,
+     "end": 2.68
+    },
+    {
+     "word": " Masalahnya",
+     "start": 3.1,
+     "end": 3.62
+    },
+    {
+     "word": " bukan",
+     "start": 3.62,
+     "end": 3.76
+    },
+    {
+     "word": " panasnya,",
+     "start": 3.76,
+     "end": 4.4
+    },
+    {
+     "word": " tapi",
+     "start": 4.56,
+     "end": 4.76
+    },
+    {
+     "word": " waktunya.",
+     "start": 4.76,
+     "end": 5.44
+    }
+   ]
+  },
+  {
+   "start": 6.04,
+   "end": 11.12,
+   "text": "Beras bisa membawa spora basilus cereus. Spora itu bisa selamat saat dimasak.",
+   "words": [
+    {
+     "word": " Beras",
+     "start": 6.04,
+     "end": 6.48
+    },
+    {
+     "word": " bisa",
+     "start": 6.48,
+     "end": 6.66
+    },
+    {
+     "word": " membawa",
+     "start": 6.66,
+     "end": 7.08
+    },
+    {
+     "word": " spora",
+     "start": 7.08,
+     "end": 7.56
+    },
+    {
+     "word": " basilus",
+     "start": 7.56,
+     "end": 8.2
+    },
+    {
+     "word": " cereus.",
+     "start": 8.2,
+     "end": 8.62
+    },
+    {
+     "word": " Spora",
+     "start": 9.1,
+     "end": 9.42
+    },
+    {
+     "word": " itu",
+     "start": 9.42,
+     "end": 9.66
+    },
+    {
+     "word": " bisa",
+     "start": 9.66,
+     "end": 9.86
+    },
+    {
+     "word": " selamat",
+     "start": 9.86,
+     "end": 10.38
+    },
+    {
+     "word": " saat",
+     "start": 10.38,
+     "end": 10.6
+    },
+    {
+     "word": " dimasak.",
+     "start": 10.6,
+     "end": 11.12
+    }
+   ]
+  },
+  {
+   "start": 11.64,
+   "end": 15.98,
+   "text": "Kalau nasi lama hangat di meja, spora bangun, lalu bakterinya berkembang.",
+   "words": [
+    {
+     "word": " Kalau",
+     "start": 11.64,
+     "end": 11.86
+    },
+    {
+     "word": " nasi",
+     "start": 11.86,
+     "end": 12.24
+    },
+    {
+     "word": " lama",
+     "start": 12.24,
+     "end": 12.46
+    },
+    {
+     "word": " hangat",
+     "start": 12.46,
+     "end": 12.82
+    },
+    {
+     "word": " di",
+     "start": 12.82,
+     "end": 12.98
+    },
+    {
+     "word": " meja,",
+     "start": 12.98,
+     "end": 13.32
+    },
+    {
+     "word": " spora",
+     "start": 13.62,
+     "end": 13.86
+    },
+    {
+     "word": " bangun,",
+     "start": 13.86,
+     "end": 14.34
+    },
+    {
+     "word": " lalu",
+     "start": 14.66,
+     "end": 14.84
+    },
+    {
+     "word": " bakterinya",
+     "start": 14.84,
+     "end": 15.36
+    },
+    {
+     "word": " berkembang.",
+     "start": 15.36,
+     "end": 15.98
+    }
+   ]
+  },
+  {
+   "start": 16.42,
+   "end": 18.96,
+   "text": "Mereka bisa membuat racun penyebab muntah.",
+   "words": [
+    {
+     "word": " Mereka",
+     "start": 16.42,
+     "end": 16.84
+    },
+    {
+     "word": " bisa",
+     "start": 16.84,
+     "end": 17.06
+    },
+    {
+     "word": " membuat",
+     "start": 17.06,
+     "end": 17.38
+    },
+    {
+     "word": " racun",
+     "start": 17.38,
+     "end": 17.96
+    },
+    {
+     "word": " penyebab",
+     "start": 17.96,
+     "end": 18.38
+    },
+    {
+     "word": " muntah.",
+     "start": 18.38,
+     "end": 18.96
+    }
+   ]
+  },
+  {
+   "start": 19.36,
+   "end": 23.76,
+   "text": "Racun itu tidak hilang dipanaskan lagi. Jadi nasi goreng panas belum tentu aman.",
+   "words": [
+    {
+     "word": " Racun",
+     "start": 19.36,
+     "end": 19.8
+    },
+    {
+     "word": " itu",
+     "start": 19.8,
+     "end": 19.98
+    },
+    {
+     "word": " tidak",
+     "start": 19.98,
+     "end": 20.16
+    },
+    {
+     "word": " hilang",
+     "start": 20.16,
+     "end": 20.58
+    },
+    {
+     "word": " dipanaskan",
+     "start": 20.58,
+     "end": 21.08
+    },
+    {
+     "word": " lagi.",
+     "start": 21.08,
+     "end": 21.38
+    },
+    {
+     "word": " Jadi",
+     "start": 21.7,
+     "end": 21.96
+    },
+    {
+     "word": " nasi",
+     "start": 21.96,
+     "end": 22.24
+    },
+    {
+     "word": " goreng",
+     "start": 22.24,
+     "end": 22.52
+    },
+    {
+     "word": " panas",
+     "start": 22.52,
+     "end": 23.02
+    },
+    {
+     "word": " belum",
+     "start": 23.02,
+     "end": 23.26
+    },
+    {
+     "word": " tentu",
+     "start": 23.26,
+     "end": 23.54
+    },
+    {
+     "word": " aman.",
+     "start": 23.54,
+     "end": 23.76
+    }
+   ]
+  },
+  {
+   "start": 24.44,
+   "end": 27.1,
+   "text": "Gejalannya bisa muntah, sakit perut, diare.",
+   "words": [
+    {
+     "word": " Gejalannya",
+     "start": 24.44,
+     "end": 24.92
+    },
+    {
+     "word": " bisa",
+     "start": 24.92,
+     "end": 25.08
+    },
+    {
+     "word": " muntah,",
+     "start": 25.08,
+     "end": 25.7
+    },
+    {
+     "word": " sakit",
+     "start": 25.92,
+     "end": 26.1
+    },
+    {
+     "word": " perut,",
+     "start": 26.1,
+     "end": 26.48
+    },
+    {
+     "word": " diare.",
+     "start": 26.74,
+     "end": 27.1
+    }
+   ]
+  },
+  {
+   "start": 27.1,
+   "end": 29.28,
+   "text": "Bau normal juga bukan jaminan aman.",
+   "words": [
+    {
+     "word": " Bau",
+     "start": 27.1,
+     "end": 27.86
+    },
+    {
+     "word": " normal",
+     "start": 27.86,
+     "end": 28.14
+    },
+    {
+     "word": " juga",
+     "start": 28.14,
+     "end": 28.4
+    },
+    {
+     "word": " bukan",
+     "start": 28.4,
+     "end": 28.6
+    },
+    {
+     "word": " jaminan",
+     "start": 28.6,
+     "end": 29.02
+    },
+    {
+     "word": " aman.",
+     "start": 29.02,
+     "end": 29.28
+    }
+   ]
+  },
+  {
+   "start": 29.9,
+   "end": 34.88,
+   "text": "Food Standards Agency menyerangkan dinginkan cepat. Idealnya masuk kulkas dalam 1 jam.",
+   "words": [
+    {
+     "word": " Food",
+     "start": 29.9,
+     "end": 30.2
+    },
+    {
+     "word": " Standards",
+     "start": 30.2,
+     "end": 30.58
+    },
+    {
+     "word": " Agency",
+     "start": 30.58,
+     "end": 31.28
+    },
+    {
+     "word": " menyerangkan",
+     "start": 31.28,
+     "end": 31.98
+    },
+    {
+     "word": " dinginkan",
+     "start": 31.98,
+     "end": 32.48
+    },
+    {
+     "word": " cepat.",
+     "start": 32.48,
+     "end": 32.9
+    },
+    {
+     "word": " Idealnya",
+     "start": 33.16,
+     "end": 33.56
+    },
+    {
+     "word": " masuk",
+     "start": 33.56,
+     "end": 33.8
+    },
+    {
+     "word": " kulkas",
+     "start": 33.8,
+     "end": 34.14
+    },
+    {
+     "word": " dalam",
+     "start": 34.14,
+     "end": 34.36
+    },
+    {
+     "word": " 1",
+     "start": 34.36,
+     "end": 34.62
+    },
+    {
+     "word": " jam.",
+     "start": 34.62,
+     "end": 34.88
+    }
+   ]
+  },
+  {
+   "start": 35.36,
+   "end": 37.74,
+   "text": "Simpan maksimal 1 hari sebelum dipanaskan.",
+   "words": [
+    {
+     "word": " Simpan",
+     "start": 35.36,
+     "end": 35.8
+    },
+    {
+     "word": " maksimal",
+     "start": 35.8,
+     "end": 36.26
+    },
+    {
+     "word": " 1",
+     "start": 36.26,
+     "end": 36.5
+    },
+    {
+     "word": " hari",
+     "start": 36.5,
+     "end": 36.82
+    },
+    {
+     "word": " sebelum",
+     "start": 36.82,
+     "end": 37.16
+    },
+    {
+     "word": " dipanaskan.",
+     "start": 37.16,
+     "end": 37.74
+    }
+   ]
+  },
+  {
+   "start": 38.2,
+   "end": 40.56,
+   "text": "Pindahkan kewadah dankal supaya cepat dingin.",
+   "words": [
+    {
+     "word": " Pindahkan",
+     "start": 38.2,
+     "end": 38.72
+    },
+    {
+     "word": " kewadah",
+     "start": 38.72,
+     "end": 39.08
+    },
+    {
+     "word": " dankal",
+     "start": 39.08,
+     "end": 39.58
+    },
+    {
+     "word": " supaya",
+     "start": 39.58,
+     "end": 39.92
+    },
+    {
+     "word": " cepat",
+     "start": 39.92,
+     "end": 40.16
+    },
+    {
+     "word": " dingin.",
+     "start": 40.16,
+     "end": 40.56
+    }
+   ]
+  },
+  {
+   "start": 41.02,
+   "end": 45.94,
+   "text": "Ambil porsi yang mau dimakan saja. Panaskan sampai mengepul merata. Cukup sekali.",
+   "words": [
+    {
+     "word": " Ambil",
+     "start": 41.02,
+     "end": 41.32
+    },
+    {
+     "word": " porsi",
+     "start": 41.32,
+     "end": 41.84
+    },
+    {
+     "word": " yang",
+     "start": 41.84,
+     "end": 41.96
+    },
+    {
+     "word": " mau",
+     "start": 41.96,
+     "end": 42.16
+    },
+    {
+     "word": " dimakan",
+     "start": 42.16,
+     "end": 42.44
+    },
+    {
+     "word": " saja.",
+     "start": 42.44,
+     "end": 42.8
+    },
+    {
+     "word": " Panaskan",
+     "start": 43.28,
+     "end": 43.88
+    },
+    {
+     "word": " sampai",
+     "start": 43.88,
+     "end": 44.12
+    },
+    {
+     "word": " mengepul",
+     "start": 44.12,
+     "end": 44.66
+    },
+    {
+     "word": " merata.",
+     "start": 44.66,
+     "end": 45.12
+    },
+    {
+     "word": " Cukup",
+     "start": 45.48,
+     "end": 45.66
+    },
+    {
+     "word": " sekali.",
+     "start": 45.66,
+     "end": 45.94
+    }
+   ]
+  },
+  {
+   "start": 46.46,
+   "end": 51.9,
+   "text": "Kalau semalaman di suhu ruang, buang. Sayang dibuang, tetap lebih murah daripada sakit.",
+   "words": [
+    {
+     "word": " Kalau",
+     "start": 46.46,
+     "end": 46.64
+    },
+    {
+     "word": " semalaman",
+     "start": 46.64,
+     "end": 47.14
+    },
+    {
+     "word": " di",
+     "start": 47.14,
+     "end": 47.26
+    },
+    {
+     "word": " suhu",
+     "start": 47.26,
+     "end": 47.46
+    },
+    {
+     "word": " ruang,",
+     "start": 47.46,
+     "end": 47.88
+    },
+    {
+     "word": " buang.",
+     "start": 48.2,
+     "end": 48.68
+    },
+    {
+     "word": " Sayang",
+     "start": 49.1,
+     "end": 49.62
+    },
+    {
+     "word": " dibuang,",
+     "start": 49.62,
+     "end": 50.12
+    },
+    {
+     "word": " tetap",
+     "start": 50.28,
+     "end": 50.46
+    },
+    {
+     "word": " lebih",
+     "start": 50.46,
+     "end": 50.62
+    },
+    {
+     "word": " murah",
+     "start": 50.62,
+     "end": 51.06
+    },
+    {
+     "word": " daripada",
+     "start": 51.06,
+     "end": 51.4
+    },
+    {
+     "word": " sakit.",
+     "start": 51.4,
+     "end": 51.9
+    }
+   ]
+  },
+  {
+   "start": 51.9,
+   "end": 56.4,
+   "text": "Lo tim nasi sisa atau masak baru? Ceritain kebiasaan lo di komentar.",
+   "words": [
+    {
+     "word": " Lo",
+     "start": 51.9,
+     "end": 52.56
+    },
+    {
+     "word": " tim",
+     "start": 52.56,
+     "end": 52.86
+    },
+    {
+     "word": " nasi",
+     "start": 52.86,
+     "end": 53.24
+    },
+    {
+     "word": " sisa",
+     "start": 53.24,
+     "end": 53.68
+    },
+    {
+     "word": " atau",
+     "start": 53.68,
+     "end": 53.96
+    },
+    {
+     "word": " masak",
+     "start": 53.96,
+     "end": 54.26
+    },
+    {
+     "word": " baru?",
+     "start": 54.26,
+     "end": 54.52
+    },
+    {
+     "word": " Ceritain",
+     "start": 54.84,
+     "end": 55.32
+    },
+    {
+     "word": " kebiasaan",
+     "start": 55.32,
+     "end": 55.8
+    },
+    {
+     "word": " lo",
+     "start": 55.8,
+     "end": 55.9
+    },
+    {
+     "word": " di",
+     "start": 55.9,
+     "end": 56.0
+    },
+    {
+     "word": " komentar.",
+     "start": 56.0,
+     "end": 56.4
+    }
+   ]
+  },
+  {
+   "start": 56.66,
+   "end": 58.48,
+   "text": "Jangan lupa like, komen dan follow.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 56.66,
+     "end": 56.88
+    },
+    {
+     "word": " lupa",
+     "start": 56.88,
+     "end": 57.08
+    },
+    {
+     "word": " like,",
+     "start": 57.08,
+     "end": 57.4
+    },
+    {
+     "word": " komen",
+     "start": 57.72,
+     "end": 57.9
+    },
+    {
+     "word": " dan",
+     "start": 57.9,
+     "end": 58.24
+    },
+    {
+     "word": " follow.",
+     "start": 58.24,
+     "end": 58.48
+    }
+   ]
+  }
+ ]
+}

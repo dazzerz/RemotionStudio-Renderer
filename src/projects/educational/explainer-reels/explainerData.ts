@@ -3854,3 +3854,119 @@ export const PANCI_PRESTO_CONFIG: ExplainerConfig = {
 
 export const PanciPrestoExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: PANCI_PRESTO_CONFIG });
+
+
+export const NASI_SISA_CONFIG: ExplainerConfig = {
+  id: "NasiSisaExplainer",
+  audioPath: "audio/nasi-sisa-dipanaskan-terus/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 58.66,
+  hookLine1: "JANGAN DIPANASKAN",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "TERUS",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: RACUNNYA NGGAK HILANG DIPANASKAN!",
+  sourceText: "Food Standards Agency; NHS",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo tim nasi sisa atau masak baru?",
+    startSec: 51.90,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/nasi-sisa-dipanaskan-terus/scene1.jpg", startSec: 0, endSec: 5.44, panDirection: "in", callouts: [{ label: "JANGAN DIPANASKAN TERUS", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/nasi-sisa-dipanaskan-terus/scene2.jpg", startSec: 5.44, endSec: 11.64, panDirection: "right", callouts: [{ label: "SPORA BACILLUS CEREUS", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "SELAMAT SAAT DIMASAK", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/nasi-sisa-dipanaskan-terus/scene3.jpg", startSec: 11.64, endSec: 16.42, panDirection: "in", callouts: [{ label: "LAMA HANGAT DI MEJA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/nasi-sisa-dipanaskan-terus/scene4.jpg", startSec: 16.42, endSec: 21.70, panDirection: "left", callouts: [{ label: "RACUN PENYEBAB MUNTAH", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "NGGAK HILANG DIPANASKAN", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/nasi-sisa-dipanaskan-terus/scene5.jpg", startSec: 21.70, endSec: 29.90, panDirection: "right", callouts: [{ label: "PANAS BELUM TENTU AMAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "BAU NORMAL BUKAN JAMINAN", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/nasi-sisa-dipanaskan-terus/scene6.jpg", startSec: 29.90, endSec: 38.20, panDirection: "in", callouts: [{ label: "DINGINKAN CEPAT", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "KULKAS MAKSIMAL 1 HARI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/nasi-sisa-dipanaskan-terus/scene7.jpg", startSec: 38.20, endSec: 46.46, panDirection: "left", callouts: [{ label: "WADAH DANGKAL", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "CUKUP 1 KALI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/nasi-sisa-dipanaskan-terus/scene8.jpg", startSec: 46.46, endSec: 58.66, panDirection: "in", callouts: [{ label: "SEMALAMAN DI SUHU RUANG, BUANG", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 8.3, accentColor: "#00F2FE" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 2.68, text: "Nasi sisa jangan dipanaskan berkali-kali.", highlightWord: "jangan dipanaskan berkali-kali" },
+    { startSec: 3.10, endSec: 5.44, text: "Masalahnya bukan panasnya, tapi waktunya.", highlightWord: "tapi waktunya" },
+    { startSec: 6.04, endSec: 8.62, text: "Beras bisa membawa spora Bacillus cereus.", highlightWord: "Bacillus cereus" },
+    { startSec: 9.10, endSec: 11.12, text: "Spora itu bisa selamat saat dimasak.", highlightWord: "selamat saat dimasak" },
+    { startSec: 11.64, endSec: 15.98, text: "Kalau nasi lama hangat di meja, spora bangun lalu bakterinya berkembang.", highlightWord: "lama hangat di meja" },
+    { startSec: 16.42, endSec: 18.96, text: "Mereka bisa membuat racun penyebab muntah.", highlightWord: "racun penyebab muntah" },
+    { startSec: 19.36, endSec: 21.38, text: "Racun itu tidak hilang dipanaskan lagi.", highlightWord: "tidak hilang" },
+    { startSec: 21.70, endSec: 23.76, text: "Jadi nasi goreng panas belum tentu aman.", highlightWord: "belum tentu aman" },
+    { startSec: 24.44, endSec: 27.10, text: "Gejalanya bisa muntah, sakit perut, diare.", highlightWord: "muntah, sakit perut, diare" },
+    { startSec: 27.10, endSec: 29.28, text: "Bau normal juga bukan jaminan aman.", highlightWord: "bukan jaminan aman" },
+    { startSec: 29.90, endSec: 32.90, text: "Food Standards Agency menyarankan dinginkan cepat.", highlightWord: "dinginkan cepat" },
+    { startSec: 33.16, endSec: 34.88, text: "Idealnya masuk kulkas dalam satu jam.", highlightWord: "dalam satu jam" },
+    { startSec: 35.36, endSec: 37.74, text: "Simpan maksimal satu hari sebelum dipanaskan.", highlightWord: "maksimal satu hari" },
+    { startSec: 38.20, endSec: 40.56, text: "Pindahkan ke wadah dangkal supaya cepat dingin.", highlightWord: "wadah dangkal" },
+    { startSec: 41.02, endSec: 42.80, text: "Ambil porsi yang mau dimakan saja.", highlightWord: "porsi yang mau dimakan" },
+    { startSec: 43.28, endSec: 45.94, text: "Panaskan sampai mengepul merata, cukup sekali.", highlightWord: "cukup sekali" },
+    { startSec: 46.46, endSec: 48.68, text: "Kalau semalaman di suhu ruang, buang.", highlightWord: "buang" },
+    { startSec: 49.10, endSec: 51.90, text: "Sayang dibuang tetap lebih murah daripada sakit.", highlightWord: "lebih murah daripada sakit" },
+    { startSec: 51.90, endSec: 54.52, text: "Lo tim nasi sisa atau masak baru?", highlightWord: "tim nasi sisa" },
+    { startSec: 54.84, endSec: 56.40, text: "Ceritain kebiasaan lo di komentar.", highlightWord: "di komentar" },
+    { startSec: 56.66, endSec: 58.48, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const NasiSisaExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: NASI_SISA_CONFIG });
+
+
+export const KENTANG_HIJAU_CONFIG: ExplainerConfig = {
+  id: "KentangHijauExplainer",
+  audioPath: "audio/kentang-hijau-jangan-dimakan/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 62.52,
+  hookLine1: "BUKAN",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "SEHAT",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: HIJAU ITU TANDA, BUKAN RACUNNYA!",
+  sourceText: "EFSA; BfR; Poison Control",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah makan kentang hijau tidak?",
+    startSec: 55.86,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/kentang-hijau-jangan-dimakan/scene1.jpg", startSec: 0, endSec: 4.94, panDirection: "in", callouts: [{ label: "BUKAN SEHAT", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/kentang-hijau-jangan-dimakan/scene2.jpg", startSec: 4.94, endSec: 12.80, panDirection: "right", callouts: [{ label: "HIJAU = TANDA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "CAHAYA MENAIKKAN GLIKOALKALOID", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.2, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kentang-hijau-jangan-dimakan/scene3.jpg", startSec: 12.80, endSec: 17.42, panDirection: "in", callouts: [{ label: "SOLANIN DAN CHACONINE", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "PALING TINGGI DI KULIT HIJAU", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kentang-hijau-jangan-dimakan/scene4.jpg", startSec: 17.42, endSec: 22.24, panDirection: "left", callouts: [{ label: "TUNAS DAN MATA JUGA TINGGI", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "DIMASAK NGGAK HILANG TOTAL", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.3, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kentang-hijau-jangan-dimakan/scene5.jpg", startSec: 22.24, endSec: 32.16, panDirection: "right", callouts: [{ label: "MUAL, MUNTAH, DIARE", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "PAHIT = BERHENTI MAKAN", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kentang-hijau-jangan-dimakan/scene6.jpg", startSec: 32.16, endSec: 45.84, panDirection: "in", callouts: [{ label: "1 MILIGRAM PER KILOGRAM", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "KENTANG HIJAU JANGAN DIMAKAN", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.9, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kentang-hijau-jangan-dimakan/scene7.jpg", startSec: 45.84, endSec: 53.84, panDirection: "left", callouts: [{ label: "SIMPAN GELAP DAN SEJUK", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "HIJAU DAN BERTUNAS BANYAK, BUANG", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.1, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kentang-hijau-jangan-dimakan/scene8.jpg", startSec: 53.84, endSec: 62.52, panDirection: "in", callouts: [{ label: "JANGAN JADIKAN BAHAN MASAKAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.6, accentColor: "#00F2FE" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 1.90, text: "Kentang hijau itu bukan kentang sehat.", highlightWord: "bukan kentang sehat" },
+    { startSec: 2.12, endSec: 4.58, text: "Warna hijaunya sendiri sebenarnya tidak beracun.", highlightWord: "tidak beracun" },
+    { startSec: 4.94, endSec: 7.54, text: "Itu klorofil karena kentang kena cahaya.", highlightWord: "klorofil" },
+    { startSec: 8.08, endSec: 11.36, text: "Masalahnya, cahaya juga menaikkan glikoalkaloid.", highlightWord: "glikoalkaloid" },
+    { startSec: 11.80, endSec: 14.88, text: "Racun alaminya terutama solanin dan chaconine.", highlightWord: "solanin dan chaconine" },
+    { startSec: 15.36, endSec: 17.02, text: "Kadarnya paling tinggi di kulit hijau.", highlightWord: "kulit hijau" },
+    { startSec: 17.42, endSec: 19.14, text: "Tunas dan mata kentang juga tinggi.", highlightWord: "Tunas dan mata" },
+    { startSec: 19.72, endSec: 21.36, text: "Dimasak pun racunnya tidak hilang total.", highlightWord: "tidak hilang total" },
+    { startSec: 22.24, endSec: 24.62, text: "Gejalanya bisa mual, muntah, dan diare.", highlightWord: "mual, muntah, dan diare" },
+    { startSec: 25.16, endSec: 27.24, text: "Rasa pahit adalah tanda berhenti makan.", highlightWord: "berhenti makan" },
+    { startSec: 28.06, endSec: 31.62, text: "EFSA mencatat gejala mulai sekitar satu miligram.", highlightWord: "satu miligram" },
+    { startSec: 32.16, endSec: 34.06, text: "Itu per kilogram berat badan sehari.", highlightWord: "per kilogram" },
+    { startSec: 34.60, endSec: 36.40, text: "Kentang normal kadarnya jauh lebih rendah.", highlightWord: "jauh lebih rendah" },
+    { startSec: 37.06, endSec: 39.78, text: "BfR menyarankan kentang hijau jangan dimakan.", highlightWord: "jangan dimakan" },
+    { startSec: 40.20, endSec: 42.24, text: "Kentang tua dan kisut juga hindari.", highlightWord: "tua dan kisut" },
+    { startSec: 43.06, endSec: 45.28, text: "Kulit hijau jangan dijadikan camilan renyah.", highlightWord: "camilan renyah" },
+    { startSec: 45.84, endSec: 47.94, text: "Simpan kentang di tempat gelap sejuk.", highlightWord: "gelap sejuk" },
+    { startSec: 48.54, endSec: 50.46, text: "Bagian hijau kecil harus dibuang lebar.", highlightWord: "dibuang lebar" },
+    { startSec: 50.96, endSec: 53.32, text: "Kalau hijau dan bertunas banyak, buang.", highlightWord: "buang" },
+    { startSec: 53.84, endSec: 55.86, text: "Jangan jadikan kentang pahit bahan masakan.", highlightWord: "bahan masakan" },
+    { startSec: 55.86, endSec: 57.88, text: "Lo pernah makan kentang hijau tidak?", highlightWord: "pernah makan" },
+    { startSec: 58.48, endSec: 60.00, text: "Ceritain pengalaman lo di komentar.", highlightWord: "di komentar" },
+    { startSec: 60.42, endSec: 62.34, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const KentangHijauExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: KENTANG_HIJAU_CONFIG });

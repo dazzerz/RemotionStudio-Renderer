@@ -196,6 +196,8 @@ import {
   MobilRingsekExplainer,
   EskalatorExplainer,
   PanciPrestoExplainer,
+  NasiSisaExplainer,
+  KentangHijauExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1645,6 +1647,22 @@ export const RemotionRoot: React.FC = () => {
           id="PanciPrestoExplainer"
           component={PanciPrestoExplainer}
           durationInFrames={1601}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="NasiSisaExplainer"
+          component={NasiSisaExplainer}
+          durationInFrames={1760}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="KentangHijauExplainer"
+          component={KentangHijauExplainer}
+          durationInFrames={1876}
           fps={30}
           width={1080}
           height={1920}
