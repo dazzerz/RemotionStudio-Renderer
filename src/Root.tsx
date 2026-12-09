@@ -198,6 +198,8 @@ import {
   PanciPrestoExplainer,
   NasiSisaExplainer,
   KentangHijauExplainer,
+  MesinMatiSpbuExplainer,
+  TelurJanganDicuciExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1663,6 +1665,22 @@ export const RemotionRoot: React.FC = () => {
           id="KentangHijauExplainer"
           component={KentangHijauExplainer}
           durationInFrames={1876}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="MesinMatiSpbuExplainer"
+          component={MesinMatiSpbuExplainer}
+          durationInFrames={1529}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="TelurJanganDicuciExplainer"
+          component={TelurJanganDicuciExplainer}
+          durationInFrames={1516}
           fps={30}
           width={1080}
           height={1920}

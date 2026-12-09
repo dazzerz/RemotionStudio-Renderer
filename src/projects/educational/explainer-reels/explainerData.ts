@@ -3970,3 +3970,110 @@ export const KENTANG_HIJAU_CONFIG: ExplainerConfig = {
 
 export const KentangHijauExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: KENTANG_HIJAU_CONFIG });
+
+export const MESIN_MATI_SPBU_CONFIG: ExplainerConfig = {
+  id: "MesinMatiSpbuExplainer",
+  audioPath: "audio/mesin-mati-isi-bensin-spbu/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 50.95,
+  hookLine1: "MESIN WAJIB",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "MATI",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: UAP BENSIN YANG KEBAKAR!",
+  sourceText: "American Petroleum Institute; Petroleum Equipment Institute; Chevron",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah lihat mesin tetap nyala?",
+    startSec: 45.22,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/mesin-mati-isi-bensin-spbu/scene1.jpg", startSec: 0, endSec: 11.44, panDirection: "in", callouts: [{ label: "MESIN WAJIB MATI", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "UAP DI SEKITAR NOZZLE", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 6.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/mesin-mati-isi-bensin-spbu/scene2.jpg", startSec: 11.44, endSec: 14.74, panDirection: "right", callouts: [{ label: "BUKAN BENSIN CAIRNYA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/mesin-mati-isi-bensin-spbu/scene3.jpg", startSec: 14.74, endSec: 21.88, panDirection: "in", callouts: [{ label: "PANAS DAN LISTRIK", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "PERCIKAN KECIL CUKUP", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/mesin-mati-isi-bensin-spbu/scene4.jpg", startSec: 21.88, endSec: 27.00, panDirection: "left", callouts: [{ label: "JANGAN BALIK MASUK", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "STATIS DARI JOK", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/mesin-mati-isi-bensin-spbu/scene5.jpg", startSec: 27.00, endSec: 30.22, panDirection: "right", callouts: [{ label: "PERCIKAN DI NOZZLE", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/mesin-mati-isi-bensin-spbu/scene6.jpg", startSec: 30.22, endSec: 37.00, panDirection: "in", callouts: [{ label: "SENTUH BODI LOGAM", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "JAUH DARI TANGKI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/mesin-mati-isi-bensin-spbu/scene7.jpg", startSec: 37.00, endSec: 45.22, panDirection: "left", callouts: [{ label: "KEJADIANNYA JARANG", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "SEKALI KENA NYAMBAR", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.2, accentColor: "#00F2FE" }] },
+    { imagePath: "images/mesin-mati-isi-bensin-spbu/scene8.jpg", startSec: 45.22, endSec: 50.95, panDirection: "in", callouts: [{ label: "MESIN MATI 2 MENIT", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.8, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 2.90, text: "Mesin nyala pas isi bensin itu bukan cuma soal sopan.", highlightWord: "bukan cuma soal sopan" },
+    { startSec: 3.16, endSec: 5.74, text: "Yang keluar dari mulut tangki bukan cuma bensin.", highlightWord: "bukan cuma bensin" },
+    { startSec: 6.14, endSec: 8.60, text: "Ada uap bensin yang gampang banget kebakar.", highlightWord: "uap bensin" },
+    { startSec: 9.10, endSec: 10.72, text: "Uap itu ngumpul di sekitar nozzle.", highlightWord: "di sekitar nozzle" },
+    { startSec: 11.44, endSec: 14.20, text: "Mesin yang nyala nambah sumber panas dan listrik.", highlightWord: "panas dan listrik" },
+    { startSec: 14.74, endSec: 17.26, text: "Percikan kecil saja sudah cukup buat nyalain uapnya.", highlightWord: "Percikan kecil" },
+    { startSec: 17.82, endSec: 18.96, text: "Makanya aturannya jelas.", highlightWord: "aturannya jelas" },
+    { startSec: 19.46, endSec: 21.26, text: "Matikan mesin sebelum nozzle masuk.", highlightWord: "Matikan mesin" },
+    { startSec: 21.88, endSec: 23.10, text: "Jangan balik masuk mobil juga.", highlightWord: "Jangan balik masuk" },
+    { startSec: 23.66, endSec: 26.36, text: "Gesekan badan sama jok bisa bikin listrik statis.", highlightWord: "listrik statis" },
+    { startSec: 27.00, endSec: 29.72, text: "Pas tangan lo nyentuh nozzle, percikannya bisa lompat di situ.", highlightWord: "percikannya bisa lompat" },
+    { startSec: 30.22, endSec: 33.84, text: "Kalau terpaksa masuk mobil, sentuh bodi logam jauh dari tangki dulu.", highlightWord: "sentuh bodi logam" },
+    { startSec: 34.24, endSec: 36.18, text: "Itu buang muatan statisnya dengan aman.", highlightWord: "muatan statisnya" },
+    { startSec: 37.00, endSec: 38.28, text: "Kejadiannya memang jarang.", highlightWord: "memang jarang" },
+    { startSec: 38.56, endSec: 40.98, text: "Tapi sekali kena, apinya langsung nyambar uap.", highlightWord: "langsung nyambar uap" },
+    { startSec: 41.56, endSec: 44.64, text: "Dua menit mesin mati jauh lebih murah daripada satu percikan.", highlightWord: "Dua menit mesin mati" },
+    { startSec: 45.22, endSec: 47.34, text: "Lo pernah lihat orang isi bensin mesinnya tetap nyala?", highlightWord: "tetap nyala" },
+    { startSec: 47.78, endSec: 48.64, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 49.14, endSec: 50.80, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const MesinMatiSpbuExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: MESIN_MATI_SPBU_CONFIG });
+
+export const TELUR_JANGAN_DICUCI_CONFIG: ExplainerConfig = {
+  id: "TelurJanganDicuciExplainer",
+  audioPath: "audio/telur-jangan-dicuci-kulkas/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 50.51,
+  hookLine1: "JANGAN",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "DICUCI",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: 7.000 SAMPAI 17.000 PORI!",
+  sourceText: "UC ANR Poultry Extension; FDA; UConn Extension",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo tim cuci telur atau lap kering?",
+    startSec: 44.62,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/telur-jangan-dicuci-kulkas/scene1.jpg", startSec: 0, endSec: 6.34, panDirection: "in", callouts: [{ label: "JANGAN DICUCI", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "PELINDUNGNYA HILANG", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/telur-jangan-dicuci-kulkas/scene2.jpg", startSec: 6.34, endSec: 11.10, panDirection: "right", callouts: [{ label: "CANGKANG TIDAK RAPAT", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "7.000 SAMPAI 17.000 PORI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.2, accentColor: "#00F2FE" }] },
+    { imagePath: "images/telur-jangan-dicuci-kulkas/scene3.jpg", startSec: 11.10, endSec: 17.24, panDirection: "in", callouts: [{ label: "LAPISAN KUTIKULA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "NAHAN BAKTERI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/telur-jangan-dicuci-kulkas/scene4.jpg", startSec: 17.24, endSec: 27.38, panDirection: "left", callouts: [{ label: "SALMONELLA BISA ADA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "DICUCI, JALAN MASUK TERBUKA", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/telur-jangan-dicuci-kulkas/scene5.jpg", startSec: 27.38, endSec: 32.96, panDirection: "right", callouts: [{ label: "AIR LEBIH DINGIN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "KOTORAN KESEDOT MASUK", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/telur-jangan-dicuci-kulkas/scene6.jpg", startSec: 32.96, endSec: 35.48, panDirection: "in", callouts: [{ label: "LAP KERING SAJA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/telur-jangan-dicuci-kulkas/scene7.jpg", startSec: 35.48, endSec: 38.48, panDirection: "left", callouts: [{ label: "SIMPAN DI KARTONNYA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/telur-jangan-dicuci-kulkas/scene8.jpg", startSec: 38.48, endSec: 50.51, panDirection: "in", callouts: [{ label: "CUCI SEBELUM DIPAKAI", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 7.2, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.00, endSec: 3.12, text: "Telur dicuci sebelum masuk kulkas itu kelihatannya bersih.", highlightWord: "kelihatannya bersih" },
+    { startSec: 3.34, endSec: 5.72, text: "Padahal yang lo cuci justru pelindungnya.", highlightWord: "justru pelindungnya" },
+    { startSec: 6.34, endSec: 7.72, text: "Cangkang telur itu tidak rapat.", highlightWord: "tidak rapat" },
+    { startSec: 8.04, endSec: 10.66, text: "Ada tujuh ribu sampai tujuh belas ribu pori kecil.", highlightWord: "tujuh belas ribu pori" },
+    { startSec: 11.10, endSec: 13.90, text: "Pori itu ditutup lapisan tipis bernama kutikula.", highlightWord: "kutikula" },
+    { startSec: 14.34, endSec: 16.44, text: "Lapisan itu yang nahan bakteri dari luar.", highlightWord: "nahan bakteri" },
+    { startSec: 17.24, endSec: 20.88, text: "Di permukaan cangkang bisa ada Salmonella dan kotoran ayam yang tidak kelihatan.", highlightWord: "Salmonella" },
+    { startSec: 21.40, endSec: 23.84, text: "Begitu dicuci, kutikulanya rusak atau hilang.", highlightWord: "rusak atau hilang" },
+    { startSec: 24.36, endSec: 26.98, text: "Air dan bakteri jadi lebih gampang masuk lewat pori.", highlightWord: "masuk lewat pori" },
+    { startSec: 27.38, endSec: 29.40, text: "Apalagi kalau airnya lebih dingin dari telur.", highlightWord: "lebih dingin" },
+    { startSec: 29.40, endSec: 32.48, text: "Isi telur menyusut dan kotoran bisa ikut kesedot masuk.", highlightWord: "kesedot masuk" },
+    { startSec: 32.96, endSec: 35.12, text: "Jadi telur kotor cukup dilap kering.", highlightWord: "dilap kering" },
+    { startSec: 35.48, endSec: 37.86, text: "Simpan di kartonnya, di rak dalam kulkas.", highlightWord: "rak dalam kulkas" },
+    { startSec: 38.48, endSec: 41.22, text: "Kalau memang mau dicuci, cuci sesaat sebelum dipakai.", highlightWord: "sebelum dipakai" },
+    { startSec: 41.56, endSec: 43.78, text: "Habis itu langsung masak, jangan disimpan lagi.", highlightWord: "langsung masak" },
+    { startSec: 44.62, endSec: 47.16, text: "Lo selama ini tim cuci telur atau tim lap kering?", highlightWord: "tim cuci telur" },
+    { startSec: 47.54, endSec: 48.44, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 48.96, endSec: 50.30, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const TelurJanganDicuciExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: TELUR_JANGAN_DICUCI_CONFIG });

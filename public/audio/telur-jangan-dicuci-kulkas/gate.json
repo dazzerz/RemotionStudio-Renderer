@@ -1,0 +1,1045 @@
+{
+ "audio_sec": 50.51,
+ "verdict": "LOLOS",
+ "bad": [],
+ "per_sentence": [
+  {
+   "i": 1,
+   "sentence": "Telur dicuci sebelum masuk kulkas itu kelihatannya bersih.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 0.0,
+   "span_end": 3.12,
+   "span_sec": 3.12,
+   "sec_per_word": 0.39,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 2,
+   "sentence": "Padahal yang lo cuci justru pelindungnya.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 3.34,
+   "span_end": 5.72,
+   "span_sec": 2.38,
+   "sec_per_word": 0.4,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 3,
+   "sentence": "Cangkang telur itu tidak rapat.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 6.34,
+   "span_end": 7.72,
+   "span_sec": 1.38,
+   "sec_per_word": 0.28,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 4,
+   "sentence": "Ada tujuh ribu sampai tujuh belas ribu pori kecil.",
+   "cov": 1.0,
+   "hit": 9,
+   "total": 9,
+   "span_start": 8.04,
+   "span_end": 10.66,
+   "span_sec": 2.62,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 5,
+   "sentence": "Pori itu ditutup lapisan tipis bernama kutikula.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 11.1,
+   "span_end": 13.9,
+   "span_sec": 2.8,
+   "sec_per_word": 0.4,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 6,
+   "sentence": "Lapisan itu yang nahan bakteri dari luar.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 14.34,
+   "span_end": 16.44,
+   "span_sec": 2.1,
+   "sec_per_word": 0.3,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 7,
+   "sentence": "Di permukaan cangkang bisa ada Salmonella dan kotoran ayam yang tidak kelihatan.",
+   "cov": 1.0,
+   "hit": 12,
+   "total": 12,
+   "span_start": 17.24,
+   "span_end": 20.88,
+   "span_sec": 3.64,
+   "sec_per_word": 0.3,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 8,
+   "sentence": "Begitu dicuci, kutikulanya rusak atau hilang.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 21.4,
+   "span_end": 23.84,
+   "span_sec": 2.44,
+   "sec_per_word": 0.41,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 9,
+   "sentence": "Air dan bakteri jadi lebih gampang masuk lewat pori.",
+   "cov": 1.0,
+   "hit": 9,
+   "total": 9,
+   "span_start": 24.36,
+   "span_end": 26.98,
+   "span_sec": 2.62,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 10,
+   "sentence": "Apalagi kalau airnya lebih dingin dari telur.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 27.38,
+   "span_end": 29.4,
+   "span_sec": 2.02,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 11,
+   "sentence": "Isi telur menyusut dan kotoran bisa ikut kesedot masuk.",
+   "cov": 1.0,
+   "hit": 9,
+   "total": 9,
+   "span_start": 29.4,
+   "span_end": 32.48,
+   "span_sec": 3.08,
+   "sec_per_word": 0.34,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 12,
+   "sentence": "Jadi telur kotor cukup dilap kering.",
+   "cov": 0.83,
+   "hit": 5,
+   "total": 6,
+   "span_start": 32.96,
+   "span_end": 35.12,
+   "span_sec": 2.16,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 13,
+   "sentence": "Simpan di kartonnya, di rak dalam kulkas.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 35.48,
+   "span_end": 37.86,
+   "span_sec": 2.38,
+   "sec_per_word": 0.34,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 14,
+   "sentence": "Kalau memang mau dicuci, cuci sesaat sebelum dipakai.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 38.48,
+   "span_end": 41.22,
+   "span_sec": 2.74,
+   "sec_per_word": 0.34,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 15,
+   "sentence": "Habis itu langsung masak, jangan disimpan lagi.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 41.56,
+   "span_end": 43.78,
+   "span_sec": 2.22,
+   "sec_per_word": 0.32,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 16,
+   "sentence": "Lo selama ini tim cuci telur atau tim lap kering?",
+   "cov": 1.0,
+   "hit": 10,
+   "total": 10,
+   "span_start": 44.62,
+   "span_end": 47.16,
+   "span_sec": 2.54,
+   "sec_per_word": 0.25,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 17,
+   "sentence": "Ceritain di komentar.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 47.54,
+   "span_end": 48.44,
+   "span_sec": 0.9,
+   "sec_per_word": 0.3,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 18,
+   "sentence": "Jangan lupa Like, Komen, dan Follow.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 48.96,
+   "span_end": 50.3,
+   "span_sec": 1.34,
+   "sec_per_word": 0.22,
+   "fits": true,
+   "ok": true
+  }
+ ],
+ "transcript": "Telor di cuci sebelum masuk kulkas itu keliatannya bersih, padahal yang lo cuci, justru pelindungnya. Cangkang telor itu tidak rapat. Ada 7 ribu sampai 17 ribu pori kecil. Pori itu ditutup lapisan tipis bernama kutikula. Lapisan itu yang nahan bakteri dari luar. Di permukaan cangkang bisa ada salmonella dan kotoran ayam yang tidak keliatan. Begitu di cuci, kutikulanya rusak atau hilang. Air dan bakteri jadi lebih gampang masuk lewat pori. Apalagi kalau airnya lebih dingin dari telor. Isi telor menyusut dan kotoran bisa ikut ke sedot masuk. Jadi telor kotor cukup di lap kering. Simpan di kartonnya. Dirak dalam kulkas. Kalau memang mau di cuci, cuci sesaat sebelum dipakai. Habis itu langsung masak. Jangan disimpan lagi. Lo selama ini tim cuci telor atau tim lap kering? Ceritain di komentar. Jangan lupa like, komen dan follow.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 5.72,
+   "text": "Telor di cuci sebelum masuk kulkas itu keliatannya bersih, padahal yang lo cuci, justru pelindungnya.",
+   "words": [
+    {
+     "word": " Telor",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "word": " di",
+     "start": 0.26,
+     "end": 0.44
+    },
+    {
+     "word": " cuci",
+     "start": 0.44,
+     "end": 0.78
+    },
+    {
+     "word": " sebelum",
+     "start": 0.78,
+     "end": 1.1
+    },
+    {
+     "word": " masuk",
+     "start": 1.1,
+     "end": 1.34
+    },
+    {
+     "word": " kulkas",
+     "start": 1.34,
+     "end": 1.86
+    },
+    {
+     "word": " itu",
+     "start": 1.86,
+     "end": 2.1
+    },
+    {
+     "word": " keliatannya",
+     "start": 2.1,
+     "end": 2.62
+    },
+    {
+     "word": " bersih,",
+     "start": 2.62,
+     "end": 3.12
+    },
+    {
+     "word": " padahal",
+     "start": 3.34,
+     "end": 3.84
+    },
+    {
+     "word": " yang",
+     "start": 3.84,
+     "end": 3.96
+    },
+    {
+     "word": " lo",
+     "start": 3.96,
+     "end": 4.1
+    },
+    {
+     "word": " cuci,",
+     "start": 4.1,
+     "end": 4.54
+    },
+    {
+     "word": " justru",
+     "start": 4.74,
+     "end": 5.06
+    },
+    {
+     "word": " pelindungnya.",
+     "start": 5.06,
+     "end": 5.72
+    }
+   ]
+  },
+  {
+   "start": 6.34,
+   "end": 7.72,
+   "text": "Cangkang telor itu tidak rapat.",
+   "words": [
+    {
+     "word": " Cangkang",
+     "start": 6.34,
+     "end": 6.64
+    },
+    {
+     "word": " telor",
+     "start": 6.64,
+     "end": 6.9
+    },
+    {
+     "word": " itu",
+     "start": 6.9,
+     "end": 7.08
+    },
+    {
+     "word": " tidak",
+     "start": 7.08,
+     "end": 7.28
+    },
+    {
+     "word": " rapat.",
+     "start": 7.28,
+     "end": 7.72
+    }
+   ]
+  },
+  {
+   "start": 8.04,
+   "end": 10.66,
+   "text": "Ada 7 ribu sampai 17 ribu pori kecil.",
+   "words": [
+    {
+     "word": " Ada",
+     "start": 8.04,
+     "end": 8.2
+    },
+    {
+     "word": " 7",
+     "start": 8.2,
+     "end": 8.46
+    },
+    {
+     "word": " ribu",
+     "start": 8.46,
+     "end": 8.9
+    },
+    {
+     "word": " sampai",
+     "start": 8.9,
+     "end": 9.1
+    },
+    {
+     "word": " 17",
+     "start": 9.1,
+     "end": 9.52
+    },
+    {
+     "word": " ribu",
+     "start": 9.52,
+     "end": 10.06
+    },
+    {
+     "word": " pori",
+     "start": 10.06,
+     "end": 10.28
+    },
+    {
+     "word": " kecil.",
+     "start": 10.28,
+     "end": 10.66
+    }
+   ]
+  },
+  {
+   "start": 11.1,
+   "end": 13.9,
+   "text": "Pori itu ditutup lapisan tipis bernama kutikula.",
+   "words": [
+    {
+     "word": " Pori",
+     "start": 11.1,
+     "end": 11.48
+    },
+    {
+     "word": " itu",
+     "start": 11.48,
+     "end": 11.74
+    },
+    {
+     "word": " ditutup",
+     "start": 11.74,
+     "end": 12.2
+    },
+    {
+     "word": " lapisan",
+     "start": 12.2,
+     "end": 12.54
+    },
+    {
+     "word": " tipis",
+     "start": 12.54,
+     "end": 12.96
+    },
+    {
+     "word": " bernama",
+     "start": 12.96,
+     "end": 13.3
+    },
+    {
+     "word": " kutikula.",
+     "start": 13.3,
+     "end": 13.9
+    }
+   ]
+  },
+  {
+   "start": 14.34,
+   "end": 16.44,
+   "text": "Lapisan itu yang nahan bakteri dari luar.",
+   "words": [
+    {
+     "word": " Lapisan",
+     "start": 14.34,
+     "end": 14.7
+    },
+    {
+     "word": " itu",
+     "start": 14.7,
+     "end": 15.02
+    },
+    {
+     "word": " yang",
+     "start": 15.02,
+     "end": 15.22
+    },
+    {
+     "word": " nahan",
+     "start": 15.22,
+     "end": 15.48
+    },
+    {
+     "word": " bakteri",
+     "start": 15.48,
+     "end": 15.84
+    },
+    {
+     "word": " dari",
+     "start": 15.84,
+     "end": 16.02
+    },
+    {
+     "word": " luar.",
+     "start": 16.02,
+     "end": 16.44
+    }
+   ]
+  },
+  {
+   "start": 17.24,
+   "end": 20.88,
+   "text": "Di permukaan cangkang bisa ada salmonella dan kotoran ayam yang tidak keliatan.",
+   "words": [
+    {
+     "word": " Di",
+     "start": 17.24,
+     "end": 17.36
+    },
+    {
+     "word": " permukaan",
+     "start": 17.36,
+     "end": 17.78
+    },
+    {
+     "word": " cangkang",
+     "start": 17.78,
+     "end": 18.16
+    },
+    {
+     "word": " bisa",
+     "start": 18.16,
+     "end": 18.34
+    },
+    {
+     "word": " ada",
+     "start": 18.34,
+     "end": 18.58
+    },
+    {
+     "word": " salmonella",
+     "start": 18.58,
+     "end": 19.18
+    },
+    {
+     "word": " dan",
+     "start": 19.18,
+     "end": 19.4
+    },
+    {
+     "word": " kotoran",
+     "start": 19.4,
+     "end": 19.78
+    },
+    {
+     "word": " ayam",
+     "start": 19.78,
+     "end": 20.12
+    },
+    {
+     "word": " yang",
+     "start": 20.12,
+     "end": 20.22
+    },
+    {
+     "word": " tidak",
+     "start": 20.22,
+     "end": 20.42
+    },
+    {
+     "word": " keliatan.",
+     "start": 20.42,
+     "end": 20.88
+    }
+   ]
+  },
+  {
+   "start": 21.4,
+   "end": 23.84,
+   "text": "Begitu di cuci, kutikulanya rusak atau hilang.",
+   "words": [
+    {
+     "word": " Begitu",
+     "start": 21.4,
+     "end": 21.78
+    },
+    {
+     "word": " di",
+     "start": 21.78,
+     "end": 21.9
+    },
+    {
+     "word": " cuci,",
+     "start": 21.9,
+     "end": 22.2
+    },
+    {
+     "word": " kutikulanya",
+     "start": 22.46,
+     "end": 22.88
+    },
+    {
+     "word": " rusak",
+     "start": 22.88,
+     "end": 23.28
+    },
+    {
+     "word": " atau",
+     "start": 23.28,
+     "end": 23.48
+    },
+    {
+     "word": " hilang.",
+     "start": 23.48,
+     "end": 23.84
+    }
+   ]
+  },
+  {
+   "start": 24.36,
+   "end": 26.98,
+   "text": "Air dan bakteri jadi lebih gampang masuk lewat pori.",
+   "words": [
+    {
+     "word": " Air",
+     "start": 24.36,
+     "end": 24.58
+    },
+    {
+     "word": " dan",
+     "start": 24.58,
+     "end": 24.8
+    },
+    {
+     "word": " bakteri",
+     "start": 24.8,
+     "end": 25.16
+    },
+    {
+     "word": " jadi",
+     "start": 25.16,
+     "end": 25.38
+    },
+    {
+     "word": " lebih",
+     "start": 25.38,
+     "end": 25.58
+    },
+    {
+     "word": " gampang",
+     "start": 25.58,
+     "end": 25.92
+    },
+    {
+     "word": " masuk",
+     "start": 25.92,
+     "end": 26.28
+    },
+    {
+     "word": " lewat",
+     "start": 26.28,
+     "end": 26.56
+    },
+    {
+     "word": " pori.",
+     "start": 26.56,
+     "end": 26.98
+    }
+   ]
+  },
+  {
+   "start": 27.38,
+   "end": 29.4,
+   "text": "Apalagi kalau airnya lebih dingin dari telor.",
+   "words": [
+    {
+     "word": " Apalagi",
+     "start": 27.38,
+     "end": 27.82
+    },
+    {
+     "word": " kalau",
+     "start": 27.82,
+     "end": 27.98
+    },
+    {
+     "word": " airnya",
+     "start": 27.98,
+     "end": 28.34
+    },
+    {
+     "word": " lebih",
+     "start": 28.34,
+     "end": 28.5
+    },
+    {
+     "word": " dingin",
+     "start": 28.5,
+     "end": 28.86
+    },
+    {
+     "word": " dari",
+     "start": 28.86,
+     "end": 29.02
+    },
+    {
+     "word": " telor.",
+     "start": 29.02,
+     "end": 29.4
+    }
+   ]
+  },
+  {
+   "start": 29.4,
+   "end": 32.48,
+   "text": "Isi telor menyusut dan kotoran bisa ikut ke sedot masuk.",
+   "words": [
+    {
+     "word": " Isi",
+     "start": 29.4,
+     "end": 30.06
+    },
+    {
+     "word": " telor",
+     "start": 30.06,
+     "end": 30.3
+    },
+    {
+     "word": " menyusut",
+     "start": 30.3,
+     "end": 30.78
+    },
+    {
+     "word": " dan",
+     "start": 30.78,
+     "end": 31.0
+    },
+    {
+     "word": " kotoran",
+     "start": 31.0,
+     "end": 31.38
+    },
+    {
+     "word": " bisa",
+     "start": 31.38,
+     "end": 31.52
+    },
+    {
+     "word": " ikut",
+     "start": 31.52,
+     "end": 31.84
+    },
+    {
+     "word": " ke",
+     "start": 31.84,
+     "end": 31.92
+    },
+    {
+     "word": " sedot",
+     "start": 31.92,
+     "end": 32.16
+    },
+    {
+     "word": " masuk.",
+     "start": 32.16,
+     "end": 32.48
+    }
+   ]
+  },
+  {
+   "start": 32.96,
+   "end": 35.12,
+   "text": "Jadi telor kotor cukup di lap kering.",
+   "words": [
+    {
+     "word": " Jadi",
+     "start": 32.96,
+     "end": 33.42
+    },
+    {
+     "word": " telor",
+     "start": 33.42,
+     "end": 33.94
+    },
+    {
+     "word": " kotor",
+     "start": 33.94,
+     "end": 34.26
+    },
+    {
+     "word": " cukup",
+     "start": 34.26,
+     "end": 34.62
+    },
+    {
+     "word": " di",
+     "start": 34.62,
+     "end": 34.7
+    },
+    {
+     "word": " lap",
+     "start": 34.7,
+     "end": 34.86
+    },
+    {
+     "word": " kering.",
+     "start": 34.86,
+     "end": 35.12
+    }
+   ]
+  },
+  {
+   "start": 35.48,
+   "end": 36.6,
+   "text": "Simpan di kartonnya.",
+   "words": [
+    {
+     "word": " Simpan",
+     "start": 35.48,
+     "end": 35.96
+    },
+    {
+     "word": " di",
+     "start": 35.96,
+     "end": 36.08
+    },
+    {
+     "word": " kartonnya.",
+     "start": 36.08,
+     "end": 36.6
+    }
+   ]
+  },
+  {
+   "start": 36.98,
+   "end": 37.86,
+   "text": "Dirak dalam kulkas.",
+   "words": [
+    {
+     "word": " Dirak",
+     "start": 36.98,
+     "end": 37.22
+    },
+    {
+     "word": " dalam",
+     "start": 37.22,
+     "end": 37.42
+    },
+    {
+     "word": " kulkas.",
+     "start": 37.42,
+     "end": 37.86
+    }
+   ]
+  },
+  {
+   "start": 38.48,
+   "end": 41.22,
+   "text": "Kalau memang mau di cuci, cuci sesaat sebelum dipakai.",
+   "words": [
+    {
+     "word": " Kalau",
+     "start": 38.48,
+     "end": 38.7
+    },
+    {
+     "word": " memang",
+     "start": 38.7,
+     "end": 38.88
+    },
+    {
+     "word": " mau",
+     "start": 38.88,
+     "end": 39.06
+    },
+    {
+     "word": " di",
+     "start": 39.06,
+     "end": 39.18
+    },
+    {
+     "word": " cuci,",
+     "start": 39.18,
+     "end": 39.52
+    },
+    {
+     "word": " cuci",
+     "start": 39.7,
+     "end": 40.0
+    },
+    {
+     "word": " sesaat",
+     "start": 40.0,
+     "end": 40.4
+    },
+    {
+     "word": " sebelum",
+     "start": 40.4,
+     "end": 40.66
+    },
+    {
+     "word": " dipakai.",
+     "start": 40.66,
+     "end": 41.22
+    }
+   ]
+  },
+  {
+   "start": 41.56,
+   "end": 43.78,
+   "text": "Habis itu langsung masak. Jangan disimpan lagi.",
+   "words": [
+    {
+     "word": " Habis",
+     "start": 41.56,
+     "end": 41.8
+    },
+    {
+     "word": " itu",
+     "start": 41.8,
+     "end": 42.0
+    },
+    {
+     "word": " langsung",
+     "start": 42.0,
+     "end": 42.28
+    },
+    {
+     "word": " masak.",
+     "start": 42.28,
+     "end": 42.76
+    },
+    {
+     "word": " Jangan",
+     "start": 43.0,
+     "end": 43.14
+    },
+    {
+     "word": " disimpan",
+     "start": 43.14,
+     "end": 43.52
+    },
+    {
+     "word": " lagi.",
+     "start": 43.52,
+     "end": 43.78
+    }
+   ]
+  },
+  {
+   "start": 44.62,
+   "end": 47.16,
+   "text": "Lo selama ini tim cuci telor atau tim lap kering?",
+   "words": [
+    {
+     "word": " Lo",
+     "start": 44.62,
+     "end": 44.78
+    },
+    {
+     "word": " selama",
+     "start": 44.78,
+     "end": 45.02
+    },
+    {
+     "word": " ini",
+     "start": 45.02,
+     "end": 45.24
+    },
+    {
+     "word": " tim",
+     "start": 45.24,
+     "end": 45.5
+    },
+    {
+     "word": " cuci",
+     "start": 45.5,
+     "end": 45.78
+    },
+    {
+     "word": " telor",
+     "start": 45.78,
+     "end": 46.22
+    },
+    {
+     "word": " atau",
+     "start": 46.22,
+     "end": 46.4
+    },
+    {
+     "word": " tim",
+     "start": 46.4,
+     "end": 46.68
+    },
+    {
+     "word": " lap",
+     "start": 46.68,
+     "end": 46.86
+    },
+    {
+     "word": " kering?",
+     "start": 46.86,
+     "end": 47.16
+    }
+   ]
+  },
+  {
+   "start": 47.54,
+   "end": 48.44,
+   "text": "Ceritain di komentar.",
+   "words": [
+    {
+     "word": " Ceritain",
+     "start": 47.54,
+     "end": 48.0
+    },
+    {
+     "word": " di",
+     "start": 48.0,
+     "end": 48.12
+    },
+    {
+     "word": " komentar.",
+     "start": 48.12,
+     "end": 48.44
+    }
+   ]
+  },
+  {
+   "start": 48.96,
+   "end": 50.3,
+   "text": "Jangan lupa like, komen dan follow.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 48.96,
+     "end": 49.08
+    },
+    {
+     "word": " lupa",
+     "start": 49.08,
+     "end": 49.26
+    },
+    {
+     "word": " like,",
+     "start": 49.26,
+     "end": 49.48
+    },
+    {
+     "word": " komen",
+     "start": 49.78,
+     "end": 49.84
+    },
+    {
+     "word": " dan",
+     "start": 49.84,
+     "end": 50.04
+    },
+    {
+     "word": " follow.",
+     "start": 50.04,
+     "end": 50.3
+    }
+   ]
+  }
+ ]
+}

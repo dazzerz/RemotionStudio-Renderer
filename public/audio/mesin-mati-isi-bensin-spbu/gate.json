@@ -1,0 +1,1055 @@
+{
+ "audio_sec": 50.95,
+ "verdict": "LOLOS",
+ "bad": [],
+ "per_sentence": [
+  {
+   "i": 1,
+   "sentence": "Mesin nyala pas isi bensin itu bukan cuma soal sopan.",
+   "cov": 1.0,
+   "hit": 10,
+   "total": 10,
+   "span_start": 0.0,
+   "span_end": 2.9,
+   "span_sec": 2.9,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 2,
+   "sentence": "Yang keluar dari mulut tangki bukan cuma bensin.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 3.16,
+   "span_end": 5.74,
+   "span_sec": 2.58,
+   "sec_per_word": 0.32,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 3,
+   "sentence": "Ada uap bensin yang gampang banget kebakar.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 6.14,
+   "span_end": 8.6,
+   "span_sec": 2.46,
+   "sec_per_word": 0.35,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 4,
+   "sentence": "Uap itu ngumpul di sekitar nozzle.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 9.1,
+   "span_end": 10.72,
+   "span_sec": 1.62,
+   "sec_per_word": 0.27,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 5,
+   "sentence": "Mesin yang nyala nambah sumber panas dan listrik.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 11.44,
+   "span_end": 14.2,
+   "span_sec": 2.76,
+   "sec_per_word": 0.34,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 6,
+   "sentence": "Percikan kecil saja sudah cukup buat nyalain uapnya.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 14.74,
+   "span_end": 17.26,
+   "span_sec": 2.52,
+   "sec_per_word": 0.32,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 7,
+   "sentence": "Makanya aturannya jelas.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 17.82,
+   "span_end": 18.96,
+   "span_sec": 1.14,
+   "sec_per_word": 0.38,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 8,
+   "sentence": "Matikan mesin sebelum nozzle masuk.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 19.46,
+   "span_end": 21.26,
+   "span_sec": 1.8,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 9,
+   "sentence": "Jangan balik masuk mobil juga.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 21.88,
+   "span_end": 23.1,
+   "span_sec": 1.22,
+   "sec_per_word": 0.24,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 10,
+   "sentence": "Gesekan badan sama jok bisa bikin listrik statis.",
+   "cov": 0.88,
+   "hit": 7,
+   "total": 8,
+   "span_start": 23.66,
+   "span_end": 26.36,
+   "span_sec": 2.7,
+   "sec_per_word": 0.34,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 11,
+   "sentence": "Pas tangan lo nyentuh nozzle, percikannya bisa lompat di situ.",
+   "cov": 0.9,
+   "hit": 9,
+   "total": 10,
+   "span_start": 26.9,
+   "span_end": 29.72,
+   "span_sec": 2.82,
+   "sec_per_word": 0.28,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 12,
+   "sentence": "Kalau terpaksa masuk mobil, sentuh bodi logam jauh dari tangki dulu.",
+   "cov": 1.0,
+   "hit": 11,
+   "total": 11,
+   "span_start": 30.22,
+   "span_end": 33.84,
+   "span_sec": 3.62,
+   "sec_per_word": 0.33,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 13,
+   "sentence": "Itu buang muatan statisnya dengan aman.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 34.24,
+   "span_end": 36.18,
+   "span_sec": 1.94,
+   "sec_per_word": 0.32,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 14,
+   "sentence": "Kejadiannya memang jarang.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 37.0,
+   "span_end": 38.28,
+   "span_sec": 1.28,
+   "sec_per_word": 0.43,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 15,
+   "sentence": "Tapi sekali kena, apinya langsung nyambar uap.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 38.56,
+   "span_end": 40.98,
+   "span_sec": 2.42,
+   "sec_per_word": 0.35,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 16,
+   "sentence": "Dua menit mesin mati jauh lebih murah daripada satu percikan.",
+   "cov": 1.0,
+   "hit": 10,
+   "total": 10,
+   "span_start": 41.56,
+   "span_end": 44.64,
+   "span_sec": 3.08,
+   "sec_per_word": 0.31,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 17,
+   "sentence": "Lo pernah lihat orang isi bensin mesinnya tetap nyala?",
+   "cov": 1.0,
+   "hit": 9,
+   "total": 9,
+   "span_start": 45.22,
+   "span_end": 47.34,
+   "span_sec": 2.12,
+   "sec_per_word": 0.24,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 18,
+   "sentence": "Ceritain di komentar.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 47.78,
+   "span_end": 48.64,
+   "span_sec": 0.86,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 19,
+   "sentence": "Jangan lupa Like, Komen, dan Follow.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 49.14,
+   "span_end": 50.8,
+   "span_sec": 1.66,
+   "sec_per_word": 0.28,
+   "fits": true,
+   "ok": true
+  }
+ ],
+ "transcript": "Mesin nyala pas isi bensin itu bukan cuma soal sopan. Yang keluar dari mulut tangki bukan cuma bensin. Ada uap bensin yang gampang banget kebakar. Uap itu ngumpul di sekitar nozzle. Mesin yang nyala, nambah sumber panas dan listrik. Percikan kecil saja udah cukup buat nyalain wapnya. Makanya aturannya jelas. Matikan mesin sebelum nozzle masuk. Jangan balik masuk mobil juga. Gesekan badan sama jog bisa bikin listrik status. Pas tangan lo nyentuh nozzle, percikanya bisa lompat disitu. Kalau terpak sama masuk mobil, sentuh bodi logam jauh dari tangki dulu. Itu buang muatan statusnya dengan aman. Kejadiyanya memang jarang. Tapi sekali kena, apinya langsung nyambar uap. 2 menit mesin mati jauh lebih murah daripada satu percikan. Lo pernah lihat orang isi bensin mesinnya tetep nyala? Ceritain di komentar. Jangan lupa like, komen dan follow.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.9,
+   "text": "Mesin nyala pas isi bensin itu bukan cuma soal sopan.",
+   "words": [
+    {
+     "word": " Mesin",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": " nyala",
+     "start": 0.3,
+     "end": 0.66
+    },
+    {
+     "word": " pas",
+     "start": 0.66,
+     "end": 0.94
+    },
+    {
+     "word": " isi",
+     "start": 0.94,
+     "end": 1.2
+    },
+    {
+     "word": " bensin",
+     "start": 1.2,
+     "end": 1.62
+    },
+    {
+     "word": " itu",
+     "start": 1.62,
+     "end": 1.8
+    },
+    {
+     "word": " bukan",
+     "start": 1.8,
+     "end": 2.0
+    },
+    {
+     "word": " cuma",
+     "start": 2.0,
+     "end": 2.18
+    },
+    {
+     "word": " soal",
+     "start": 2.18,
+     "end": 2.48
+    },
+    {
+     "word": " sopan.",
+     "start": 2.48,
+     "end": 2.9
+    }
+   ]
+  },
+  {
+   "start": 3.16,
+   "end": 5.74,
+   "text": "Yang keluar dari mulut tangki bukan cuma bensin.",
+   "words": [
+    {
+     "word": " Yang",
+     "start": 3.16,
+     "end": 3.6
+    },
+    {
+     "word": " keluar",
+     "start": 3.6,
+     "end": 3.9
+    },
+    {
+     "word": " dari",
+     "start": 3.9,
+     "end": 4.16
+    },
+    {
+     "word": " mulut",
+     "start": 4.16,
+     "end": 4.46
+    },
+    {
+     "word": " tangki",
+     "start": 4.46,
+     "end": 4.86
+    },
+    {
+     "word": " bukan",
+     "start": 4.86,
+     "end": 5.06
+    },
+    {
+     "word": " cuma",
+     "start": 5.06,
+     "end": 5.26
+    },
+    {
+     "word": " bensin.",
+     "start": 5.26,
+     "end": 5.74
+    }
+   ]
+  },
+  {
+   "start": 6.14,
+   "end": 8.6,
+   "text": "Ada uap bensin yang gampang banget kebakar.",
+   "words": [
+    {
+     "word": " Ada",
+     "start": 6.14,
+     "end": 6.48
+    },
+    {
+     "word": " uap",
+     "start": 6.48,
+     "end": 6.78
+    },
+    {
+     "word": " bensin",
+     "start": 6.78,
+     "end": 7.24
+    },
+    {
+     "word": " yang",
+     "start": 7.24,
+     "end": 7.4
+    },
+    {
+     "word": " gampang",
+     "start": 7.4,
+     "end": 7.92
+    },
+    {
+     "word": " banget",
+     "start": 7.92,
+     "end": 8.16
+    },
+    {
+     "word": " kebakar.",
+     "start": 8.16,
+     "end": 8.6
+    }
+   ]
+  },
+  {
+   "start": 9.1,
+   "end": 10.72,
+   "text": "Uap itu ngumpul di sekitar nozzle.",
+   "words": [
+    {
+     "word": " Uap",
+     "start": 9.1,
+     "end": 9.48
+    },
+    {
+     "word": " itu",
+     "start": 9.48,
+     "end": 9.64
+    },
+    {
+     "word": " ngumpul",
+     "start": 9.64,
+     "end": 10.04
+    },
+    {
+     "word": " di",
+     "start": 10.04,
+     "end": 10.2
+    },
+    {
+     "word": " sekitar",
+     "start": 10.2,
+     "end": 10.42
+    },
+    {
+     "word": " nozzle.",
+     "start": 10.42,
+     "end": 10.72
+    }
+   ]
+  },
+  {
+   "start": 11.44,
+   "end": 14.2,
+   "text": "Mesin yang nyala, nambah sumber panas dan listrik.",
+   "words": [
+    {
+     "word": " Mesin",
+     "start": 11.44,
+     "end": 11.84
+    },
+    {
+     "word": " yang",
+     "start": 11.84,
+     "end": 11.96
+    },
+    {
+     "word": " nyala,",
+     "start": 11.96,
+     "end": 12.3
+    },
+    {
+     "word": " nambah",
+     "start": 12.62,
+     "end": 12.88
+    },
+    {
+     "word": " sumber",
+     "start": 12.88,
+     "end": 13.16
+    },
+    {
+     "word": " panas",
+     "start": 13.16,
+     "end": 13.6
+    },
+    {
+     "word": " dan",
+     "start": 13.6,
+     "end": 13.76
+    },
+    {
+     "word": " listrik.",
+     "start": 13.76,
+     "end": 14.2
+    }
+   ]
+  },
+  {
+   "start": 14.74,
+   "end": 17.26,
+   "text": "Percikan kecil saja udah cukup buat nyalain wapnya.",
+   "words": [
+    {
+     "word": " Percikan",
+     "start": 14.74,
+     "end": 15.14
+    },
+    {
+     "word": " kecil",
+     "start": 15.14,
+     "end": 15.58
+    },
+    {
+     "word": " saja",
+     "start": 15.58,
+     "end": 15.82
+    },
+    {
+     "word": " udah",
+     "start": 15.82,
+     "end": 16.0
+    },
+    {
+     "word": " cukup",
+     "start": 16.0,
+     "end": 16.34
+    },
+    {
+     "word": " buat",
+     "start": 16.34,
+     "end": 16.52
+    },
+    {
+     "word": " nyalain",
+     "start": 16.52,
+     "end": 16.86
+    },
+    {
+     "word": " wapnya.",
+     "start": 16.86,
+     "end": 17.26
+    }
+   ]
+  },
+  {
+   "start": 17.82,
+   "end": 18.96,
+   "text": "Makanya aturannya jelas.",
+   "words": [
+    {
+     "word": " Makanya",
+     "start": 17.82,
+     "end": 18.28
+    },
+    {
+     "word": " aturannya",
+     "start": 18.28,
+     "end": 18.68
+    },
+    {
+     "word": " jelas.",
+     "start": 18.68,
+     "end": 18.96
+    }
+   ]
+  },
+  {
+   "start": 19.46,
+   "end": 21.26,
+   "text": "Matikan mesin sebelum nozzle masuk.",
+   "words": [
+    {
+     "word": " Matikan",
+     "start": 19.46,
+     "end": 19.84
+    },
+    {
+     "word": " mesin",
+     "start": 19.84,
+     "end": 20.26
+    },
+    {
+     "word": " sebelum",
+     "start": 20.26,
+     "end": 20.66
+    },
+    {
+     "word": " nozzle",
+     "start": 20.66,
+     "end": 20.94
+    },
+    {
+     "word": " masuk.",
+     "start": 20.94,
+     "end": 21.26
+    }
+   ]
+  },
+  {
+   "start": 21.88,
+   "end": 23.1,
+   "text": "Jangan balik masuk mobil juga.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 21.88,
+     "end": 22.16
+    },
+    {
+     "word": " balik",
+     "start": 22.16,
+     "end": 22.38
+    },
+    {
+     "word": " masuk",
+     "start": 22.38,
+     "end": 22.6
+    },
+    {
+     "word": " mobil",
+     "start": 22.6,
+     "end": 22.82
+    },
+    {
+     "word": " juga.",
+     "start": 22.82,
+     "end": 23.1
+    }
+   ]
+  },
+  {
+   "start": 23.66,
+   "end": 26.36,
+   "text": "Gesekan badan sama jog bisa bikin listrik status.",
+   "words": [
+    {
+     "word": " Gesekan",
+     "start": 23.66,
+     "end": 24.14
+    },
+    {
+     "word": " badan",
+     "start": 24.14,
+     "end": 24.56
+    },
+    {
+     "word": " sama",
+     "start": 24.56,
+     "end": 24.76
+    },
+    {
+     "word": " jog",
+     "start": 24.76,
+     "end": 25.06
+    },
+    {
+     "word": " bisa",
+     "start": 25.06,
+     "end": 25.36
+    },
+    {
+     "word": " bikin",
+     "start": 25.36,
+     "end": 25.66
+    },
+    {
+     "word": " listrik",
+     "start": 25.66,
+     "end": 26.02
+    },
+    {
+     "word": " status.",
+     "start": 26.02,
+     "end": 26.36
+    }
+   ]
+  },
+  {
+   "start": 27.0,
+   "end": 29.72,
+   "text": "Pas tangan lo nyentuh nozzle, percikanya bisa lompat disitu.",
+   "words": [
+    {
+     "word": " Pas",
+     "start": 26.9,
+     "end": 27.2
+    },
+    {
+     "word": " tangan",
+     "start": 27.2,
+     "end": 27.46
+    },
+    {
+     "word": " lo",
+     "start": 27.46,
+     "end": 27.54
+    },
+    {
+     "word": " nyentuh",
+     "start": 27.54,
+     "end": 27.8
+    },
+    {
+     "word": " nozzle,",
+     "start": 27.8,
+     "end": 28.08
+    },
+    {
+     "word": " percikanya",
+     "start": 28.4,
+     "end": 28.86
+    },
+    {
+     "word": " bisa",
+     "start": 28.86,
+     "end": 29.02
+    },
+    {
+     "word": " lompat",
+     "start": 29.02,
+     "end": 29.42
+    },
+    {
+     "word": " disitu.",
+     "start": 29.42,
+     "end": 29.72
+    }
+   ]
+  },
+  {
+   "start": 30.22,
+   "end": 33.84,
+   "text": "Kalau terpak sama masuk mobil, sentuh bodi logam jauh dari tangki dulu.",
+   "words": [
+    {
+     "word": " Kalau",
+     "start": 30.22,
+     "end": 30.66
+    },
+    {
+     "word": " terpak",
+     "start": 30.66,
+     "end": 30.94
+    },
+    {
+     "word": " sama",
+     "start": 30.94,
+     "end": 31.14
+    },
+    {
+     "word": " masuk",
+     "start": 31.14,
+     "end": 31.32
+    },
+    {
+     "word": " mobil,",
+     "start": 31.32,
+     "end": 31.58
+    },
+    {
+     "word": " sentuh",
+     "start": 31.98,
+     "end": 32.26
+    },
+    {
+     "word": " bodi",
+     "start": 32.26,
+     "end": 32.56
+    },
+    {
+     "word": " logam",
+     "start": 32.56,
+     "end": 32.88
+    },
+    {
+     "word": " jauh",
+     "start": 32.88,
+     "end": 33.18
+    },
+    {
+     "word": " dari",
+     "start": 33.18,
+     "end": 33.34
+    },
+    {
+     "word": " tangki",
+     "start": 33.34,
+     "end": 33.64
+    },
+    {
+     "word": " dulu.",
+     "start": 33.64,
+     "end": 33.84
+    }
+   ]
+  },
+  {
+   "start": 34.24,
+   "end": 36.18,
+   "text": "Itu buang muatan statusnya dengan aman.",
+   "words": [
+    {
+     "word": " Itu",
+     "start": 34.24,
+     "end": 34.46
+    },
+    {
+     "word": " buang",
+     "start": 34.46,
+     "end": 34.8
+    },
+    {
+     "word": " muatan",
+     "start": 34.8,
+     "end": 35.16
+    },
+    {
+     "word": " statusnya",
+     "start": 35.16,
+     "end": 35.76
+    },
+    {
+     "word": " dengan",
+     "start": 35.76,
+     "end": 35.9
+    },
+    {
+     "word": " aman.",
+     "start": 35.9,
+     "end": 36.18
+    }
+   ]
+  },
+  {
+   "start": 37.0,
+   "end": 38.28,
+   "text": "Kejadiyanya memang jarang.",
+   "words": [
+    {
+     "word": " Kejadiyanya",
+     "start": 37.0,
+     "end": 37.56
+    },
+    {
+     "word": " memang",
+     "start": 37.56,
+     "end": 37.74
+    },
+    {
+     "word": " jarang.",
+     "start": 37.74,
+     "end": 38.28
+    }
+   ]
+  },
+  {
+   "start": 38.56,
+   "end": 40.98,
+   "text": "Tapi sekali kena, apinya langsung nyambar uap.",
+   "words": [
+    {
+     "word": " Tapi",
+     "start": 38.56,
+     "end": 38.72
+    },
+    {
+     "word": " sekali",
+     "start": 38.72,
+     "end": 39.0
+    },
+    {
+     "word": " kena,",
+     "start": 39.0,
+     "end": 39.3
+    },
+    {
+     "word": " apinya",
+     "start": 39.7,
+     "end": 40.0
+    },
+    {
+     "word": " langsung",
+     "start": 40.0,
+     "end": 40.4
+    },
+    {
+     "word": " nyambar",
+     "start": 40.4,
+     "end": 40.68
+    },
+    {
+     "word": " uap.",
+     "start": 40.68,
+     "end": 40.98
+    }
+   ]
+  },
+  {
+   "start": 41.56,
+   "end": 44.64,
+   "text": "2 menit mesin mati jauh lebih murah daripada satu percikan.",
+   "words": [
+    {
+     "word": " 2",
+     "start": 41.56,
+     "end": 41.88
+    },
+    {
+     "word": " menit",
+     "start": 41.88,
+     "end": 42.2
+    },
+    {
+     "word": " mesin",
+     "start": 42.2,
+     "end": 42.5
+    },
+    {
+     "word": " mati",
+     "start": 42.5,
+     "end": 42.84
+    },
+    {
+     "word": " jauh",
+     "start": 42.84,
+     "end": 43.12
+    },
+    {
+     "word": " lebih",
+     "start": 43.12,
+     "end": 43.24
+    },
+    {
+     "word": " murah",
+     "start": 43.24,
+     "end": 43.58
+    },
+    {
+     "word": " daripada",
+     "start": 43.58,
+     "end": 43.88
+    },
+    {
+     "word": " satu",
+     "start": 43.88,
+     "end": 44.14
+    },
+    {
+     "word": " percikan.",
+     "start": 44.14,
+     "end": 44.64
+    }
+   ]
+  },
+  {
+   "start": 45.22,
+   "end": 47.34,
+   "text": "Lo pernah lihat orang isi bensin mesinnya tetep nyala?",
+   "words": [
+    {
+     "word": " Lo",
+     "start": 45.22,
+     "end": 45.36
+    },
+    {
+     "word": " pernah",
+     "start": 45.36,
+     "end": 45.52
+    },
+    {
+     "word": " lihat",
+     "start": 45.52,
+     "end": 45.74
+    },
+    {
+     "word": " orang",
+     "start": 45.74,
+     "end": 45.94
+    },
+    {
+     "word": " isi",
+     "start": 45.94,
+     "end": 46.18
+    },
+    {
+     "word": " bensin",
+     "start": 46.18,
+     "end": 46.5
+    },
+    {
+     "word": " mesinnya",
+     "start": 46.5,
+     "end": 46.9
+    },
+    {
+     "word": " tetep",
+     "start": 46.9,
+     "end": 47.14
+    },
+    {
+     "word": " nyala?",
+     "start": 47.14,
+     "end": 47.34
+    }
+   ]
+  },
+  {
+   "start": 47.78,
+   "end": 48.64,
+   "text": "Ceritain di komentar.",
+   "words": [
+    {
+     "word": " Ceritain",
+     "start": 47.78,
+     "end": 48.2
+    },
+    {
+     "word": " di",
+     "start": 48.2,
+     "end": 48.32
+    },
+    {
+     "word": " komentar.",
+     "start": 48.32,
+     "end": 48.64
+    }
+   ]
+  },
+  {
+   "start": 49.14,
+   "end": 50.8,
+   "text": "Jangan lupa like, komen dan follow.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 49.14,
+     "end": 49.36
+    },
+    {
+     "word": " lupa",
+     "start": 49.36,
+     "end": 49.56
+    },
+    {
+     "word": " like,",
+     "start": 49.56,
+     "end": 49.76
+    },
+    {
+     "word": " komen",
+     "start": 50.1,
+     "end": 50.2
+    },
+    {
+     "word": " dan",
+     "start": 50.2,
+     "end": 50.5
+    },
+    {
+     "word": " follow.",
+     "start": 50.5,
+     "end": 50.8
+    }
+   ]
+  }
+ ]
+}
