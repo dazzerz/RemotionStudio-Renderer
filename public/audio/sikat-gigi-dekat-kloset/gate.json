@@ -1,0 +1,993 @@
+{
+ "audio_sec": 52.04,
+ "verdict": "LOLOS",
+ "bad": [],
+ "per_sentence": [
+  {
+   "i": 1,
+   "sentence": "Flush kloset bisa menyembur ke sikat gigi.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 0.0,
+   "span_end": 2.24,
+   "span_sec": 2.24,
+   "sec_per_word": 0.32,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 2,
+   "sentence": "Partikelnya kecil banget dan tidak kelihatan.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 2.64,
+   "span_end": 5.02,
+   "span_sec": 2.38,
+   "sec_per_word": 0.4,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 3,
+   "sentence": "Peneliti Universitas Colorado Boulder merekamnya pakai laser.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 5.66,
+   "span_end": 8.86,
+   "span_sec": 3.2,
+   "sec_per_word": 0.46,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 4,
+   "sentence": "Semburannya naik dua meter per detik.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 9.6,
+   "span_end": 11.54,
+   "span_sec": 1.94,
+   "sec_per_word": 0.32,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 5,
+   "sentence": "Dalam delapan detik, partikelnya mencapai satu setengah meter.",
+   "cov": 0.88,
+   "hit": 7,
+   "total": 8,
+   "span_start": 12.04,
+   "span_end": 14.96,
+   "span_sec": 2.92,
+   "sec_per_word": 0.37,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 6,
+   "sentence": "Yang besar jatuh ke permukaan sekitar kloset.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 15.68,
+   "span_end": 17.94,
+   "span_sec": 2.26,
+   "sec_per_word": 0.32,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 7,
+   "sentence": "Yang lebih kecil bisa melayang beberapa menit.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 18.24,
+   "span_end": 20.32,
+   "span_sec": 2.08,
+   "sec_per_word": 0.3,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 8,
+   "sentence": "Partikel itu bisa membawa bakteri dari kotoran manusia.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 20.88,
+   "span_end": 23.76,
+   "span_sec": 2.88,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 9,
+   "sentence": "Jadi sikat gigi jangan ditaruh dekat kloset.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 24.28,
+   "span_end": 26.88,
+   "span_sec": 2.6,
+   "sec_per_word": 0.37,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 10,
+   "sentence": "Tutup klosetnya dulu sebelum menekan flush.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 27.3,
+   "span_end": 29.28,
+   "span_sec": 1.98,
+   "sec_per_word": 0.33,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 11,
+   "sentence": "Simpan sikat tegak supaya cepat kering.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 29.28,
+   "span_end": 31.92,
+   "span_sec": 2.64,
+   "sec_per_word": 0.44,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 12,
+   "sentence": "Jangan ditutup rapat saat masih basah.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 32.32,
+   "span_end": 34.26,
+   "span_sec": 1.94,
+   "sec_per_word": 0.32,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 13,
+   "sentence": "Kelembapan justru membantu bakteri berkembang.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 34.74,
+   "span_end": 37.34,
+   "span_sec": 2.6,
+   "sec_per_word": 0.52,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 14,
+   "sentence": "Ini bukan berarti lo pasti sakit.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 37.86,
+   "span_end": 39.46,
+   "span_sec": 1.6,
+   "sec_per_word": 0.27,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 15,
+   "sentence": "Risikonya bisa dikurangi dengan kebiasaan kecil itu.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 39.98,
+   "span_end": 42.64,
+   "span_sec": 2.66,
+   "sec_per_word": 0.38,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 16,
+   "sentence": "Jarak kecil itu penting banget.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 43.24,
+   "span_end": 44.74,
+   "span_sec": 1.5,
+   "sec_per_word": 0.3,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 17,
+   "sentence": "Sikat gigi lo sekarang jaraknya seberapa jauh dari kloset?",
+   "cov": 1.0,
+   "hit": 9,
+   "total": 9,
+   "span_start": 45.32,
+   "span_end": 47.7,
+   "span_sec": 2.38,
+   "sec_per_word": 0.26,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 18,
+   "sentence": "Ceritain di komentar.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 48.12,
+   "span_end": 49.0,
+   "span_sec": 0.88,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 19,
+   "sentence": "Jangan lupa Like, Komen, dan Follow.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 49.62,
+   "span_end": 51.86,
+   "span_sec": 2.24,
+   "sec_per_word": 0.37,
+   "fits": true,
+   "ok": true
+  }
+ ],
+ "transcript": "Flush Closet bisa menyembur ke sikat gigi. Partikelnya kecil banget dan tidak kelihatan. Peneliti Universitas Colorado Boulder merekamnya pake laser. Semburanya naik 2 meter per detik. Dalam 8 detik, partikelnya mencapai 1,5 meter. Yang besar jatuh ke permukaan sekitar closet. Yang lebih kecil bisa melayang beberapa menit. Partikel itu bisa membawa bakteri dari kotoran manusia. Jadi, sikat gigi jangan ditaro dekat closet. Tutuk closetnya dulu sebelum menekan flush. Simpan sikat pegak supaya cepat kering. Jangan ditutup rapat saat masih basah. Kelembapan justru membantu bakteri berkembang. Ini bukan berarti lo pasti sakit. Risikonya bisa dikurangi dengan kebiasaan kecil itu. Jarak kecil itu penting banget. Sikat gigi lo sekarang jaraknya seberapa jauh dari closet. Ceritain di komentar. Jangan lupa like, komen dan follow.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 5.02,
+   "text": "Flush Closet bisa menyembur ke sikat gigi. Partikelnya kecil banget dan tidak kelihatan.",
+   "words": [
+    {
+     "word": " Flush",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "word": " Closet",
+     "start": 0.32,
+     "end": 0.74
+    },
+    {
+     "word": " bisa",
+     "start": 0.74,
+     "end": 1.0
+    },
+    {
+     "word": " menyembur",
+     "start": 1.0,
+     "end": 1.54
+    },
+    {
+     "word": " ke",
+     "start": 1.54,
+     "end": 1.68
+    },
+    {
+     "word": " sikat",
+     "start": 1.68,
+     "end": 1.9
+    },
+    {
+     "word": " gigi.",
+     "start": 1.9,
+     "end": 2.24
+    },
+    {
+     "word": " Partikelnya",
+     "start": 2.64,
+     "end": 3.2
+    },
+    {
+     "word": " kecil",
+     "start": 3.2,
+     "end": 3.54
+    },
+    {
+     "word": " banget",
+     "start": 3.54,
+     "end": 3.9
+    },
+    {
+     "word": " dan",
+     "start": 3.9,
+     "end": 4.16
+    },
+    {
+     "word": " tidak",
+     "start": 4.16,
+     "end": 4.42
+    },
+    {
+     "word": " kelihatan.",
+     "start": 4.42,
+     "end": 5.02
+    }
+   ]
+  },
+  {
+   "start": 5.66,
+   "end": 8.86,
+   "text": "Peneliti Universitas Colorado Boulder merekamnya pake laser.",
+   "words": [
+    {
+     "word": " Peneliti",
+     "start": 5.66,
+     "end": 6.16
+    },
+    {
+     "word": " Universitas",
+     "start": 6.16,
+     "end": 6.82
+    },
+    {
+     "word": " Colorado",
+     "start": 6.82,
+     "end": 7.1
+    },
+    {
+     "word": " Boulder",
+     "start": 7.1,
+     "end": 7.66
+    },
+    {
+     "word": " merekamnya",
+     "start": 7.66,
+     "end": 8.32
+    },
+    {
+     "word": " pake",
+     "start": 8.32,
+     "end": 8.52
+    },
+    {
+     "word": " laser.",
+     "start": 8.52,
+     "end": 8.86
+    }
+   ]
+  },
+  {
+   "start": 9.6,
+   "end": 11.54,
+   "text": "Semburanya naik 2 meter per detik.",
+   "words": [
+    {
+     "word": " Semburanya",
+     "start": 9.6,
+     "end": 10.12
+    },
+    {
+     "word": " naik",
+     "start": 10.12,
+     "end": 10.4
+    },
+    {
+     "word": " 2",
+     "start": 10.4,
+     "end": 10.64
+    },
+    {
+     "word": " meter",
+     "start": 10.64,
+     "end": 10.96
+    },
+    {
+     "word": " per",
+     "start": 10.96,
+     "end": 11.18
+    },
+    {
+     "word": " detik.",
+     "start": 11.18,
+     "end": 11.54
+    }
+   ]
+  },
+  {
+   "start": 12.04,
+   "end": 14.96,
+   "text": "Dalam 8 detik, partikelnya mencapai 1,5 meter.",
+   "words": [
+    {
+     "word": " Dalam",
+     "start": 12.04,
+     "end": 12.32
+    },
+    {
+     "word": " 8",
+     "start": 12.32,
+     "end": 12.56
+    },
+    {
+     "word": " detik,",
+     "start": 12.56,
+     "end": 12.86
+    },
+    {
+     "word": " partikelnya",
+     "start": 13.0,
+     "end": 13.44
+    },
+    {
+     "word": " mencapai",
+     "start": 13.44,
+     "end": 13.88
+    },
+    {
+     "word": " 1",
+     "start": 13.88,
+     "end": 14.22
+    },
+    {
+     "word": ",5",
+     "start": 14.22,
+     "end": 14.64
+    },
+    {
+     "word": " meter.",
+     "start": 14.64,
+     "end": 14.96
+    }
+   ]
+  },
+  {
+   "start": 15.68,
+   "end": 17.94,
+   "text": "Yang besar jatuh ke permukaan sekitar closet.",
+   "words": [
+    {
+     "word": " Yang",
+     "start": 15.68,
+     "end": 15.84
+    },
+    {
+     "word": " besar",
+     "start": 15.84,
+     "end": 16.12
+    },
+    {
+     "word": " jatuh",
+     "start": 16.12,
+     "end": 16.58
+    },
+    {
+     "word": " ke",
+     "start": 16.58,
+     "end": 16.66
+    },
+    {
+     "word": " permukaan",
+     "start": 16.66,
+     "end": 17.2
+    },
+    {
+     "word": " sekitar",
+     "start": 17.2,
+     "end": 17.5
+    },
+    {
+     "word": " closet.",
+     "start": 17.5,
+     "end": 17.94
+    }
+   ]
+  },
+  {
+   "start": 18.24,
+   "end": 20.32,
+   "text": "Yang lebih kecil bisa melayang beberapa menit.",
+   "words": [
+    {
+     "word": " Yang",
+     "start": 18.24,
+     "end": 18.38
+    },
+    {
+     "word": " lebih",
+     "start": 18.38,
+     "end": 18.54
+    },
+    {
+     "word": " kecil",
+     "start": 18.54,
+     "end": 18.86
+    },
+    {
+     "word": " bisa",
+     "start": 18.86,
+     "end": 19.14
+    },
+    {
+     "word": " melayang",
+     "start": 19.14,
+     "end": 19.66
+    },
+    {
+     "word": " beberapa",
+     "start": 19.66,
+     "end": 20.0
+    },
+    {
+     "word": " menit.",
+     "start": 20.0,
+     "end": 20.32
+    }
+   ]
+  },
+  {
+   "start": 20.88,
+   "end": 23.76,
+   "text": "Partikel itu bisa membawa bakteri dari kotoran manusia.",
+   "words": [
+    {
+     "word": " Partikel",
+     "start": 20.88,
+     "end": 21.4
+    },
+    {
+     "word": " itu",
+     "start": 21.4,
+     "end": 21.64
+    },
+    {
+     "word": " bisa",
+     "start": 21.64,
+     "end": 21.88
+    },
+    {
+     "word": " membawa",
+     "start": 21.88,
+     "end": 22.2
+    },
+    {
+     "word": " bakteri",
+     "start": 22.2,
+     "end": 22.68
+    },
+    {
+     "word": " dari",
+     "start": 22.68,
+     "end": 22.9
+    },
+    {
+     "word": " kotoran",
+     "start": 22.9,
+     "end": 23.28
+    },
+    {
+     "word": " manusia.",
+     "start": 23.28,
+     "end": 23.76
+    }
+   ]
+  },
+  {
+   "start": 24.28,
+   "end": 26.88,
+   "text": "Jadi, sikat gigi jangan ditaro dekat closet.",
+   "words": [
+    {
+     "word": " Jadi,",
+     "start": 24.28,
+     "end": 24.7
+    },
+    {
+     "word": " sikat",
+     "start": 25.08,
+     "end": 25.38
+    },
+    {
+     "word": " gigi",
+     "start": 25.38,
+     "end": 25.64
+    },
+    {
+     "word": " jangan",
+     "start": 25.64,
+     "end": 25.84
+    },
+    {
+     "word": " ditaro",
+     "start": 25.84,
+     "end": 26.22
+    },
+    {
+     "word": " dekat",
+     "start": 26.22,
+     "end": 26.44
+    },
+    {
+     "word": " closet.",
+     "start": 26.44,
+     "end": 26.88
+    }
+   ]
+  },
+  {
+   "start": 27.3,
+   "end": 29.28,
+   "text": "Tutuk closetnya dulu sebelum menekan flush.",
+   "words": [
+    {
+     "word": " Tutuk",
+     "start": 27.3,
+     "end": 27.66
+    },
+    {
+     "word": " closetnya",
+     "start": 27.66,
+     "end": 28.16
+    },
+    {
+     "word": " dulu",
+     "start": 28.16,
+     "end": 28.4
+    },
+    {
+     "word": " sebelum",
+     "start": 28.4,
+     "end": 28.72
+    },
+    {
+     "word": " menekan",
+     "start": 28.72,
+     "end": 29.02
+    },
+    {
+     "word": " flush.",
+     "start": 29.02,
+     "end": 29.28
+    }
+   ]
+  },
+  {
+   "start": 29.28,
+   "end": 31.92,
+   "text": "Simpan sikat pegak supaya cepat kering.",
+   "words": [
+    {
+     "word": " Simpan",
+     "start": 29.28,
+     "end": 30.46
+    },
+    {
+     "word": " sikat",
+     "start": 30.46,
+     "end": 30.72
+    },
+    {
+     "word": " pegak",
+     "start": 30.72,
+     "end": 31.12
+    },
+    {
+     "word": " supaya",
+     "start": 31.12,
+     "end": 31.4
+    },
+    {
+     "word": " cepat",
+     "start": 31.4,
+     "end": 31.62
+    },
+    {
+     "word": " kering.",
+     "start": 31.62,
+     "end": 31.92
+    }
+   ]
+  },
+  {
+   "start": 32.32,
+   "end": 34.26,
+   "text": "Jangan ditutup rapat saat masih basah.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 32.32,
+     "end": 32.68
+    },
+    {
+     "word": " ditutup",
+     "start": 32.68,
+     "end": 33.0
+    },
+    {
+     "word": " rapat",
+     "start": 33.0,
+     "end": 33.4
+    },
+    {
+     "word": " saat",
+     "start": 33.4,
+     "end": 33.54
+    },
+    {
+     "word": " masih",
+     "start": 33.54,
+     "end": 33.82
+    },
+    {
+     "word": " basah.",
+     "start": 33.82,
+     "end": 34.26
+    }
+   ]
+  },
+  {
+   "start": 34.74,
+   "end": 37.34,
+   "text": "Kelembapan justru membantu bakteri berkembang.",
+   "words": [
+    {
+     "word": " Kelembapan",
+     "start": 34.74,
+     "end": 35.38
+    },
+    {
+     "word": " justru",
+     "start": 35.38,
+     "end": 36.0
+    },
+    {
+     "word": " membantu",
+     "start": 36.0,
+     "end": 36.4
+    },
+    {
+     "word": " bakteri",
+     "start": 36.4,
+     "end": 36.76
+    },
+    {
+     "word": " berkembang.",
+     "start": 36.76,
+     "end": 37.34
+    }
+   ]
+  },
+  {
+   "start": 37.86,
+   "end": 39.46,
+   "text": "Ini bukan berarti lo pasti sakit.",
+   "words": [
+    {
+     "word": " Ini",
+     "start": 37.86,
+     "end": 38.1
+    },
+    {
+     "word": " bukan",
+     "start": 38.1,
+     "end": 38.3
+    },
+    {
+     "word": " berarti",
+     "start": 38.3,
+     "end": 38.68
+    },
+    {
+     "word": " lo",
+     "start": 38.68,
+     "end": 38.8
+    },
+    {
+     "word": " pasti",
+     "start": 38.8,
+     "end": 39.02
+    },
+    {
+     "word": " sakit.",
+     "start": 39.02,
+     "end": 39.46
+    }
+   ]
+  },
+  {
+   "start": 39.98,
+   "end": 42.64,
+   "text": "Risikonya bisa dikurangi dengan kebiasaan kecil itu.",
+   "words": [
+    {
+     "word": " Risikonya",
+     "start": 39.98,
+     "end": 40.6
+    },
+    {
+     "word": " bisa",
+     "start": 40.6,
+     "end": 40.86
+    },
+    {
+     "word": " dikurangi",
+     "start": 40.86,
+     "end": 41.4
+    },
+    {
+     "word": " dengan",
+     "start": 41.4,
+     "end": 41.6
+    },
+    {
+     "word": " kebiasaan",
+     "start": 41.6,
+     "end": 42.08
+    },
+    {
+     "word": " kecil",
+     "start": 42.08,
+     "end": 42.4
+    },
+    {
+     "word": " itu.",
+     "start": 42.4,
+     "end": 42.64
+    }
+   ]
+  },
+  {
+   "start": 43.24,
+   "end": 44.74,
+   "text": "Jarak kecil itu penting banget.",
+   "words": [
+    {
+     "word": " Jarak",
+     "start": 43.24,
+     "end": 43.54
+    },
+    {
+     "word": " kecil",
+     "start": 43.54,
+     "end": 43.84
+    },
+    {
+     "word": " itu",
+     "start": 43.84,
+     "end": 44.0
+    },
+    {
+     "word": " penting",
+     "start": 44.0,
+     "end": 44.48
+    },
+    {
+     "word": " banget.",
+     "start": 44.48,
+     "end": 44.74
+    }
+   ]
+  },
+  {
+   "start": 45.32,
+   "end": 47.7,
+   "text": "Sikat gigi lo sekarang jaraknya seberapa jauh dari closet.",
+   "words": [
+    {
+     "word": " Sikat",
+     "start": 45.32,
+     "end": 45.62
+    },
+    {
+     "word": " gigi",
+     "start": 45.62,
+     "end": 45.88
+    },
+    {
+     "word": " lo",
+     "start": 45.88,
+     "end": 45.96
+    },
+    {
+     "word": " sekarang",
+     "start": 45.96,
+     "end": 46.18
+    },
+    {
+     "word": " jaraknya",
+     "start": 46.18,
+     "end": 46.64
+    },
+    {
+     "word": " seberapa",
+     "start": 46.64,
+     "end": 46.94
+    },
+    {
+     "word": " jauh",
+     "start": 46.94,
+     "end": 47.24
+    },
+    {
+     "word": " dari",
+     "start": 47.24,
+     "end": 47.34
+    },
+    {
+     "word": " closet.",
+     "start": 47.34,
+     "end": 47.7
+    }
+   ]
+  },
+  {
+   "start": 48.12,
+   "end": 49.0,
+   "text": "Ceritain di komentar.",
+   "words": [
+    {
+     "word": " Ceritain",
+     "start": 48.12,
+     "end": 48.56
+    },
+    {
+     "word": " di",
+     "start": 48.56,
+     "end": 48.68
+    },
+    {
+     "word": " komentar.",
+     "start": 48.68,
+     "end": 49.0
+    }
+   ]
+  },
+  {
+   "start": 49.62,
+   "end": 51.86,
+   "text": "Jangan lupa like, komen dan follow.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 49.62,
+     "end": 49.82
+    },
+    {
+     "word": " lupa",
+     "start": 49.82,
+     "end": 50.04
+    },
+    {
+     "word": " like,",
+     "start": 50.04,
+     "end": 50.3
+    },
+    {
+     "word": " komen",
+     "start": 50.92,
+     "end": 51.04
+    },
+    {
+     "word": " dan",
+     "start": 51.04,
+     "end": 51.6
+    },
+    {
+     "word": " follow.",
+     "start": 51.6,
+     "end": 51.86
+    }
+   ]
+  }
+ ]
+}

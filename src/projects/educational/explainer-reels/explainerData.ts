@@ -4178,3 +4178,111 @@ export const PEMUTIH_JANGAN_DICAMPUR_CONFIG: ExplainerConfig = {
 
 export const PemutihJanganDicampurExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: PEMUTIH_JANGAN_DICAMPUR_CONFIG });
+
+export const MINYAK_TERBAKAR_CONFIG: ExplainerConfig = {
+  id: "MinyakTerbakarExplainer",
+  audioPath: "audio/minyak-terbakar-jangan-disiram-air/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 50.23,
+  hookLine1: "JANGAN DISIRAM",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "AIR",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: AIR JADI UAP PENYEMBUR API!",
+  sourceText: "NFPA; U.S. Fire Administration",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah panik minyak terbakar?",
+    startSec: 43.52,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/minyak-terbakar-jangan-disiram-air/scene1.jpg", startSec: 0, endSec: 4.36, panDirection: "in", callouts: [{ label: "JANGAN DISIRAM AIR", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "AIR LEBIH BERAT", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/minyak-terbakar-jangan-disiram-air/scene2.jpg", startSec: 4.36, endSec: 9.32, panDirection: "right", callouts: [{ label: "TENGGELAM KE DASAR", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "LANGSUNG JADI UAP", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/minyak-terbakar-jangan-disiram-air/scene3.jpg", startSec: 9.32, endSec: 16.64, panDirection: "in", callouts: [{ label: "UAP MENYEMBUR KE ATAS", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "MEMBAWA MINYAK TERBAKAR", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/minyak-terbakar-jangan-disiram-air/scene4.jpg", startSec: 16.64, endSec: 22.04, panDirection: "left", callouts: [{ label: "JANGAN ANGKAT WAJAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "TUMPAH BIKIN API MENYEBAR", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/minyak-terbakar-jangan-disiram-air/scene5.jpg", startSec: 22.04, endSec: 27.12, panDirection: "right", callouts: [{ label: "MATIKAN KOMPOR", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "GESER TUTUP LOGAM", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/minyak-terbakar-jangan-disiram-air/scene6.jpg", startSec: 27.12, endSec: 34.4, panDirection: "in", callouts: [{ label: "OKSIGEN TERPUTUS", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "JANGAN DIBUKA MENGINTIP", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/minyak-terbakar-jangan-disiram-air/scene7.jpg", startSec: 34.4, endSec: 43.52, panDirection: "left", callouts: [{ label: "BIARKAN SAMPAI DINGIN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "API BESAR, KELUAR RUMAH", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/minyak-terbakar-jangan-disiram-air/scene8.jpg", startSec: 43.52, endSec: 50.23, panDirection: "in", callouts: [{ label: "TUTUP LOGAM DI SAMPING", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.6, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.0, endSec: 1.82, text: "Api minyak jangan disiram air.", highlightWord: "jangan disiram air" },
+    { startSec: 2.28, endSec: 4.04, text: "Air itu lebih berat dari minyak.", highlightWord: "lebih berat" },
+    { startSec: 4.36, endSec: 6.54, text: "Dia tenggelam ke dasar wajan yang panas.", highlightWord: "tenggelam ke dasar" },
+    { startSec: 6.9, endSec: 9.02, text: "Di sana air langsung berubah jadi uap.", highlightWord: "berubah jadi uap" },
+    { startSec: 9.32, endSec: 12.42, text: "Uapnya menyembur ke atas sambil membawa minyak terbakar.", highlightWord: "menyembur ke atas" },
+    { startSec: 12.88, endSec: 16.24, text: "Satu gelas kecil bisa menyemburkan api ke wajah dan dapur.", highlightWord: "menyemburkan api" },
+    { startSec: 16.64, endSec: 18.64, text: "Makanya jangan angkat wajannya juga.", highlightWord: "jangan angkat" },
+    { startSec: 19.1, endSec: 21.38, text: "Minyak panas yang tumpah bikin apinya menyebar.", highlightWord: "apinya menyebar" },
+    { startSec: 22.04, endSec: 24.12, text: "Matikan kompor kalau masih bisa dijangkau aman.", highlightWord: "Matikan kompor" },
+    { startSec: 24.54, endSec: 27.12, text: "Geser tutup logam dari samping untuk menutup wajan.", highlightWord: "tutup logam" },
+    { startSec: 27.12, endSec: 30.22, text: "Tutup itu memutus oksigen yang dibutuhkan api.", highlightWord: "memutus oksigen" },
+    { startSec: 30.4, endSec: 31.76, text: "Jangan dibuka untuk mengintip.", highlightWord: "Jangan dibuka" },
+    { startSec: 32.1, endSec: 34.02, text: "Api bisa menyala lagi saat udara masuk.", highlightWord: "menyala lagi" },
+    { startSec: 34.4, endSec: 37.26, text: "Biarkan tertutup sampai wajannya benar benar dingin.", highlightWord: "benar benar dingin" },
+    { startSec: 37.82, endSec: 40.7, text: "Kalau apinya membesar, keluar rumah dan panggil pemadam.", highlightWord: "keluar rumah" },
+    { startSec: 40.96, endSec: 43.06, text: "Jangan balik masuk cuma buat menyelamatkan wajan.", highlightWord: "Jangan balik masuk" },
+    { startSec: 43.52, endSec: 46.06, text: "Lo pernah panik lihat minyak di wajan terbakar?", highlightWord: "pernah panik" },
+    { startSec: 46.7, endSec: 47.6, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 48.12, endSec: 50.0, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const MinyakTerbakarExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: MINYAK_TERBAKAR_CONFIG });
+
+export const SIKAT_GIGI_DEKAT_KLOSET_CONFIG: ExplainerConfig = {
+  id: "SikatGigiDekatKlosetExplainer",
+  audioPath: "audio/sikat-gigi-dekat-kloset/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 52.04,
+  hookLine1: "JAUHKAN",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "SIKAT GIGI",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: SEMBURAN 2 METER PER DETIK!",
+  sourceText: "University of Colorado Boulder; Scientific Reports; ADA",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Sikat gigi lo seberapa jauh dari kloset?",
+    startSec: 45.32,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/sikat-gigi-dekat-kloset/scene1.jpg", startSec: 0, endSec: 5.66, panDirection: "in", callouts: [{ label: "SEMBURAN FLUSH", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "PARTIKEL TIDAK KELIHATAN", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/sikat-gigi-dekat-kloset/scene2.jpg", startSec: 5.66, endSec: 12.04, panDirection: "right", callouts: [{ label: "DIREKAM PAKAI LASER", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "2 METER PER DETIK", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.2, accentColor: "#00F2FE" }] },
+    { imagePath: "images/sikat-gigi-dekat-kloset/scene3.jpg", startSec: 12.04, endSec: 15.68, panDirection: "in", callouts: [{ label: "1,5 METER", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "DALAM 8 DETIK", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 1.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/sikat-gigi-dekat-kloset/scene4.jpg", startSec: 15.68, endSec: 18.24, panDirection: "left", callouts: [{ label: "YANG BESAR JATUH", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/sikat-gigi-dekat-kloset/scene5.jpg", startSec: 18.24, endSec: 27.3, panDirection: "right", callouts: [{ label: "YANG KECIL MELAYANG", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "MEMBAWA BAKTERI KOTORAN", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/sikat-gigi-dekat-kloset/scene6.jpg", startSec: 27.3, endSec: 29.28, panDirection: "in", callouts: [{ label: "TUTUP DULU KLOSETNYA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/sikat-gigi-dekat-kloset/scene7.jpg", startSec: 29.28, endSec: 37.86, panDirection: "left", callouts: [{ label: "SIMPAN TEGAK, CEPAT KERING", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "JANGAN DITUTUP RAPAT", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/sikat-gigi-dekat-kloset/scene8.jpg", startSec: 37.86, endSec: 52.04, panDirection: "in", callouts: [{ label: "BUKAN PASTI SAKIT", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 10.4, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.0, endSec: 2.24, text: "Flush kloset bisa menyembur ke sikat gigi.", highlightWord: "menyembur ke sikat gigi" },
+    { startSec: 2.64, endSec: 5.02, text: "Partikelnya kecil banget dan tidak kelihatan.", highlightWord: "tidak kelihatan" },
+    { startSec: 5.66, endSec: 8.86, text: "Peneliti Universitas Colorado Boulder merekamnya pakai laser.", highlightWord: "pakai laser" },
+    { startSec: 9.6, endSec: 11.54, text: "Semburannya naik dua meter per detik.", highlightWord: "dua meter per detik" },
+    { startSec: 12.04, endSec: 14.96, text: "Dalam delapan detik, partikelnya mencapai satu setengah meter.", highlightWord: "satu setengah meter" },
+    { startSec: 15.68, endSec: 17.94, text: "Yang besar jatuh ke permukaan sekitar kloset.", highlightWord: "Yang besar jatuh" },
+    { startSec: 18.24, endSec: 20.32, text: "Yang lebih kecil bisa melayang beberapa menit.", highlightWord: "melayang beberapa menit" },
+    { startSec: 20.88, endSec: 23.76, text: "Partikel itu bisa membawa bakteri dari kotoran manusia.", highlightWord: "bakteri dari kotoran" },
+    { startSec: 24.28, endSec: 26.88, text: "Jadi sikat gigi jangan ditaruh dekat kloset.", highlightWord: "jangan ditaruh dekat" },
+    { startSec: 27.3, endSec: 29.28, text: "Tutup klosetnya dulu sebelum menekan flush.", highlightWord: "Tutup klosetnya dulu" },
+    { startSec: 29.28, endSec: 31.92, text: "Simpan sikat tegak supaya cepat kering.", highlightWord: "tegak supaya cepat kering" },
+    { startSec: 32.32, endSec: 34.26, text: "Jangan ditutup rapat saat masih basah.", highlightWord: "ditutup rapat" },
+    { startSec: 34.74, endSec: 37.34, text: "Kelembapan justru membantu bakteri berkembang.", highlightWord: "bakteri berkembang" },
+    { startSec: 37.86, endSec: 39.46, text: "Ini bukan berarti lo pasti sakit.", highlightWord: "bukan berarti" },
+    { startSec: 39.98, endSec: 42.64, text: "Risikonya bisa dikurangi dengan kebiasaan kecil itu.", highlightWord: "kebiasaan kecil" },
+    { startSec: 43.24, endSec: 44.74, text: "Jarak kecil itu penting banget.", highlightWord: "penting banget" },
+    { startSec: 45.32, endSec: 47.7, text: "Sikat gigi lo sekarang jaraknya seberapa jauh dari kloset?", highlightWord: "seberapa jauh" },
+    { startSec: 48.12, endSec: 49.0, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 49.62, endSec: 51.86, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const SikatGigiDekatKlosetExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: SIKAT_GIGI_DEKAT_KLOSET_CONFIG });
