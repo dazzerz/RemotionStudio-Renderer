@@ -1,0 +1,917 @@
+{
+ "audio_sec": 50.39,
+ "verdict": "LOLOS",
+ "bad": [],
+ "per_sentence": [
+  {
+   "i": 1,
+   "sentence": "Cotton bud jangan masuk ke liang kuping.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 0.0,
+   "span_end": 1.7,
+   "span_sec": 1.7,
+   "sec_per_word": 0.24,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 2,
+   "sentence": "Yang lo kira bersih, bisa jadi makin tersumbat.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 2.0,
+   "span_end": 4.8,
+   "span_sec": 2.8,
+   "sec_per_word": 0.35,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 3,
+   "sentence": "Kotoran kuping itu bukan musuh.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 5.54,
+   "span_end": 6.98,
+   "span_sec": 1.44,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 4,
+   "sentence": "Dia menangkap debu dan melindungi kulit liang kuping.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 7.48,
+   "span_end": 10.0,
+   "span_sec": 2.52,
+   "sec_per_word": 0.31,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 5,
+   "sentence": "Cotton bud sering cuma mendorongnya makin dalam.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 10.54,
+   "span_end": 12.72,
+   "span_sec": 2.18,
+   "sec_per_word": 0.31,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 6,
+   "sentence": "Lama lama kotorannya memadat dekat gendang telinga.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 13.36,
+   "span_end": 15.88,
+   "span_sec": 2.52,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 7,
+   "sentence": "Akademi dokter THT Amerika menyarankan jangan masukkan benda apa pun ke liang kuping.",
+   "cov": 1.0,
+   "hit": 13,
+   "total": 13,
+   "span_start": 16.38,
+   "span_end": 21.24,
+   "span_sec": 4.86,
+   "sec_per_word": 0.37,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 8,
+   "sentence": "Risikonya luka, infeksi, sampai gendang telinga berlubang.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 21.72,
+   "span_end": 25.26,
+   "span_sec": 3.54,
+   "sec_per_word": 0.51,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 9,
+   "sentence": "Studi Journal of Pediatrics mencatat sekitar dua ratus enam puluh tiga ribu anak di Amerika dirawat di IGD karena cedera cotton bud selama dua puluh satu tahun.",
+   "cov": 0.96,
+   "hit": 26,
+   "total": 27,
+   "span_start": 25.26,
+   "span_end": 34.8,
+   "span_sec": 9.54,
+   "sec_per_word": 0.35,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 10,
+   "sentence": "Seperempatnya mengalami gendang telinga berlubang.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 35.3,
+   "span_end": 37.42,
+   "span_sec": 2.12,
+   "sec_per_word": 0.42,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 11,
+   "sentence": "Bersihkan bagian luar kuping saja pakai kain lembap.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 38.0,
+   "span_end": 40.24,
+   "span_sec": 2.24,
+   "sec_per_word": 0.28,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 12,
+   "sentence": "Kalau pendengaran terasa penuh atau nyeri, periksa ke dokter.",
+   "cov": 1.0,
+   "hit": 9,
+   "total": 9,
+   "span_start": 40.72,
+   "span_end": 43.56,
+   "span_sec": 2.84,
+   "sec_per_word": 0.32,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 13,
+   "sentence": "Lo tim cotton bud tiap habis mandi atau tim biarin saja?",
+   "cov": 1.0,
+   "hit": 11,
+   "total": 11,
+   "span_start": 44.18,
+   "span_end": 46.78,
+   "span_sec": 2.6,
+   "sec_per_word": 0.24,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 14,
+   "sentence": "Ceritain di komentar.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 47.3,
+   "span_end": 48.08,
+   "span_sec": 0.78,
+   "sec_per_word": 0.26,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 15,
+   "sentence": "Jangan lupa Like, Komen, dan Follow.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 48.52,
+   "span_end": 50.22,
+   "span_sec": 1.7,
+   "sec_per_word": 0.28,
+   "fits": true,
+   "ok": true
+  }
+ ],
+ "transcript": "Katenbat jangan masuk ke liang kuping. Yang lu kira bersih, bisa jadi makin tersumbat. Kotoran kuping itu bukan musuh. Dia menangkap debu dan melindungi kulit liang kuping. Katenbat sering cuma mendorongnya makin dalam. Lama-lama kotorannya memadat dekat gendang telinga. Akademi Dokter THT Amerika menyarankan jangan masukkan benda apapun ke liang kuping. Risikonya luka, infeksi, sampai gendang telinga berlubang. Studi Journal of Pediatrics mencatat sekitar 263.000 anak di Amerika dirawat di IGD karena cederah Katenbat selama 21 tahun. Seprempatnya mengalami gendang telinga berlubang. Bersihkan bagian luar kuping saja pake kain lembab. Kalau pendengaran terasa penuh atau nyiri, periksa ke doktor. Lo tim Katenbat tiap habis mandi atau tim biarin saja? Ceritain di komentar. Jangan lupa like, komen dan follow.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.7,
+   "text": "Katenbat jangan masuk ke liang kuping.",
+   "words": [
+    {
+     "word": " Katenbat",
+     "start": 0.0,
+     "end": 0.38
+    },
+    {
+     "word": " jangan",
+     "start": 0.38,
+     "end": 0.74
+    },
+    {
+     "word": " masuk",
+     "start": 0.74,
+     "end": 1.08
+    },
+    {
+     "word": " ke",
+     "start": 1.08,
+     "end": 1.24
+    },
+    {
+     "word": " liang",
+     "start": 1.24,
+     "end": 1.38
+    },
+    {
+     "word": " kuping.",
+     "start": 1.38,
+     "end": 1.7
+    }
+   ]
+  },
+  {
+   "start": 2.0,
+   "end": 4.8,
+   "text": "Yang lu kira bersih, bisa jadi makin tersumbat.",
+   "words": [
+    {
+     "word": " Yang",
+     "start": 2.0,
+     "end": 2.46
+    },
+    {
+     "word": " lu",
+     "start": 2.46,
+     "end": 2.6
+    },
+    {
+     "word": " kira",
+     "start": 2.6,
+     "end": 2.78
+    },
+    {
+     "word": " bersih,",
+     "start": 2.78,
+     "end": 3.2
+    },
+    {
+     "word": " bisa",
+     "start": 3.52,
+     "end": 3.66
+    },
+    {
+     "word": " jadi",
+     "start": 3.66,
+     "end": 3.92
+    },
+    {
+     "word": " makin",
+     "start": 3.92,
+     "end": 4.38
+    },
+    {
+     "word": " tersumbat.",
+     "start": 4.38,
+     "end": 4.8
+    }
+   ]
+  },
+  {
+   "start": 5.54,
+   "end": 6.98,
+   "text": "Kotoran kuping itu bukan musuh.",
+   "words": [
+    {
+     "word": " Kotoran",
+     "start": 5.54,
+     "end": 5.86
+    },
+    {
+     "word": " kuping",
+     "start": 5.86,
+     "end": 6.1
+    },
+    {
+     "word": " itu",
+     "start": 6.1,
+     "end": 6.3
+    },
+    {
+     "word": " bukan",
+     "start": 6.3,
+     "end": 6.54
+    },
+    {
+     "word": " musuh.",
+     "start": 6.54,
+     "end": 6.98
+    }
+   ]
+  },
+  {
+   "start": 7.48,
+   "end": 10.0,
+   "text": "Dia menangkap debu dan melindungi kulit liang kuping.",
+   "words": [
+    {
+     "word": " Dia",
+     "start": 7.48,
+     "end": 7.7
+    },
+    {
+     "word": " menangkap",
+     "start": 7.7,
+     "end": 8.1
+    },
+    {
+     "word": " debu",
+     "start": 8.1,
+     "end": 8.5
+    },
+    {
+     "word": " dan",
+     "start": 8.5,
+     "end": 8.7
+    },
+    {
+     "word": " melindungi",
+     "start": 8.7,
+     "end": 9.2
+    },
+    {
+     "word": " kulit",
+     "start": 9.2,
+     "end": 9.46
+    },
+    {
+     "word": " liang",
+     "start": 9.46,
+     "end": 9.68
+    },
+    {
+     "word": " kuping.",
+     "start": 9.68,
+     "end": 10.0
+    }
+   ]
+  },
+  {
+   "start": 10.54,
+   "end": 12.72,
+   "text": "Katenbat sering cuma mendorongnya makin dalam.",
+   "words": [
+    {
+     "word": " Katenbat",
+     "start": 10.54,
+     "end": 11.08
+    },
+    {
+     "word": " sering",
+     "start": 11.08,
+     "end": 11.52
+    },
+    {
+     "word": " cuma",
+     "start": 11.52,
+     "end": 11.7
+    },
+    {
+     "word": " mendorongnya",
+     "start": 11.7,
+     "end": 12.22
+    },
+    {
+     "word": " makin",
+     "start": 12.22,
+     "end": 12.5
+    },
+    {
+     "word": " dalam.",
+     "start": 12.5,
+     "end": 12.72
+    }
+   ]
+  },
+  {
+   "start": 13.36,
+   "end": 15.88,
+   "text": "Lama-lama kotorannya memadat dekat gendang telinga.",
+   "words": [
+    {
+     "word": " Lama",
+     "start": 13.36,
+     "end": 13.56
+    },
+    {
+     "word": "-lama",
+     "start": 13.56,
+     "end": 13.78
+    },
+    {
+     "word": " kotorannya",
+     "start": 13.78,
+     "end": 14.38
+    },
+    {
+     "word": " memadat",
+     "start": 14.38,
+     "end": 14.9
+    },
+    {
+     "word": " dekat",
+     "start": 14.9,
+     "end": 15.22
+    },
+    {
+     "word": " gendang",
+     "start": 15.22,
+     "end": 15.48
+    },
+    {
+     "word": " telinga.",
+     "start": 15.48,
+     "end": 15.88
+    }
+   ]
+  },
+  {
+   "start": 16.38,
+   "end": 21.24,
+   "text": "Akademi Dokter THT Amerika menyarankan jangan masukkan benda apapun ke liang kuping.",
+   "words": [
+    {
+     "word": " Akademi",
+     "start": 16.38,
+     "end": 17.04
+    },
+    {
+     "word": " Dokter",
+     "start": 17.04,
+     "end": 17.36
+    },
+    {
+     "word": " THT",
+     "start": 17.36,
+     "end": 17.74
+    },
+    {
+     "word": " Amerika",
+     "start": 17.74,
+     "end": 18.04
+    },
+    {
+     "word": " menyarankan",
+     "start": 18.04,
+     "end": 18.8
+    },
+    {
+     "word": " jangan",
+     "start": 18.8,
+     "end": 19.3
+    },
+    {
+     "word": " masukkan",
+     "start": 19.3,
+     "end": 19.84
+    },
+    {
+     "word": " benda",
+     "start": 19.84,
+     "end": 20.1
+    },
+    {
+     "word": " apapun",
+     "start": 20.1,
+     "end": 20.58
+    },
+    {
+     "word": " ke",
+     "start": 20.58,
+     "end": 20.7
+    },
+    {
+     "word": " liang",
+     "start": 20.7,
+     "end": 20.88
+    },
+    {
+     "word": " kuping.",
+     "start": 20.88,
+     "end": 21.24
+    }
+   ]
+  },
+  {
+   "start": 21.72,
+   "end": 25.26,
+   "text": "Risikonya luka, infeksi, sampai gendang telinga berlubang.",
+   "words": [
+    {
+     "word": " Risikonya",
+     "start": 21.72,
+     "end": 22.24
+    },
+    {
+     "word": " luka,",
+     "start": 22.24,
+     "end": 22.64
+    },
+    {
+     "word": " infeksi,",
+     "start": 23.1,
+     "end": 23.66
+    },
+    {
+     "word": " sampai",
+     "start": 23.98,
+     "end": 24.16
+    },
+    {
+     "word": " gendang",
+     "start": 24.16,
+     "end": 24.52
+    },
+    {
+     "word": " telinga",
+     "start": 24.52,
+     "end": 24.84
+    },
+    {
+     "word": " berlubang.",
+     "start": 24.84,
+     "end": 25.26
+    }
+   ]
+  },
+  {
+   "start": 25.26,
+   "end": 31.34,
+   "text": "Studi Journal of Pediatrics mencatat sekitar 263.000 anak di Amerika",
+   "words": [
+    {
+     "word": " Studi",
+     "start": 25.26,
+     "end": 26.44
+    },
+    {
+     "word": " Journal",
+     "start": 26.44,
+     "end": 26.76
+    },
+    {
+     "word": " of",
+     "start": 26.76,
+     "end": 27.02
+    },
+    {
+     "word": " Pediatrics",
+     "start": 27.02,
+     "end": 27.58
+    },
+    {
+     "word": " mencatat",
+     "start": 27.58,
+     "end": 28.14
+    },
+    {
+     "word": " sekitar",
+     "start": 28.14,
+     "end": 28.72
+    },
+    {
+     "word": " 263",
+     "start": 28.72,
+     "end": 30.2
+    },
+    {
+     "word": ".000",
+     "start": 30.2,
+     "end": 30.48
+    },
+    {
+     "word": " anak",
+     "start": 30.48,
+     "end": 30.74
+    },
+    {
+     "word": " di",
+     "start": 30.74,
+     "end": 30.92
+    },
+    {
+     "word": " Amerika",
+     "start": 30.92,
+     "end": 31.34
+    }
+   ]
+  },
+  {
+   "start": 31.34,
+   "end": 34.8,
+   "text": "dirawat di IGD karena cederah Katenbat selama 21 tahun.",
+   "words": [
+    {
+     "word": " dirawat",
+     "start": 31.34,
+     "end": 31.84
+    },
+    {
+     "word": " di",
+     "start": 31.84,
+     "end": 32.0
+    },
+    {
+     "word": " IGD",
+     "start": 32.0,
+     "end": 32.36
+    },
+    {
+     "word": " karena",
+     "start": 32.36,
+     "end": 32.56
+    },
+    {
+     "word": " cederah",
+     "start": 32.56,
+     "end": 33.08
+    },
+    {
+     "word": " Katenbat",
+     "start": 33.08,
+     "end": 33.46
+    },
+    {
+     "word": " selama",
+     "start": 33.46,
+     "end": 33.92
+    },
+    {
+     "word": " 21",
+     "start": 33.92,
+     "end": 34.32
+    },
+    {
+     "word": " tahun.",
+     "start": 34.32,
+     "end": 34.8
+    }
+   ]
+  },
+  {
+   "start": 35.3,
+   "end": 37.42,
+   "text": "Seprempatnya mengalami gendang telinga berlubang.",
+   "words": [
+    {
+     "word": " Seprempatnya",
+     "start": 35.3,
+     "end": 35.94
+    },
+    {
+     "word": " mengalami",
+     "start": 35.94,
+     "end": 36.36
+    },
+    {
+     "word": " gendang",
+     "start": 36.36,
+     "end": 36.7
+    },
+    {
+     "word": " telinga",
+     "start": 36.7,
+     "end": 36.98
+    },
+    {
+     "word": " berlubang.",
+     "start": 36.98,
+     "end": 37.42
+    }
+   ]
+  },
+  {
+   "start": 38.0,
+   "end": 40.24,
+   "text": "Bersihkan bagian luar kuping saja pake kain lembab.",
+   "words": [
+    {
+     "word": " Bersihkan",
+     "start": 38.0,
+     "end": 38.5
+    },
+    {
+     "word": " bagian",
+     "start": 38.5,
+     "end": 38.82
+    },
+    {
+     "word": " luar",
+     "start": 38.82,
+     "end": 39.0
+    },
+    {
+     "word": " kuping",
+     "start": 39.0,
+     "end": 39.24
+    },
+    {
+     "word": " saja",
+     "start": 39.24,
+     "end": 39.48
+    },
+    {
+     "word": " pake",
+     "start": 39.48,
+     "end": 39.74
+    },
+    {
+     "word": " kain",
+     "start": 39.74,
+     "end": 39.9
+    },
+    {
+     "word": " lembab.",
+     "start": 39.9,
+     "end": 40.24
+    }
+   ]
+  },
+  {
+   "start": 40.72,
+   "end": 43.56,
+   "text": "Kalau pendengaran terasa penuh atau nyiri, periksa ke doktor.",
+   "words": [
+    {
+     "word": " Kalau",
+     "start": 40.72,
+     "end": 40.96
+    },
+    {
+     "word": " pendengaran",
+     "start": 40.96,
+     "end": 41.4
+    },
+    {
+     "word": " terasa",
+     "start": 41.4,
+     "end": 41.72
+    },
+    {
+     "word": " penuh",
+     "start": 41.72,
+     "end": 42.16
+    },
+    {
+     "word": " atau",
+     "start": 42.16,
+     "end": 42.34
+    },
+    {
+     "word": " nyiri,",
+     "start": 42.34,
+     "end": 42.62
+    },
+    {
+     "word": " periksa",
+     "start": 42.94,
+     "end": 43.16
+    },
+    {
+     "word": " ke",
+     "start": 43.16,
+     "end": 43.26
+    },
+    {
+     "word": " doktor.",
+     "start": 43.26,
+     "end": 43.56
+    }
+   ]
+  },
+  {
+   "start": 44.18,
+   "end": 46.78,
+   "text": "Lo tim Katenbat tiap habis mandi atau tim biarin saja?",
+   "words": [
+    {
+     "word": " Lo",
+     "start": 44.18,
+     "end": 44.4
+    },
+    {
+     "word": " tim",
+     "start": 44.4,
+     "end": 44.54
+    },
+    {
+     "word": " Katenbat",
+     "start": 44.54,
+     "end": 44.98
+    },
+    {
+     "word": " tiap",
+     "start": 44.98,
+     "end": 45.2
+    },
+    {
+     "word": " habis",
+     "start": 45.2,
+     "end": 45.36
+    },
+    {
+     "word": " mandi",
+     "start": 45.36,
+     "end": 45.78
+    },
+    {
+     "word": " atau",
+     "start": 45.78,
+     "end": 46.0
+    },
+    {
+     "word": " tim",
+     "start": 46.0,
+     "end": 46.26
+    },
+    {
+     "word": " biarin",
+     "start": 46.26,
+     "end": 46.5
+    },
+    {
+     "word": " saja?",
+     "start": 46.5,
+     "end": 46.78
+    }
+   ]
+  },
+  {
+   "start": 47.3,
+   "end": 48.08,
+   "text": "Ceritain di komentar.",
+   "words": [
+    {
+     "word": " Ceritain",
+     "start": 47.3,
+     "end": 47.64
+    },
+    {
+     "word": " di",
+     "start": 47.64,
+     "end": 47.78
+    },
+    {
+     "word": " komentar.",
+     "start": 47.78,
+     "end": 48.08
+    }
+   ]
+  },
+  {
+   "start": 48.52,
+   "end": 50.22,
+   "text": "Jangan lupa like, komen dan follow.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 48.52,
+     "end": 48.68
+    },
+    {
+     "word": " lupa",
+     "start": 48.68,
+     "end": 48.9
+    },
+    {
+     "word": " like,",
+     "start": 48.9,
+     "end": 49.26
+    },
+    {
+     "word": " komen",
+     "start": 49.56,
+     "end": 49.68
+    },
+    {
+     "word": " dan",
+     "start": 49.68,
+     "end": 50.0
+    },
+    {
+     "word": " follow.",
+     "start": 50.0,
+     "end": 50.22
+    }
+   ]
+  }
+ ]
+}

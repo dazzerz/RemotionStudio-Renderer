@@ -1,0 +1,951 @@
+{
+ "audio_sec": 58.73,
+ "verdict": "LOLOS",
+ "bad": [],
+ "per_sentence": [
+  {
+   "i": 1,
+   "sentence": "Lensa kontak jangan dipakai buat tidur.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 0.0,
+   "span_end": 2.74,
+   "span_sec": 2.74,
+   "sec_per_word": 0.46,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 2,
+   "sentence": "Sekali ketiduran saja risikonya naik.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 3.28,
+   "span_end": 5.64,
+   "span_sec": 2.36,
+   "sec_per_word": 0.47,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 3,
+   "sentence": "CDC mencatat tidur memakai lensa kontak membuat risiko infeksi mata enam sampai delapan kali lebih tinggi.",
+   "cov": 0.88,
+   "hit": 14,
+   "total": 16,
+   "span_start": 6.18,
+   "span_end": 13.68,
+   "span_sec": 7.5,
+   "sec_per_word": 0.47,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 4,
+   "sentence": "Saat mata tertutup, oksigen ke kornea berkurang.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 14.44,
+   "span_end": 17.36,
+   "span_sec": 2.92,
+   "sec_per_word": 0.42,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 5,
+   "sentence": "Lensa menahan kuman lebih lama menempel di permukaan mata.",
+   "cov": 1.0,
+   "hit": 9,
+   "total": 9,
+   "span_start": 17.92,
+   "span_end": 20.76,
+   "span_sec": 2.84,
+   "sec_per_word": 0.32,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 6,
+   "sentence": "Infeksinya bisa menyerang kornea dan meninggalkan bekas luka.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 21.26,
+   "span_end": 24.64,
+   "span_sec": 3.38,
+   "sec_per_word": 0.42,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 7,
+   "sentence": "Kasus beratnya bisa mengganggu penglihatan permanen.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 25.3,
+   "span_end": 27.86,
+   "span_sec": 2.56,
+   "sec_per_word": 0.43,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 8,
+   "sentence": "Sekitar satu dari tiga pemakai lensa mengaku pernah tidur atau ketiduran memakainya.",
+   "cov": 1.0,
+   "hit": 12,
+   "total": 12,
+   "span_start": 28.42,
+   "span_end": 33.46,
+   "span_sec": 5.04,
+   "sec_per_word": 0.42,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 9,
+   "sentence": "Tidur siang sebentar juga tetap dihitung.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 33.86,
+   "span_end": 36.02,
+   "span_sec": 2.16,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 10,
+   "sentence": "Jadi lepas lensa sebelum rebahan, bukan setelah mata terasa berat.",
+   "cov": 1.0,
+   "hit": 10,
+   "total": 10,
+   "span_start": 36.42,
+   "span_end": 41.12,
+   "span_sec": 4.7,
+   "sec_per_word": 0.47,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 11,
+   "sentence": "Kalau bangun dengan mata merah, nyeri, sensitif cahaya, atau pandangan buram, lepas lensanya dan segera periksa.",
+   "cov": 1.0,
+   "hit": 16,
+   "total": 16,
+   "span_start": 41.64,
+   "span_end": 48.58,
+   "span_sec": 6.94,
+   "sec_per_word": 0.43,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 12,
+   "sentence": "Jangan pakai lagi sebelum dokter bilang aman.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 49.12,
+   "span_end": 50.98,
+   "span_sec": 1.86,
+   "sec_per_word": 0.27,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 13,
+   "sentence": "Lo pernah ketiduran masih memakai lensa kontak?",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 51.6,
+   "span_end": 53.88,
+   "span_sec": 2.28,
+   "sec_per_word": 0.33,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 14,
+   "sentence": "Ceritain di komentar.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 54.5,
+   "span_end": 55.38,
+   "span_sec": 0.88,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 15,
+   "sentence": "Jangan lupa Like, Komen, dan Follow.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 55.96,
+   "span_end": 58.54,
+   "span_sec": 2.58,
+   "sec_per_word": 0.43,
+   "fits": true,
+   "ok": true
+  }
+ ],
+ "transcript": "Lensa kontak, jangan dipake buat tidur. Sekali ketiduran saja, risikonya naik. Sidi si mencatat, tidur memakai lensa kontak membuat risiko infeksi mata 6-8 kali lebih tinggi. Saat mata tertutup, oksigen ke cornea berkurang. Lensa menahan kuman lebih lama menempel di permukaan mata. Infeksinya bisa menyerang cornea dan meninggalkan bekas luka. Kasis beratnya bisa mengganggu penglihatan permanen. Sekitar 1 dari 3 pemakaian lensa mengaku pernah tidur atau ketiduran memakainya. Tidur siang sebentar juga tetap dihitung. Jadi, lepas lensa sebelum rebahan, bukan setelah mata terasa berat. Kalau bangun dengan mata merah, nyeri, sensitif cahaya atau pandangan buram, lepas lensanya dan segera periksa. Jangan pakai lagi sebelum dokter bilang aman. Lo pernah ketiduran masih memakai lensa kontak? Ceritain di komentar. Jangan lupa like, komen, dan follow.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.74,
+   "text": "Lensa kontak, jangan dipake buat tidur.",
+   "words": [
+    {
+     "word": " Lensa",
+     "start": 0.0,
+     "end": 0.34
+    },
+    {
+     "word": " kontak,",
+     "start": 0.34,
+     "end": 0.72
+    },
+    {
+     "word": " jangan",
+     "start": 0.96,
+     "end": 1.32
+    },
+    {
+     "word": " dipake",
+     "start": 1.32,
+     "end": 1.9
+    },
+    {
+     "word": " buat",
+     "start": 1.9,
+     "end": 2.2
+    },
+    {
+     "word": " tidur.",
+     "start": 2.2,
+     "end": 2.74
+    }
+   ]
+  },
+  {
+   "start": 3.28,
+   "end": 5.64,
+   "text": "Sekali ketiduran saja, risikonya naik.",
+   "words": [
+    {
+     "word": " Sekali",
+     "start": 3.28,
+     "end": 3.64
+    },
+    {
+     "word": " ketiduran",
+     "start": 3.64,
+     "end": 4.06
+    },
+    {
+     "word": " saja,",
+     "start": 4.06,
+     "end": 4.46
+    },
+    {
+     "word": " risikonya",
+     "start": 4.76,
+     "end": 5.22
+    },
+    {
+     "word": " naik.",
+     "start": 5.22,
+     "end": 5.64
+    }
+   ]
+  },
+  {
+   "start": 6.18,
+   "end": 7.1,
+   "text": "Sidi si mencatat,",
+   "words": [
+    {
+     "word": " Sidi",
+     "start": 6.18,
+     "end": 6.46
+    },
+    {
+     "word": " si",
+     "start": 6.46,
+     "end": 6.62
+    },
+    {
+     "word": " mencatat,",
+     "start": 6.62,
+     "end": 7.1
+    }
+   ]
+  },
+  {
+   "start": 7.44,
+   "end": 13.68,
+   "text": "tidur memakai lensa kontak membuat risiko infeksi mata 6-8 kali lebih tinggi.",
+   "words": [
+    {
+     "word": " tidur",
+     "start": 7.44,
+     "end": 7.82
+    },
+    {
+     "word": " memakai",
+     "start": 7.82,
+     "end": 8.2
+    },
+    {
+     "word": " lensa",
+     "start": 8.2,
+     "end": 8.5
+    },
+    {
+     "word": " kontak",
+     "start": 8.5,
+     "end": 8.92
+    },
+    {
+     "word": " membuat",
+     "start": 8.92,
+     "end": 9.38
+    },
+    {
+     "word": " risiko",
+     "start": 9.38,
+     "end": 9.96
+    },
+    {
+     "word": " infeksi",
+     "start": 9.96,
+     "end": 10.58
+    },
+    {
+     "word": " mata",
+     "start": 10.58,
+     "end": 10.86
+    },
+    {
+     "word": " 6",
+     "start": 10.86,
+     "end": 11.56
+    },
+    {
+     "word": "-8",
+     "start": 11.56,
+     "end": 12.66
+    },
+    {
+     "word": " kali",
+     "start": 12.66,
+     "end": 13.1
+    },
+    {
+     "word": " lebih",
+     "start": 13.1,
+     "end": 13.3
+    },
+    {
+     "word": " tinggi.",
+     "start": 13.3,
+     "end": 13.68
+    }
+   ]
+  },
+  {
+   "start": 14.44,
+   "end": 15.4,
+   "text": "Saat mata tertutup,",
+   "words": [
+    {
+     "word": " Saat",
+     "start": 14.44,
+     "end": 14.76
+    },
+    {
+     "word": " mata",
+     "start": 14.76,
+     "end": 14.9
+    },
+    {
+     "word": " tertutup,",
+     "start": 14.9,
+     "end": 15.4
+    }
+   ]
+  },
+  {
+   "start": 15.88,
+   "end": 17.36,
+   "text": "oksigen ke cornea berkurang.",
+   "words": [
+    {
+     "word": " oksigen",
+     "start": 15.88,
+     "end": 16.28
+    },
+    {
+     "word": " ke",
+     "start": 16.28,
+     "end": 16.48
+    },
+    {
+     "word": " cornea",
+     "start": 16.48,
+     "end": 16.8
+    },
+    {
+     "word": " berkurang.",
+     "start": 16.8,
+     "end": 17.36
+    }
+   ]
+  },
+  {
+   "start": 17.92,
+   "end": 20.76,
+   "text": "Lensa menahan kuman lebih lama menempel di permukaan mata.",
+   "words": [
+    {
+     "word": " Lensa",
+     "start": 17.92,
+     "end": 18.4
+    },
+    {
+     "word": " menahan",
+     "start": 18.4,
+     "end": 18.64
+    },
+    {
+     "word": " kuman",
+     "start": 18.64,
+     "end": 18.94
+    },
+    {
+     "word": " lebih",
+     "start": 18.94,
+     "end": 19.16
+    },
+    {
+     "word": " lama",
+     "start": 19.16,
+     "end": 19.42
+    },
+    {
+     "word": " menempel",
+     "start": 19.42,
+     "end": 19.98
+    },
+    {
+     "word": " di",
+     "start": 19.98,
+     "end": 20.12
+    },
+    {
+     "word": " permukaan",
+     "start": 20.12,
+     "end": 20.54
+    },
+    {
+     "word": " mata.",
+     "start": 20.54,
+     "end": 20.76
+    }
+   ]
+  },
+  {
+   "start": 21.26,
+   "end": 24.64,
+   "text": "Infeksinya bisa menyerang cornea dan meninggalkan bekas luka.",
+   "words": [
+    {
+     "word": " Infeksinya",
+     "start": 21.26,
+     "end": 22.0
+    },
+    {
+     "word": " bisa",
+     "start": 22.0,
+     "end": 22.2
+    },
+    {
+     "word": " menyerang",
+     "start": 22.2,
+     "end": 22.62
+    },
+    {
+     "word": " cornea",
+     "start": 22.62,
+     "end": 23.1
+    },
+    {
+     "word": " dan",
+     "start": 23.1,
+     "end": 23.62
+    },
+    {
+     "word": " meninggalkan",
+     "start": 23.62,
+     "end": 24.16
+    },
+    {
+     "word": " bekas",
+     "start": 24.16,
+     "end": 24.4
+    },
+    {
+     "word": " luka.",
+     "start": 24.4,
+     "end": 24.64
+    }
+   ]
+  },
+  {
+   "start": 25.3,
+   "end": 27.86,
+   "text": "Kasis beratnya bisa mengganggu penglihatan permanen.",
+   "words": [
+    {
+     "word": " Kasis",
+     "start": 25.3,
+     "end": 25.62
+    },
+    {
+     "word": " beratnya",
+     "start": 25.62,
+     "end": 26.1
+    },
+    {
+     "word": " bisa",
+     "start": 26.1,
+     "end": 26.38
+    },
+    {
+     "word": " mengganggu",
+     "start": 26.38,
+     "end": 26.92
+    },
+    {
+     "word": " penglihatan",
+     "start": 26.92,
+     "end": 27.44
+    },
+    {
+     "word": " permanen.",
+     "start": 27.44,
+     "end": 27.86
+    }
+   ]
+  },
+  {
+   "start": 28.42,
+   "end": 33.46,
+   "text": "Sekitar 1 dari 3 pemakaian lensa mengaku pernah tidur atau ketiduran memakainya.",
+   "words": [
+    {
+     "word": " Sekitar",
+     "start": 28.42,
+     "end": 28.88
+    },
+    {
+     "word": " 1",
+     "start": 28.88,
+     "end": 29.4
+    },
+    {
+     "word": " dari",
+     "start": 29.4,
+     "end": 29.62
+    },
+    {
+     "word": " 3",
+     "start": 29.62,
+     "end": 30.06
+    },
+    {
+     "word": " pemakaian",
+     "start": 30.06,
+     "end": 30.46
+    },
+    {
+     "word": " lensa",
+     "start": 30.46,
+     "end": 30.82
+    },
+    {
+     "word": " mengaku",
+     "start": 30.82,
+     "end": 31.16
+    },
+    {
+     "word": " pernah",
+     "start": 31.16,
+     "end": 31.42
+    },
+    {
+     "word": " tidur",
+     "start": 31.42,
+     "end": 31.86
+    },
+    {
+     "word": " atau",
+     "start": 31.86,
+     "end": 32.22
+    },
+    {
+     "word": " ketiduran",
+     "start": 32.22,
+     "end": 32.8
+    },
+    {
+     "word": " memakainya.",
+     "start": 32.8,
+     "end": 33.46
+    }
+   ]
+  },
+  {
+   "start": 33.86,
+   "end": 36.02,
+   "text": "Tidur siang sebentar juga tetap dihitung.",
+   "words": [
+    {
+     "word": " Tidur",
+     "start": 33.86,
+     "end": 34.34
+    },
+    {
+     "word": " siang",
+     "start": 34.34,
+     "end": 34.62
+    },
+    {
+     "word": " sebentar",
+     "start": 34.62,
+     "end": 35.08
+    },
+    {
+     "word": " juga",
+     "start": 35.08,
+     "end": 35.38
+    },
+    {
+     "word": " tetap",
+     "start": 35.38,
+     "end": 35.68
+    },
+    {
+     "word": " dihitung.",
+     "start": 35.68,
+     "end": 36.02
+    }
+   ]
+  },
+  {
+   "start": 36.42,
+   "end": 41.12,
+   "text": "Jadi, lepas lensa sebelum rebahan, bukan setelah mata terasa berat.",
+   "words": [
+    {
+     "word": " Jadi,",
+     "start": 36.42,
+     "end": 36.94
+    },
+    {
+     "word": " lepas",
+     "start": 37.5,
+     "end": 38.08
+    },
+    {
+     "word": " lensa",
+     "start": 38.08,
+     "end": 38.6
+    },
+    {
+     "word": " sebelum",
+     "start": 38.6,
+     "end": 38.94
+    },
+    {
+     "word": " rebahan,",
+     "start": 38.94,
+     "end": 39.3
+    },
+    {
+     "word": " bukan",
+     "start": 39.76,
+     "end": 39.96
+    },
+    {
+     "word": " setelah",
+     "start": 39.96,
+     "end": 40.36
+    },
+    {
+     "word": " mata",
+     "start": 40.36,
+     "end": 40.52
+    },
+    {
+     "word": " terasa",
+     "start": 40.52,
+     "end": 40.82
+    },
+    {
+     "word": " berat.",
+     "start": 40.82,
+     "end": 41.12
+    }
+   ]
+  },
+  {
+   "start": 41.64,
+   "end": 46.42,
+   "text": "Kalau bangun dengan mata merah, nyeri, sensitif cahaya atau pandangan buram,",
+   "words": [
+    {
+     "word": " Kalau",
+     "start": 41.64,
+     "end": 41.92
+    },
+    {
+     "word": " bangun",
+     "start": 41.92,
+     "end": 42.26
+    },
+    {
+     "word": " dengan",
+     "start": 42.26,
+     "end": 42.4
+    },
+    {
+     "word": " mata",
+     "start": 42.4,
+     "end": 42.62
+    },
+    {
+     "word": " merah,",
+     "start": 42.62,
+     "end": 43.14
+    },
+    {
+     "word": " nyeri,",
+     "start": 43.32,
+     "end": 43.78
+    },
+    {
+     "word": " sensitif",
+     "start": 44.14,
+     "end": 44.56
+    },
+    {
+     "word": " cahaya",
+     "start": 44.56,
+     "end": 44.98
+    },
+    {
+     "word": " atau",
+     "start": 44.98,
+     "end": 45.52
+    },
+    {
+     "word": " pandangan",
+     "start": 45.52,
+     "end": 45.98
+    },
+    {
+     "word": " buram,",
+     "start": 45.98,
+     "end": 46.42
+    }
+   ]
+  },
+  {
+   "start": 46.86,
+   "end": 48.58,
+   "text": "lepas lensanya dan segera periksa.",
+   "words": [
+    {
+     "word": " lepas",
+     "start": 46.86,
+     "end": 47.2
+    },
+    {
+     "word": " lensanya",
+     "start": 47.2,
+     "end": 47.66
+    },
+    {
+     "word": " dan",
+     "start": 47.66,
+     "end": 47.86
+    },
+    {
+     "word": " segera",
+     "start": 47.86,
+     "end": 48.24
+    },
+    {
+     "word": " periksa.",
+     "start": 48.24,
+     "end": 48.58
+    }
+   ]
+  },
+  {
+   "start": 49.12,
+   "end": 50.98,
+   "text": "Jangan pakai lagi sebelum dokter bilang aman.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 49.12,
+     "end": 49.42
+    },
+    {
+     "word": " pakai",
+     "start": 49.42,
+     "end": 49.62
+    },
+    {
+     "word": " lagi",
+     "start": 49.62,
+     "end": 49.92
+    },
+    {
+     "word": " sebelum",
+     "start": 49.92,
+     "end": 50.24
+    },
+    {
+     "word": " dokter",
+     "start": 50.24,
+     "end": 50.56
+    },
+    {
+     "word": " bilang",
+     "start": 50.56,
+     "end": 50.72
+    },
+    {
+     "word": " aman.",
+     "start": 50.72,
+     "end": 50.98
+    }
+   ]
+  },
+  {
+   "start": 51.6,
+   "end": 53.88,
+   "text": "Lo pernah ketiduran masih memakai lensa kontak?",
+   "words": [
+    {
+     "word": " Lo",
+     "start": 51.6,
+     "end": 51.8
+    },
+    {
+     "word": " pernah",
+     "start": 51.8,
+     "end": 52.06
+    },
+    {
+     "word": " ketiduran",
+     "start": 52.06,
+     "end": 52.6
+    },
+    {
+     "word": " masih",
+     "start": 52.6,
+     "end": 52.94
+    },
+    {
+     "word": " memakai",
+     "start": 52.94,
+     "end": 53.26
+    },
+    {
+     "word": " lensa",
+     "start": 53.26,
+     "end": 53.52
+    },
+    {
+     "word": " kontak?",
+     "start": 53.52,
+     "end": 53.88
+    }
+   ]
+  },
+  {
+   "start": 54.5,
+   "end": 55.38,
+   "text": "Ceritain di komentar.",
+   "words": [
+    {
+     "word": " Ceritain",
+     "start": 54.5,
+     "end": 54.94
+    },
+    {
+     "word": " di",
+     "start": 54.94,
+     "end": 55.06
+    },
+    {
+     "word": " komentar.",
+     "start": 55.06,
+     "end": 55.38
+    }
+   ]
+  },
+  {
+   "start": 55.96,
+   "end": 58.54,
+   "text": "Jangan lupa like, komen, dan follow.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 55.96,
+     "end": 56.44
+    },
+    {
+     "word": " lupa",
+     "start": 56.44,
+     "end": 56.64
+    },
+    {
+     "word": " like,",
+     "start": 56.64,
+     "end": 56.88
+    },
+    {
+     "word": " komen,",
+     "start": 57.38,
+     "end": 57.6
+    },
+    {
+     "word": " dan",
+     "start": 58.2,
+     "end": 58.3
+    },
+    {
+     "word": " follow.",
+     "start": 58.3,
+     "end": 58.54
+    }
+   ]
+  }
+ ]
+}

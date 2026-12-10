@@ -4286,3 +4286,103 @@ export const SIKAT_GIGI_DEKAT_KLOSET_CONFIG: ExplainerConfig = {
 
 export const SikatGigiDekatKlosetExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: SIKAT_GIGI_DEKAT_KLOSET_CONFIG });
+
+export const COTTON_BUD_CONFIG: ExplainerConfig = {
+  id: "CottonBudExplainer",
+  audioPath: "audio/cotton-bud-jangan-masuk-kuping/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 50.39,
+  hookLine1: "JANGAN KOREK",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "KUPING",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: KOTORAN KUPING ITU PELINDUNG!",
+  sourceText: "AAO-HNS; Journal of Pediatrics 2017",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo tim cotton bud atau tim biarin saja?",
+    startSec: 44.18,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/cotton-bud-jangan-masuk-kuping/scene1.jpg", startSec: 0, endSec: 5.54, panDirection: "in", callouts: [{ label: "JANGAN MASUK LIANG KUPING", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "MAKIN TERSUMBAT", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/cotton-bud-jangan-masuk-kuping/scene2.jpg", startSec: 5.54, endSec: 10.54, panDirection: "right", callouts: [{ label: "KOTORAN ITU PELINDUNG", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "MENANGKAP DEBU", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/cotton-bud-jangan-masuk-kuping/scene3.jpg", startSec: 10.54, endSec: 13.36, panDirection: "in", callouts: [{ label: "DIDORONG MAKIN DALAM", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/cotton-bud-jangan-masuk-kuping/scene4.jpg", startSec: 13.36, endSec: 16.38, panDirection: "left", callouts: [{ label: "MEMADAT DEKAT GENDANG", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/cotton-bud-jangan-masuk-kuping/scene5.jpg", startSec: 16.38, endSec: 25.26, panDirection: "right", callouts: [{ label: "JANGAN MASUKKAN BENDA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "GENDANG BISA BERLUBANG", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/cotton-bud-jangan-masuk-kuping/scene6.jpg", startSec: 25.26, endSec: 38.0, panDirection: "in", callouts: [{ label: "263 RIBU ANAK DI IGD", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "SEPEREMPAT GENDANG BERLUBANG", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 10.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/cotton-bud-jangan-masuk-kuping/scene7.jpg", startSec: 38.0, endSec: 44.18, panDirection: "left", callouts: [{ label: "BERSIHKAN BAGIAN LUAR SAJA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "NYERI? PERIKSA DOKTER", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.2, accentColor: "#00F2FE" }] },
+    { imagePath: "images/cotton-bud-jangan-masuk-kuping/scene8.jpg", startSec: 44.18, endSec: 50.39, panDirection: "in", callouts: [{ label: "TIM COTTON BUD?", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.4, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.0, endSec: 1.7, text: "Cotton bud jangan masuk ke liang kuping.", highlightWord: "jangan masuk" },
+    { startSec: 2.0, endSec: 4.8, text: "Yang lo kira bersih, bisa jadi makin tersumbat.", highlightWord: "makin tersumbat" },
+    { startSec: 5.54, endSec: 6.98, text: "Kotoran kuping itu bukan musuh.", highlightWord: "bukan musuh" },
+    { startSec: 7.48, endSec: 10.0, text: "Dia menangkap debu dan melindungi kulit liang kuping.", highlightWord: "menangkap debu" },
+    { startSec: 10.54, endSec: 12.72, text: "Cotton bud sering cuma mendorongnya makin dalam.", highlightWord: "mendorongnya makin dalam" },
+    { startSec: 13.36, endSec: 15.88, text: "Lama lama kotorannya memadat dekat gendang telinga.", highlightWord: "memadat dekat gendang" },
+    { startSec: 16.38, endSec: 21.24, text: "Akademi dokter THT Amerika menyarankan jangan masukkan benda apa pun ke liang kuping.", highlightWord: "jangan masukkan benda" },
+    { startSec: 21.72, endSec: 25.26, text: "Risikonya luka, infeksi, sampai gendang telinga berlubang.", highlightWord: "gendang telinga berlubang" },
+    { startSec: 25.26, endSec: 34.8, text: "Studi Journal of Pediatrics mencatat sekitar dua ratus enam puluh tiga ribu anak di Amerika dirawat di IGD karena cedera cotton bud selama dua puluh satu tahun.", highlightWord: "dua ratus enam puluh tiga ribu" },
+    { startSec: 35.3, endSec: 37.42, text: "Seperempatnya mengalami gendang telinga berlubang.", highlightWord: "Seperempatnya" },
+    { startSec: 38.0, endSec: 40.24, text: "Bersihkan bagian luar kuping saja pakai kain lembap.", highlightWord: "bagian luar kuping" },
+    { startSec: 40.72, endSec: 43.56, text: "Kalau pendengaran terasa penuh atau nyeri, periksa ke dokter.", highlightWord: "periksa ke dokter" },
+    { startSec: 44.18, endSec: 46.78, text: "Lo tim cotton bud tiap habis mandi atau tim biarin saja?", highlightWord: "tim cotton bud" },
+    { startSec: 47.3, endSec: 48.08, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 48.52, endSec: 50.22, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const CottonBudExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: COTTON_BUD_CONFIG });
+
+export const LENSA_KONTAK_CONFIG: ExplainerConfig = {
+  id: "LensaKontakExplainer",
+  audioPath: "audio/lensa-kontak-jangan-dipakai-tidur/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 58.73,
+  hookLine1: "LEPAS LENSA",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "DULU",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: RISIKO INFEKSI NAIK 6-8 KALI!",
+  sourceText: "CDC MMWR 2018",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah ketiduran memakai lensa?",
+    startSec: 51.6,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/lensa-kontak-jangan-dipakai-tidur/scene1.jpg", startSec: 0, endSec: 3.28, panDirection: "in", callouts: [{ label: "JANGAN DIPAKAI TIDUR", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/lensa-kontak-jangan-dipakai-tidur/scene2.jpg", startSec: 3.28, endSec: 14.44, panDirection: "right", callouts: [{ label: "SEKALI KETIDURAN SAJA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "RISIKO NAIK 6-8 KALI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 6.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/lensa-kontak-jangan-dipakai-tidur/scene3.jpg", startSec: 14.44, endSec: 17.92, panDirection: "in", callouts: [{ label: "OKSIGEN KORNEA BERKURANG", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/lensa-kontak-jangan-dipakai-tidur/scene4.jpg", startSec: 17.92, endSec: 25.3, panDirection: "left", callouts: [{ label: "KUMAN MENEMPEL LEBIH LAMA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "BEKAS LUKA KORNEA", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.2, accentColor: "#00F2FE" }] },
+    { imagePath: "images/lensa-kontak-jangan-dipakai-tidur/scene5.jpg", startSec: 25.3, endSec: 28.42, panDirection: "in", callouts: [{ label: "PENGLIHATAN PERMANEN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/lensa-kontak-jangan-dipakai-tidur/scene6.jpg", startSec: 28.42, endSec: 36.42, panDirection: "right", callouts: [{ label: "1 DARI 3 PEMAKAI", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "TIDUR SIANG IKUT DIHITUNG", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/lensa-kontak-jangan-dipakai-tidur/scene7.jpg", startSec: 36.42, endSec: 41.64, panDirection: "left", callouts: [{ label: "LEPAS SEBELUM REBAHAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/lensa-kontak-jangan-dipakai-tidur/scene8.jpg", startSec: 41.64, endSec: 58.73, panDirection: "in", callouts: [{ label: "MATA MERAH? SEGERA PERIKSA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 12.8, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.0, endSec: 2.74, text: "Lensa kontak jangan dipakai buat tidur.", highlightWord: "jangan dipakai buat tidur" },
+    { startSec: 3.28, endSec: 5.64, text: "Sekali ketiduran saja risikonya naik.", highlightWord: "Sekali ketiduran" },
+    { startSec: 6.18, endSec: 13.68, text: "CDC mencatat tidur memakai lensa kontak membuat risiko infeksi mata enam sampai delapan kali lebih tinggi.", highlightWord: "enam sampai delapan kali" },
+    { startSec: 14.44, endSec: 17.36, text: "Saat mata tertutup, oksigen ke kornea berkurang.", highlightWord: "oksigen ke kornea" },
+    { startSec: 17.92, endSec: 20.76, text: "Lensa menahan kuman lebih lama menempel di permukaan mata.", highlightWord: "kuman lebih lama" },
+    { startSec: 21.26, endSec: 24.64, text: "Infeksinya bisa menyerang kornea dan meninggalkan bekas luka.", highlightWord: "bekas luka" },
+    { startSec: 25.3, endSec: 27.86, text: "Kasus beratnya bisa mengganggu penglihatan permanen.", highlightWord: "penglihatan permanen" },
+    { startSec: 28.42, endSec: 33.46, text: "Sekitar satu dari tiga pemakai lensa mengaku pernah tidur atau ketiduran memakainya.", highlightWord: "satu dari tiga" },
+    { startSec: 33.86, endSec: 36.02, text: "Tidur siang sebentar juga tetap dihitung.", highlightWord: "tetap dihitung" },
+    { startSec: 36.42, endSec: 41.12, text: "Jadi lepas lensa sebelum rebahan, bukan setelah mata terasa berat.", highlightWord: "lepas lensa sebelum rebahan" },
+    { startSec: 41.64, endSec: 48.58, text: "Kalau bangun dengan mata merah, nyeri, sensitif cahaya, atau pandangan buram, lepas lensanya dan segera periksa.", highlightWord: "segera periksa" },
+    { startSec: 49.12, endSec: 50.98, text: "Jangan pakai lagi sebelum dokter bilang aman.", highlightWord: "dokter bilang aman" },
+    { startSec: 51.6, endSec: 53.88, text: "Lo pernah ketiduran masih memakai lensa kontak?", highlightWord: "pernah ketiduran" },
+    { startSec: 54.5, endSec: 55.38, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 55.96, endSec: 58.54, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const LensaKontakExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: LENSA_KONTAK_CONFIG });
