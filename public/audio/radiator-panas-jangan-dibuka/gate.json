@@ -1,0 +1,960 @@
+{
+ "audio_sec": 49.77,
+ "verdict": "LOLOS",
+ "bad": [],
+ "per_sentence": [
+  {
+   "i": 1,
+   "sentence": "Tutup radiator panas jangan dibuka dulu.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 0.0,
+   "span_end": 2.42,
+   "span_sec": 2.42,
+   "sec_per_word": 0.4,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 2,
+   "sentence": "Itu bukan tutup botol biasa sama sekali.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 2.7,
+   "span_end": 4.54,
+   "span_sec": 1.84,
+   "sec_per_word": 0.26,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 3,
+   "sentence": "Di dalamnya ada coolant bertekanan sekitar satu bar.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 5.1,
+   "span_end": 7.88,
+   "span_sec": 2.78,
+   "sec_per_word": 0.35,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 4,
+   "sentence": "Suhunya bisa melewati sembilan puluh derajat Celsius.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 8.34,
+   "span_end": 10.62,
+   "span_sec": 2.28,
+   "sec_per_word": 0.33,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 5,
+   "sentence": "Tekanan itu sengaja menaikkan titik didih coolant.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 11.36,
+   "span_end": 13.7,
+   "span_sec": 2.34,
+   "sec_per_word": 0.33,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 6,
+   "sentence": "Jarum suhu naik bukan tanda harus buru buru.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 14.44,
+   "span_end": 16.58,
+   "span_sec": 2.14,
+   "sec_per_word": 0.27,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 7,
+   "sentence": "Begitu tutup dibuka, tekanannya hilang mendadak.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 17.04,
+   "span_end": 19.78,
+   "span_sec": 2.74,
+   "sec_per_word": 0.46,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 8,
+   "sentence": "Coolant panas bisa menyembur ke tangan dan muka.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 20.02,
+   "span_end": 21.9,
+   "span_sec": 1.88,
+   "sec_per_word": 0.23,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 9,
+   "sentence": "Luka bakarnya bisa serius.",
+   "cov": 1.0,
+   "hit": 4,
+   "total": 4,
+   "span_start": 22.4,
+   "span_end": 23.52,
+   "span_sec": 1.12,
+   "sec_per_word": 0.28,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 10,
+   "sentence": "Toyota menyarankan tunggu minimal tiga puluh menit.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 24.16,
+   "span_end": 26.82,
+   "span_sec": 2.66,
+   "sec_per_word": 0.38,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 11,
+   "sentence": "AAA juga bilang jangan lepas tutup radiator panas.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 26.82,
+   "span_end": 30.18,
+   "span_sec": 3.36,
+   "sec_per_word": 0.42,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 12,
+   "sentence": "Matikan mesin, menepi, lalu biarkan kap mendingin.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 30.72,
+   "span_end": 34.12,
+   "span_sec": 3.4,
+   "sec_per_word": 0.49,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 13,
+   "sentence": "Cek tabung cadangan tanpa membuka tutup radiator.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 34.5,
+   "span_end": 36.96,
+   "span_sec": 2.46,
+   "sec_per_word": 0.35,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 14,
+   "sentence": "Kalau uap masih keluar, jangan nekat mendekat.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 37.54,
+   "span_end": 39.88,
+   "span_sec": 2.34,
+   "sec_per_word": 0.33,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 15,
+   "sentence": "Panggil bantuan atau tunggu sampai benar benar dingin.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 40.22,
+   "span_end": 43.06,
+   "span_sec": 2.84,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 16,
+   "sentence": "Lo pernah lihat orang buka radiator pas overheat?",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 43.9,
+   "span_end": 46.0,
+   "span_sec": 2.1,
+   "sec_per_word": 0.26,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 17,
+   "sentence": "Ceritain di komentar.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 46.66,
+   "span_end": 47.52,
+   "span_sec": 0.86,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 18,
+   "sentence": "Jangan lupa Like, Komen, dan Follow.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 48.08,
+   "span_end": 49.62,
+   "span_sec": 1.54,
+   "sec_per_word": 0.26,
+   "fits": true,
+   "ok": true
+  }
+ ],
+ "transcript": "Tutup radiator panas jangan dibuka dulu. Itu bukan tutup bautol biasa sama sekali. Di dalamnya ada coolant bertekanan sekitar 1 bar. Suhunya bisa melewati 90°C. Tekanan itu sengaja menaikkan titik didih coolant. Jarum suhu naik bukan tanda harus buru-buru. Begitu tutup dibuka, tekananya hilang mendadak. Coolant panas bisa menyembur ketangan dan muka. Lukah bakarnya bisa serius. Toyota menyarankan tunggu minimal 30 menit. Triple A juga bilang jangan lepas tutup radiator panas. Matikan mesin, menepi, lalu biarkan kap mendingin. Cek tabung cadangan tanpa membuka tutup radiator. Kalau uap masih keluar, jangan nekat mendekat. Panggil bantuan atau tunggu sampai benar-benar dingin. Lu pernah lihat orang buka radiator pas overheat? Ceritain di komentar. Jangan lupa like, komen dan follow.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.42,
+   "text": "Tutup radiator panas jangan dibuka dulu.",
+   "words": [
+    {
+     "word": " Tutup",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "word": " radiator",
+     "start": 0.32,
+     "end": 0.82
+    },
+    {
+     "word": " panas",
+     "start": 0.82,
+     "end": 1.26
+    },
+    {
+     "word": " jangan",
+     "start": 1.26,
+     "end": 1.7
+    },
+    {
+     "word": " dibuka",
+     "start": 1.7,
+     "end": 2.12
+    },
+    {
+     "word": " dulu.",
+     "start": 2.12,
+     "end": 2.42
+    }
+   ]
+  },
+  {
+   "start": 2.7,
+   "end": 4.54,
+   "text": "Itu bukan tutup bautol biasa sama sekali.",
+   "words": [
+    {
+     "word": " Itu",
+     "start": 2.7,
+     "end": 2.9
+    },
+    {
+     "word": " bukan",
+     "start": 2.9,
+     "end": 3.08
+    },
+    {
+     "word": " tutup",
+     "start": 3.08,
+     "end": 3.34
+    },
+    {
+     "word": " bautol",
+     "start": 3.34,
+     "end": 3.62
+    },
+    {
+     "word": " biasa",
+     "start": 3.62,
+     "end": 4.0
+    },
+    {
+     "word": " sama",
+     "start": 4.0,
+     "end": 4.22
+    },
+    {
+     "word": " sekali.",
+     "start": 4.22,
+     "end": 4.54
+    }
+   ]
+  },
+  {
+   "start": 5.1,
+   "end": 7.88,
+   "text": "Di dalamnya ada coolant bertekanan sekitar 1 bar.",
+   "words": [
+    {
+     "word": " Di",
+     "start": 5.1,
+     "end": 5.26
+    },
+    {
+     "word": " dalamnya",
+     "start": 5.26,
+     "end": 5.7
+    },
+    {
+     "word": " ada",
+     "start": 5.7,
+     "end": 5.96
+    },
+    {
+     "word": " coolant",
+     "start": 5.96,
+     "end": 6.42
+    },
+    {
+     "word": " bertekanan",
+     "start": 6.42,
+     "end": 6.9
+    },
+    {
+     "word": " sekitar",
+     "start": 6.9,
+     "end": 7.24
+    },
+    {
+     "word": " 1",
+     "start": 7.24,
+     "end": 7.6
+    },
+    {
+     "word": " bar.",
+     "start": 7.6,
+     "end": 7.88
+    }
+   ]
+  },
+  {
+   "start": 8.34,
+   "end": 10.62,
+   "text": "Suhunya bisa melewati 90°C.",
+   "words": [
+    {
+     "word": " Suhunya",
+     "start": 8.34,
+     "end": 8.74
+    },
+    {
+     "word": " bisa",
+     "start": 8.74,
+     "end": 8.96
+    },
+    {
+     "word": " melewati",
+     "start": 8.96,
+     "end": 9.34
+    },
+    {
+     "word": " 90°C.",
+     "start": 9.34,
+     "end": 10.62
+    }
+   ]
+  },
+  {
+   "start": 11.36,
+   "end": 13.7,
+   "text": "Tekanan itu sengaja menaikkan titik didih coolant.",
+   "words": [
+    {
+     "word": " Tekanan",
+     "start": 11.36,
+     "end": 11.8
+    },
+    {
+     "word": " itu",
+     "start": 11.8,
+     "end": 11.98
+    },
+    {
+     "word": " sengaja",
+     "start": 11.98,
+     "end": 12.4
+    },
+    {
+     "word": " menaikkan",
+     "start": 12.4,
+     "end": 12.88
+    },
+    {
+     "word": " titik",
+     "start": 12.88,
+     "end": 13.14
+    },
+    {
+     "word": " didih",
+     "start": 13.14,
+     "end": 13.34
+    },
+    {
+     "word": " coolant.",
+     "start": 13.34,
+     "end": 13.7
+    }
+   ]
+  },
+  {
+   "start": 14.44,
+   "end": 16.58,
+   "text": "Jarum suhu naik bukan tanda harus buru-buru.",
+   "words": [
+    {
+     "word": " Jarum",
+     "start": 14.44,
+     "end": 14.8
+    },
+    {
+     "word": " suhu",
+     "start": 14.8,
+     "end": 15.04
+    },
+    {
+     "word": " naik",
+     "start": 15.04,
+     "end": 15.44
+    },
+    {
+     "word": " bukan",
+     "start": 15.44,
+     "end": 15.68
+    },
+    {
+     "word": " tanda",
+     "start": 15.68,
+     "end": 15.9
+    },
+    {
+     "word": " harus",
+     "start": 15.9,
+     "end": 16.14
+    },
+    {
+     "word": " buru",
+     "start": 16.14,
+     "end": 16.38
+    },
+    {
+     "word": "-buru.",
+     "start": 16.38,
+     "end": 16.58
+    }
+   ]
+  },
+  {
+   "start": 17.04,
+   "end": 19.78,
+   "text": "Begitu tutup dibuka, tekananya hilang mendadak.",
+   "words": [
+    {
+     "word": " Begitu",
+     "start": 17.04,
+     "end": 17.6
+    },
+    {
+     "word": " tutup",
+     "start": 17.6,
+     "end": 17.9
+    },
+    {
+     "word": " dibuka,",
+     "start": 17.9,
+     "end": 18.28
+    },
+    {
+     "word": " tekananya",
+     "start": 18.54,
+     "end": 18.92
+    },
+    {
+     "word": " hilang",
+     "start": 18.92,
+     "end": 19.32
+    },
+    {
+     "word": " mendadak.",
+     "start": 19.32,
+     "end": 19.78
+    }
+   ]
+  },
+  {
+   "start": 20.02,
+   "end": 21.9,
+   "text": "Coolant panas bisa menyembur ketangan dan muka.",
+   "words": [
+    {
+     "word": " Coolant",
+     "start": 20.02,
+     "end": 20.26
+    },
+    {
+     "word": " panas",
+     "start": 20.26,
+     "end": 20.6
+    },
+    {
+     "word": " bisa",
+     "start": 20.6,
+     "end": 20.76
+    },
+    {
+     "word": " menyembur",
+     "start": 20.76,
+     "end": 21.18
+    },
+    {
+     "word": " ketangan",
+     "start": 21.18,
+     "end": 21.56
+    },
+    {
+     "word": " dan",
+     "start": 21.56,
+     "end": 21.66
+    },
+    {
+     "word": " muka.",
+     "start": 21.66,
+     "end": 21.9
+    }
+   ]
+  },
+  {
+   "start": 22.4,
+   "end": 23.52,
+   "text": "Lukah bakarnya bisa serius.",
+   "words": [
+    {
+     "word": " Lukah",
+     "start": 22.4,
+     "end": 22.62
+    },
+    {
+     "word": " bakarnya",
+     "start": 22.62,
+     "end": 22.94
+    },
+    {
+     "word": " bisa",
+     "start": 22.94,
+     "end": 23.16
+    },
+    {
+     "word": " serius.",
+     "start": 23.16,
+     "end": 23.52
+    }
+   ]
+  },
+  {
+   "start": 24.16,
+   "end": 26.82,
+   "text": "Toyota menyarankan tunggu minimal 30 menit.",
+   "words": [
+    {
+     "word": " Toyota",
+     "start": 24.16,
+     "end": 24.48
+    },
+    {
+     "word": " menyarankan",
+     "start": 24.48,
+     "end": 25.06
+    },
+    {
+     "word": " tunggu",
+     "start": 25.06,
+     "end": 25.44
+    },
+    {
+     "word": " minimal",
+     "start": 25.44,
+     "end": 25.7
+    },
+    {
+     "word": " 30",
+     "start": 25.7,
+     "end": 26.24
+    },
+    {
+     "word": " menit.",
+     "start": 26.24,
+     "end": 26.82
+    }
+   ]
+  },
+  {
+   "start": 26.82,
+   "end": 30.18,
+   "text": "Triple A juga bilang jangan lepas tutup radiator panas.",
+   "words": [
+    {
+     "word": " Triple",
+     "start": 26.82,
+     "end": 27.34
+    },
+    {
+     "word": " A",
+     "start": 27.34,
+     "end": 27.5
+    },
+    {
+     "word": " juga",
+     "start": 27.5,
+     "end": 27.64
+    },
+    {
+     "word": " bilang",
+     "start": 27.64,
+     "end": 27.86
+    },
+    {
+     "word": " jangan",
+     "start": 27.86,
+     "end": 28.6
+    },
+    {
+     "word": " lepas",
+     "start": 28.6,
+     "end": 29.04
+    },
+    {
+     "word": " tutup",
+     "start": 29.04,
+     "end": 29.32
+    },
+    {
+     "word": " radiator",
+     "start": 29.32,
+     "end": 29.7
+    },
+    {
+     "word": " panas.",
+     "start": 29.7,
+     "end": 30.18
+    }
+   ]
+  },
+  {
+   "start": 30.72,
+   "end": 34.12,
+   "text": "Matikan mesin, menepi, lalu biarkan kap mendingin.",
+   "words": [
+    {
+     "word": " Matikan",
+     "start": 30.72,
+     "end": 31.36
+    },
+    {
+     "word": " mesin,",
+     "start": 31.36,
+     "end": 31.78
+    },
+    {
+     "word": " menepi,",
+     "start": 32.2,
+     "end": 32.56
+    },
+    {
+     "word": " lalu",
+     "start": 32.76,
+     "end": 32.96
+    },
+    {
+     "word": " biarkan",
+     "start": 32.96,
+     "end": 33.3
+    },
+    {
+     "word": " kap",
+     "start": 33.3,
+     "end": 33.62
+    },
+    {
+     "word": " mendingin.",
+     "start": 33.62,
+     "end": 34.12
+    }
+   ]
+  },
+  {
+   "start": 34.5,
+   "end": 36.96,
+   "text": "Cek tabung cadangan tanpa membuka tutup radiator.",
+   "words": [
+    {
+     "word": " Cek",
+     "start": 34.5,
+     "end": 34.78
+    },
+    {
+     "word": " tabung",
+     "start": 34.78,
+     "end": 35.04
+    },
+    {
+     "word": " cadangan",
+     "start": 35.04,
+     "end": 35.44
+    },
+    {
+     "word": " tanpa",
+     "start": 35.44,
+     "end": 35.84
+    },
+    {
+     "word": " membuka",
+     "start": 35.84,
+     "end": 36.18
+    },
+    {
+     "word": " tutup",
+     "start": 36.18,
+     "end": 36.42
+    },
+    {
+     "word": " radiator.",
+     "start": 36.42,
+     "end": 36.96
+    }
+   ]
+  },
+  {
+   "start": 37.54,
+   "end": 39.88,
+   "text": "Kalau uap masih keluar, jangan nekat mendekat.",
+   "words": [
+    {
+     "word": " Kalau",
+     "start": 37.54,
+     "end": 37.8
+    },
+    {
+     "word": " uap",
+     "start": 37.8,
+     "end": 38.04
+    },
+    {
+     "word": " masih",
+     "start": 38.04,
+     "end": 38.26
+    },
+    {
+     "word": " keluar,",
+     "start": 38.26,
+     "end": 38.5
+    },
+    {
+     "word": " jangan",
+     "start": 39.0,
+     "end": 39.18
+    },
+    {
+     "word": " nekat",
+     "start": 39.18,
+     "end": 39.4
+    },
+    {
+     "word": " mendekat.",
+     "start": 39.4,
+     "end": 39.88
+    }
+   ]
+  },
+  {
+   "start": 40.22,
+   "end": 43.06,
+   "text": "Panggil bantuan atau tunggu sampai benar-benar dingin.",
+   "words": [
+    {
+     "word": " Panggil",
+     "start": 40.22,
+     "end": 40.64
+    },
+    {
+     "word": " bantuan",
+     "start": 40.64,
+     "end": 41.08
+    },
+    {
+     "word": " atau",
+     "start": 41.08,
+     "end": 41.38
+    },
+    {
+     "word": " tunggu",
+     "start": 41.38,
+     "end": 41.74
+    },
+    {
+     "word": " sampai",
+     "start": 41.74,
+     "end": 41.94
+    },
+    {
+     "word": " benar",
+     "start": 41.94,
+     "end": 42.44
+    },
+    {
+     "word": "-benar",
+     "start": 42.44,
+     "end": 42.72
+    },
+    {
+     "word": " dingin.",
+     "start": 42.72,
+     "end": 43.06
+    }
+   ]
+  },
+  {
+   "start": 43.9,
+   "end": 46.0,
+   "text": "Lu pernah lihat orang buka radiator pas overheat?",
+   "words": [
+    {
+     "word": " Lu",
+     "start": 43.9,
+     "end": 44.16
+    },
+    {
+     "word": " pernah",
+     "start": 44.16,
+     "end": 44.32
+    },
+    {
+     "word": " lihat",
+     "start": 44.32,
+     "end": 44.54
+    },
+    {
+     "word": " orang",
+     "start": 44.54,
+     "end": 44.72
+    },
+    {
+     "word": " buka",
+     "start": 44.72,
+     "end": 44.98
+    },
+    {
+     "word": " radiator",
+     "start": 44.98,
+     "end": 45.42
+    },
+    {
+     "word": " pas",
+     "start": 45.42,
+     "end": 45.52
+    },
+    {
+     "word": " overheat?",
+     "start": 45.52,
+     "end": 46.0
+    }
+   ]
+  },
+  {
+   "start": 46.66,
+   "end": 47.52,
+   "text": "Ceritain di komentar.",
+   "words": [
+    {
+     "word": " Ceritain",
+     "start": 46.66,
+     "end": 47.12
+    },
+    {
+     "word": " di",
+     "start": 47.12,
+     "end": 47.22
+    },
+    {
+     "word": " komentar.",
+     "start": 47.22,
+     "end": 47.52
+    }
+   ]
+  },
+  {
+   "start": 48.08,
+   "end": 49.62,
+   "text": "Jangan lupa like, komen dan follow.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 48.08,
+     "end": 48.3
+    },
+    {
+     "word": " lupa",
+     "start": 48.3,
+     "end": 48.48
+    },
+    {
+     "word": " like,",
+     "start": 48.48,
+     "end": 48.68
+    },
+    {
+     "word": " komen",
+     "start": 49.1,
+     "end": 49.16
+    },
+    {
+     "word": " dan",
+     "start": 49.16,
+     "end": 49.42
+    },
+    {
+     "word": " follow.",
+     "start": 49.42,
+     "end": 49.62
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,903 @@
+{
+ "audio_sec": 49.03,
+ "verdict": "LOLOS",
+ "bad": [],
+ "per_sentence": [
+  {
+   "i": 1,
+   "sentence": "Ban kurang angin yang meledak.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 0.0,
+   "span_end": 1.62,
+   "span_sec": 1.62,
+   "sec_per_word": 0.32,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 2,
+   "sentence": "Bukan yang kelebihan angin.",
+   "cov": 1.0,
+   "hit": 4,
+   "total": 4,
+   "span_start": 1.88,
+   "span_end": 2.96,
+   "span_sec": 1.08,
+   "sec_per_word": 0.27,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 3,
+   "sentence": "Banyak orang mengurangi angin sebelum masuk tol.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 3.48,
+   "span_end": 5.84,
+   "span_sec": 2.36,
+   "sec_per_word": 0.34,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 4,
+   "sentence": "Katanya biar ban tidak panas.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 6.06,
+   "span_end": 7.52,
+   "span_sec": 1.46,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 5,
+   "sentence": "Padahal kebalikannya yang berbahaya.",
+   "cov": 1.0,
+   "hit": 4,
+   "total": 4,
+   "span_start": 7.96,
+   "span_end": 9.48,
+   "span_sec": 1.52,
+   "sec_per_word": 0.38,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 6,
+   "sentence": "Ban kurang angin menekuk berlebihan setiap putaran.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 10.06,
+   "span_end": 12.82,
+   "span_sec": 2.76,
+   "sec_per_word": 0.39,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 7,
+   "sentence": "Tekukan itu membangun panas dari dalam.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 13.36,
+   "span_end": 15.38,
+   "span_sec": 2.02,
+   "sec_per_word": 0.34,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 8,
+   "sentence": "Lama lama struktur ban melemah dan bisa pecah.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 15.86,
+   "span_end": 18.46,
+   "span_sec": 2.6,
+   "sec_per_word": 0.33,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 9,
+   "sentence": "Michelin menyebut kurang angin penyebab kegagalan ban jalan raya paling umum.",
+   "cov": 1.0,
+   "hit": 11,
+   "total": 11,
+   "span_start": 19.0,
+   "span_end": 23.0,
+   "span_sec": 4.0,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 10,
+   "sentence": "NHTSA mencatat ban kurang angin dua puluh lima persen lebih, tiga kali lebih mungkin terkait kejadian kritis sebelum kecelakaan.",
+   "cov": 0.95,
+   "hit": 18,
+   "total": 19,
+   "span_start": 23.78,
+   "span_end": 31.1,
+   "span_sec": 7.32,
+   "sec_per_word": 0.39,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 11,
+   "sentence": "Contohnya rekomendasi tiga puluh dua PSI, turun jadi sekitar dua puluh empat PSI.",
+   "cov": 1.0,
+   "hit": 13,
+   "total": 13,
+   "span_start": 31.62,
+   "span_end": 36.54,
+   "span_sec": 4.92,
+   "sec_per_word": 0.38,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 12,
+   "sentence": "Jadi cek tekanan saat ban dingin.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 36.54,
+   "span_end": 38.68,
+   "span_sec": 2.14,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 13,
+   "sentence": "Ikuti stiker di pintu mobil, bukan tebakan.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 39.0,
+   "span_end": 41.26,
+   "span_sec": 2.26,
+   "sec_per_word": 0.32,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 14,
+   "sentence": "Lo tim kurangi angin sebelum tol atau tim ikut stiker pintu?",
+   "cov": 1.0,
+   "hit": 11,
+   "total": 11,
+   "span_start": 41.92,
+   "span_end": 45.2,
+   "span_sec": 3.28,
+   "sec_per_word": 0.3,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 15,
+   "sentence": "Ceritain di komentar.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 45.58,
+   "span_end": 46.48,
+   "span_sec": 0.9,
+   "sec_per_word": 0.3,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 16,
+   "sentence": "Jangan lupa Like, Komen, dan Follow.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 47.06,
+   "span_end": 48.84,
+   "span_sec": 1.78,
+   "sec_per_word": 0.3,
+   "fits": true,
+   "ok": true
+  }
+ ],
+ "transcript": "Ban kurang angin yang meledak, bukan yang kelebihan angin. Banyak orang mengurangi angin sebelum masuk tol, katanya biar ban tidak panas. Padahal kebalikannya yang berbahaya. Ban kurang angin menekuk berlebihan setiap putaran. Tekukan itu membangun panas dari dalam. Lama-lama struktur ban melemah dan bisa pecah. Michelin menyebut kurang angin penyebab kegagalan ban jalan raya paling umum. NHTSA mencatat, Ban kurang angin 25% lebih, 3 kali lebih mungkin terkait kejadian kritis sebelum kecelakaan. Contohnya, rekomendasi 32 PSI turun jadi sekitar 24 PSI. Jadi, cek tekanan saat ban dingin. Ikuti stiker di pintu mobil, bukan tebakan. Lo tim kurang angin sebelum tol atau tim ikut stiker pintu? Ceritain di komentar. Jangan lupa like, komen, dan follow.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.96,
+   "text": "Ban kurang angin yang meledak, bukan yang kelebihan angin.",
+   "words": [
+    {
+     "word": " Ban",
+     "start": 0.0,
+     "end": 0.3
+    },
+    {
+     "word": " kurang",
+     "start": 0.3,
+     "end": 0.62
+    },
+    {
+     "word": " angin",
+     "start": 0.62,
+     "end": 0.94
+    },
+    {
+     "word": " yang",
+     "start": 0.94,
+     "end": 1.1
+    },
+    {
+     "word": " meledak,",
+     "start": 1.1,
+     "end": 1.62
+    },
+    {
+     "word": " bukan",
+     "start": 1.88,
+     "end": 2.12
+    },
+    {
+     "word": " yang",
+     "start": 2.12,
+     "end": 2.3
+    },
+    {
+     "word": " kelebihan",
+     "start": 2.3,
+     "end": 2.64
+    },
+    {
+     "word": " angin.",
+     "start": 2.64,
+     "end": 2.96
+    }
+   ]
+  },
+  {
+   "start": 3.48,
+   "end": 7.52,
+   "text": "Banyak orang mengurangi angin sebelum masuk tol, katanya biar ban tidak panas.",
+   "words": [
+    {
+     "word": " Banyak",
+     "start": 3.48,
+     "end": 3.78
+    },
+    {
+     "word": " orang",
+     "start": 3.78,
+     "end": 3.96
+    },
+    {
+     "word": " mengurangi",
+     "start": 3.96,
+     "end": 4.42
+    },
+    {
+     "word": " angin",
+     "start": 4.42,
+     "end": 4.86
+    },
+    {
+     "word": " sebelum",
+     "start": 4.86,
+     "end": 5.2
+    },
+    {
+     "word": " masuk",
+     "start": 5.2,
+     "end": 5.38
+    },
+    {
+     "word": " tol,",
+     "start": 5.38,
+     "end": 5.84
+    },
+    {
+     "word": " katanya",
+     "start": 6.06,
+     "end": 6.34
+    },
+    {
+     "word": " biar",
+     "start": 6.34,
+     "end": 6.58
+    },
+    {
+     "word": " ban",
+     "start": 6.58,
+     "end": 6.78
+    },
+    {
+     "word": " tidak",
+     "start": 6.78,
+     "end": 6.96
+    },
+    {
+     "word": " panas.",
+     "start": 6.96,
+     "end": 7.52
+    }
+   ]
+  },
+  {
+   "start": 7.96,
+   "end": 9.48,
+   "text": "Padahal kebalikannya yang berbahaya.",
+   "words": [
+    {
+     "word": " Padahal",
+     "start": 7.96,
+     "end": 8.3
+    },
+    {
+     "word": " kebalikannya",
+     "start": 8.3,
+     "end": 8.86
+    },
+    {
+     "word": " yang",
+     "start": 8.86,
+     "end": 9.02
+    },
+    {
+     "word": " berbahaya.",
+     "start": 9.02,
+     "end": 9.48
+    }
+   ]
+  },
+  {
+   "start": 10.06,
+   "end": 12.82,
+   "text": "Ban kurang angin menekuk berlebihan setiap putaran.",
+   "words": [
+    {
+     "word": " Ban",
+     "start": 10.06,
+     "end": 10.34
+    },
+    {
+     "word": " kurang",
+     "start": 10.34,
+     "end": 10.62
+    },
+    {
+     "word": " angin",
+     "start": 10.62,
+     "end": 11.04
+    },
+    {
+     "word": " menekuk",
+     "start": 11.04,
+     "end": 11.58
+    },
+    {
+     "word": " berlebihan",
+     "start": 11.58,
+     "end": 12.14
+    },
+    {
+     "word": " setiap",
+     "start": 12.14,
+     "end": 12.5
+    },
+    {
+     "word": " putaran.",
+     "start": 12.5,
+     "end": 12.82
+    }
+   ]
+  },
+  {
+   "start": 13.36,
+   "end": 15.38,
+   "text": "Tekukan itu membangun panas dari dalam.",
+   "words": [
+    {
+     "word": " Tekukan",
+     "start": 13.36,
+     "end": 13.72
+    },
+    {
+     "word": " itu",
+     "start": 13.72,
+     "end": 13.98
+    },
+    {
+     "word": " membangun",
+     "start": 13.98,
+     "end": 14.42
+    },
+    {
+     "word": " panas",
+     "start": 14.42,
+     "end": 14.86
+    },
+    {
+     "word": " dari",
+     "start": 14.86,
+     "end": 15.06
+    },
+    {
+     "word": " dalam.",
+     "start": 15.06,
+     "end": 15.38
+    }
+   ]
+  },
+  {
+   "start": 15.86,
+   "end": 18.46,
+   "text": "Lama-lama struktur ban melemah dan bisa pecah.",
+   "words": [
+    {
+     "word": " Lama",
+     "start": 15.86,
+     "end": 16.1
+    },
+    {
+     "word": "-lama",
+     "start": 16.1,
+     "end": 16.34
+    },
+    {
+     "word": " struktur",
+     "start": 16.34,
+     "end": 16.74
+    },
+    {
+     "word": " ban",
+     "start": 16.74,
+     "end": 17.06
+    },
+    {
+     "word": " melemah",
+     "start": 17.06,
+     "end": 17.52
+    },
+    {
+     "word": " dan",
+     "start": 17.52,
+     "end": 17.78
+    },
+    {
+     "word": " bisa",
+     "start": 17.78,
+     "end": 18.0
+    },
+    {
+     "word": " pecah.",
+     "start": 18.0,
+     "end": 18.46
+    }
+   ]
+  },
+  {
+   "start": 19.0,
+   "end": 23.0,
+   "text": "Michelin menyebut kurang angin penyebab kegagalan ban jalan raya paling umum.",
+   "words": [
+    {
+     "word": " Michelin",
+     "start": 19.0,
+     "end": 19.52
+    },
+    {
+     "word": " menyebut",
+     "start": 19.52,
+     "end": 19.84
+    },
+    {
+     "word": " kurang",
+     "start": 19.84,
+     "end": 20.28
+    },
+    {
+     "word": " angin",
+     "start": 20.28,
+     "end": 20.6
+    },
+    {
+     "word": " penyebab",
+     "start": 20.6,
+     "end": 20.92
+    },
+    {
+     "word": " kegagalan",
+     "start": 20.92,
+     "end": 21.42
+    },
+    {
+     "word": " ban",
+     "start": 21.42,
+     "end": 21.72
+    },
+    {
+     "word": " jalan",
+     "start": 21.72,
+     "end": 22.02
+    },
+    {
+     "word": " raya",
+     "start": 22.02,
+     "end": 22.3
+    },
+    {
+     "word": " paling",
+     "start": 22.3,
+     "end": 22.62
+    },
+    {
+     "word": " umum.",
+     "start": 22.62,
+     "end": 23.0
+    }
+   ]
+  },
+  {
+   "start": 23.78,
+   "end": 27.14,
+   "text": "NHTSA mencatat, Ban kurang angin 25% lebih,",
+   "words": [
+    {
+     "word": " NHTSA",
+     "start": 23.78,
+     "end": 24.42
+    },
+    {
+     "word": " mencatat,",
+     "start": 24.42,
+     "end": 24.84
+    },
+    {
+     "word": " Ban",
+     "start": 25.16,
+     "end": 25.32
+    },
+    {
+     "word": " kurang",
+     "start": 25.32,
+     "end": 25.62
+    },
+    {
+     "word": " angin",
+     "start": 25.62,
+     "end": 25.92
+    },
+    {
+     "word": " 25",
+     "start": 25.92,
+     "end": 26.32
+    },
+    {
+     "word": "%",
+     "start": 26.32,
+     "end": 26.84
+    },
+    {
+     "word": " lebih,",
+     "start": 26.84,
+     "end": 27.14
+    }
+   ]
+  },
+  {
+   "start": 27.14,
+   "end": 31.1,
+   "text": "3 kali lebih mungkin terkait kejadian kritis sebelum kecelakaan.",
+   "words": [
+    {
+     "word": " 3",
+     "start": 27.14,
+     "end": 27.8
+    },
+    {
+     "word": " kali",
+     "start": 27.8,
+     "end": 28.12
+    },
+    {
+     "word": " lebih",
+     "start": 28.12,
+     "end": 28.34
+    },
+    {
+     "word": " mungkin",
+     "start": 28.34,
+     "end": 28.66
+    },
+    {
+     "word": " terkait",
+     "start": 28.66,
+     "end": 29.12
+    },
+    {
+     "word": " kejadian",
+     "start": 29.12,
+     "end": 29.52
+    },
+    {
+     "word": " kritis",
+     "start": 29.52,
+     "end": 30.02
+    },
+    {
+     "word": " sebelum",
+     "start": 30.02,
+     "end": 30.4
+    },
+    {
+     "word": " kecelakaan.",
+     "start": 30.4,
+     "end": 31.1
+    }
+   ]
+  },
+  {
+   "start": 31.62,
+   "end": 36.54,
+   "text": "Contohnya, rekomendasi 32 PSI turun jadi sekitar 24 PSI.",
+   "words": [
+    {
+     "word": " Contohnya,",
+     "start": 31.62,
+     "end": 32.18
+    },
+    {
+     "word": " rekomendasi",
+     "start": 32.28,
+     "end": 32.82
+    },
+    {
+     "word": " 32",
+     "start": 32.82,
+     "end": 33.2
+    },
+    {
+     "word": " PSI",
+     "start": 33.2,
+     "end": 33.88
+    },
+    {
+     "word": " turun",
+     "start": 33.88,
+     "end": 34.44
+    },
+    {
+     "word": " jadi",
+     "start": 34.44,
+     "end": 34.64
+    },
+    {
+     "word": " sekitar",
+     "start": 34.64,
+     "end": 34.94
+    },
+    {
+     "word": " 24",
+     "start": 34.94,
+     "end": 35.34
+    },
+    {
+     "word": " PSI.",
+     "start": 35.34,
+     "end": 36.54
+    }
+   ]
+  },
+  {
+   "start": 36.54,
+   "end": 38.68,
+   "text": "Jadi, cek tekanan saat ban dingin.",
+   "words": [
+    {
+     "word": " Jadi,",
+     "start": 36.54,
+     "end": 36.94
+    },
+    {
+     "word": " cek",
+     "start": 37.24,
+     "end": 37.5
+    },
+    {
+     "word": " tekanan",
+     "start": 37.5,
+     "end": 37.88
+    },
+    {
+     "word": " saat",
+     "start": 37.88,
+     "end": 38.04
+    },
+    {
+     "word": " ban",
+     "start": 38.04,
+     "end": 38.28
+    },
+    {
+     "word": " dingin.",
+     "start": 38.28,
+     "end": 38.68
+    }
+   ]
+  },
+  {
+   "start": 39.0,
+   "end": 41.26,
+   "text": "Ikuti stiker di pintu mobil, bukan tebakan.",
+   "words": [
+    {
+     "word": " Ikuti",
+     "start": 39.0,
+     "end": 39.28
+    },
+    {
+     "word": " stiker",
+     "start": 39.28,
+     "end": 39.62
+    },
+    {
+     "word": " di",
+     "start": 39.62,
+     "end": 39.78
+    },
+    {
+     "word": " pintu",
+     "start": 39.78,
+     "end": 40.06
+    },
+    {
+     "word": " mobil,",
+     "start": 40.06,
+     "end": 40.36
+    },
+    {
+     "word": " bukan",
+     "start": 40.66,
+     "end": 40.86
+    },
+    {
+     "word": " tebakan.",
+     "start": 40.86,
+     "end": 41.26
+    }
+   ]
+  },
+  {
+   "start": 41.92,
+   "end": 45.2,
+   "text": "Lo tim kurang angin sebelum tol atau tim ikut stiker pintu?",
+   "words": [
+    {
+     "word": " Lo",
+     "start": 41.92,
+     "end": 42.14
+    },
+    {
+     "word": " tim",
+     "start": 42.14,
+     "end": 42.42
+    },
+    {
+     "word": " kurang",
+     "start": 42.42,
+     "end": 42.76
+    },
+    {
+     "word": " angin",
+     "start": 42.76,
+     "end": 43.1
+    },
+    {
+     "word": " sebelum",
+     "start": 43.1,
+     "end": 43.46
+    },
+    {
+     "word": " tol",
+     "start": 43.46,
+     "end": 43.76
+    },
+    {
+     "word": " atau",
+     "start": 43.76,
+     "end": 43.98
+    },
+    {
+     "word": " tim",
+     "start": 43.98,
+     "end": 44.36
+    },
+    {
+     "word": " ikut",
+     "start": 44.36,
+     "end": 44.6
+    },
+    {
+     "word": " stiker",
+     "start": 44.6,
+     "end": 44.82
+    },
+    {
+     "word": " pintu?",
+     "start": 44.82,
+     "end": 45.2
+    }
+   ]
+  },
+  {
+   "start": 45.58,
+   "end": 46.48,
+   "text": "Ceritain di komentar.",
+   "words": [
+    {
+     "word": " Ceritain",
+     "start": 45.58,
+     "end": 45.98
+    },
+    {
+     "word": " di",
+     "start": 45.98,
+     "end": 46.12
+    },
+    {
+     "word": " komentar.",
+     "start": 46.12,
+     "end": 46.48
+    }
+   ]
+  },
+  {
+   "start": 47.06,
+   "end": 48.84,
+   "text": "Jangan lupa like, komen, dan follow.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 47.06,
+     "end": 47.16
+    },
+    {
+     "word": " lupa",
+     "start": 47.16,
+     "end": 47.34
+    },
+    {
+     "word": " like,",
+     "start": 47.34,
+     "end": 47.56
+    },
+    {
+     "word": " komen,",
+     "start": 47.96,
+     "end": 48.08
+    },
+    {
+     "word": " dan",
+     "start": 48.5,
+     "end": 48.58
+    },
+    {
+     "word": " follow.",
+     "start": 48.58,
+     "end": 48.84
+    }
+   ]
+  }
+ ]
+}

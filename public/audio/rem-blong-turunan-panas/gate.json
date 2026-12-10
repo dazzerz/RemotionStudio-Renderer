@@ -1,0 +1,924 @@
+{
+ "audio_sec": 53.59,
+ "verdict": "LOLOS",
+ "bad": [],
+ "per_sentence": [
+  {
+   "i": 1,
+   "sentence": "Rem diinjak terus, malah blong.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 0.0,
+   "span_end": 2.08,
+   "span_sec": 2.08,
+   "sec_per_word": 0.42,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 2,
+   "sentence": "Bukan karena remnya tiba tiba rusak.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 2.76,
+   "span_end": 4.52,
+   "span_sec": 1.76,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 3,
+   "sentence": "Di turunan panjang, kampas dan cakram kepanasan.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 5.14,
+   "span_end": 7.96,
+   "span_sec": 2.82,
+   "sec_per_word": 0.4,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 4,
+   "sentence": "Riset mobil penumpang mencatat gesekan rem mulai memudar di kisaran tiga ratus sampai tiga ratus lima puluh derajat Celsius.",
+   "cov": 1.0,
+   "hit": 19,
+   "total": 19,
+   "span_start": 8.68,
+   "span_end": 15.44,
+   "span_sec": 6.76,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 5,
+   "sentence": "Pedal ditekan makin dalam, mobil tetap meluncur.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 16.12,
+   "span_end": 19.02,
+   "span_sec": 2.9,
+   "sec_per_word": 0.41,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 6,
+   "sentence": "Yang harus menahan mobil itu mesin.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 19.78,
+   "span_end": 21.82,
+   "span_sec": 2.04,
+   "sec_per_word": 0.34,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 7,
+   "sentence": "Turunkan gigi sebelum turunan dimulai, biar engine brake bekerja.",
+   "cov": 1.0,
+   "hit": 9,
+   "total": 9,
+   "span_start": 22.46,
+   "span_end": 25.94,
+   "span_sec": 3.48,
+   "sec_per_word": 0.39,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 8,
+   "sentence": "Di mobil matic, pakai mode manual atau gigi rendah yang tersedia.",
+   "cov": 0.91,
+   "hit": 10,
+   "total": 11,
+   "span_start": 26.54,
+   "span_end": 29.76,
+   "span_sec": 3.22,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 9,
+   "sentence": "Rem dipakai sebentar untuk mengurangi kecepatan, lalu lepas supaya sempat dingin.",
+   "cov": 1.0,
+   "hit": 11,
+   "total": 11,
+   "span_start": 30.54,
+   "span_end": 34.9,
+   "span_sec": 4.36,
+   "sec_per_word": 0.4,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 10,
+   "sentence": "Manual FMCSA menyebut rem hanya pelengkap di turunan, bukan penahan utama.",
+   "cov": 1.0,
+   "hit": 11,
+   "total": 11,
+   "span_start": 35.38,
+   "span_end": 40.08,
+   "span_sec": 4.7,
+   "sec_per_word": 0.43,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 11,
+   "sentence": "Kalau pedal terasa lembek atau bau gosong, menepi dan dinginkan.",
+   "cov": 1.0,
+   "hit": 10,
+   "total": 10,
+   "span_start": 40.54,
+   "span_end": 44.46,
+   "span_sec": 3.92,
+   "sec_per_word": 0.39,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 12,
+   "sentence": "Jangan siram air.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 44.98,
+   "span_end": 45.82,
+   "span_sec": 0.84,
+   "sec_per_word": 0.28,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 13,
+   "sentence": "Lo tim injak rem terus atau tim turun gigi?",
+   "cov": 1.0,
+   "hit": 9,
+   "total": 9,
+   "span_start": 46.56,
+   "span_end": 48.78,
+   "span_sec": 2.22,
+   "sec_per_word": 0.25,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 14,
+   "sentence": "Ceritain di komentar.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 49.24,
+   "span_end": 50.1,
+   "span_sec": 0.86,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 15,
+   "sentence": "Jangan lupa Like, Komen, dan Follow.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 50.88,
+   "span_end": 53.38,
+   "span_sec": 2.5,
+   "sec_per_word": 0.42,
+   "fits": true,
+   "ok": true
+  }
+ ],
+ "transcript": "Rem diinjak terus, malah blong. Bukan karena remnya tiba-tiba rusak. Di turunan panjang, kampas dan cakram kepanasan. Reset mobil penumpang mencatat, gesekan rem mulai memudar di kisaran 300 sampai 350 derajat selsyus. Pedal ditekan makin dalam, mobil tetap meluncur. Yang harus menahan mobil itu, mesin. Turunkan gigi sebelum turunan dimulai, biar engine brake bekerja. Di mobil metik, pakai mode manual atau gigi rendah yang tersedia. Rem dipakai sebentar untuk mengurangi kecepatan, lalu lepas supaya sempat tinggin. Manual FMSCA menyebut rem hanya pelengkap di turunan, bukan penahan utama. Kalau pedal terasa lembek atau bau gosong, menepi dan dinginkan. Jangan si ram air. Lo tim injak rem terus atau tim turun gigi? Ceritain di komentar. Jangan lupa like, komen dan follow.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.08,
+   "text": "Rem diinjak terus, malah blong.",
+   "words": [
+    {
+     "word": " Rem",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "word": " diinjak",
+     "start": 0.26,
+     "end": 0.7
+    },
+    {
+     "word": " terus,",
+     "start": 0.7,
+     "end": 1.06
+    },
+    {
+     "word": " malah",
+     "start": 1.46,
+     "end": 1.72
+    },
+    {
+     "word": " blong.",
+     "start": 1.72,
+     "end": 2.08
+    }
+   ]
+  },
+  {
+   "start": 2.76,
+   "end": 4.52,
+   "text": "Bukan karena remnya tiba-tiba rusak.",
+   "words": [
+    {
+     "word": " Bukan",
+     "start": 2.76,
+     "end": 3.16
+    },
+    {
+     "word": " karena",
+     "start": 3.16,
+     "end": 3.38
+    },
+    {
+     "word": " remnya",
+     "start": 3.38,
+     "end": 3.72
+    },
+    {
+     "word": " tiba",
+     "start": 3.72,
+     "end": 3.9
+    },
+    {
+     "word": "-tiba",
+     "start": 3.9,
+     "end": 4.08
+    },
+    {
+     "word": " rusak.",
+     "start": 4.08,
+     "end": 4.52
+    }
+   ]
+  },
+  {
+   "start": 5.14,
+   "end": 7.96,
+   "text": "Di turunan panjang, kampas dan cakram kepanasan.",
+   "words": [
+    {
+     "word": " Di",
+     "start": 5.14,
+     "end": 5.34
+    },
+    {
+     "word": " turunan",
+     "start": 5.34,
+     "end": 5.66
+    },
+    {
+     "word": " panjang,",
+     "start": 5.66,
+     "end": 6.08
+    },
+    {
+     "word": " kampas",
+     "start": 6.4,
+     "end": 6.8
+    },
+    {
+     "word": " dan",
+     "start": 6.8,
+     "end": 6.98
+    },
+    {
+     "word": " cakram",
+     "start": 6.98,
+     "end": 7.4
+    },
+    {
+     "word": " kepanasan.",
+     "start": 7.4,
+     "end": 7.96
+    }
+   ]
+  },
+  {
+   "start": 8.68,
+   "end": 10.24,
+   "text": "Reset mobil penumpang mencatat,",
+   "words": [
+    {
+     "word": " Reset",
+     "start": 8.68,
+     "end": 9.06
+    },
+    {
+     "word": " mobil",
+     "start": 9.06,
+     "end": 9.22
+    },
+    {
+     "word": " penumpang",
+     "start": 9.22,
+     "end": 9.72
+    },
+    {
+     "word": " mencatat,",
+     "start": 9.72,
+     "end": 10.24
+    }
+   ]
+  },
+  {
+   "start": 10.48,
+   "end": 15.44,
+   "text": "gesekan rem mulai memudar di kisaran 300 sampai 350 derajat selsyus.",
+   "words": [
+    {
+     "word": " gesekan",
+     "start": 10.48,
+     "end": 10.96
+    },
+    {
+     "word": " rem",
+     "start": 10.96,
+     "end": 11.2
+    },
+    {
+     "word": " mulai",
+     "start": 11.2,
+     "end": 11.58
+    },
+    {
+     "word": " memudar",
+     "start": 11.58,
+     "end": 12.08
+    },
+    {
+     "word": " di",
+     "start": 12.08,
+     "end": 12.24
+    },
+    {
+     "word": " kisaran",
+     "start": 12.24,
+     "end": 12.5
+    },
+    {
+     "word": " 300",
+     "start": 12.5,
+     "end": 13.02
+    },
+    {
+     "word": " sampai",
+     "start": 13.02,
+     "end": 13.48
+    },
+    {
+     "word": " 350",
+     "start": 13.48,
+     "end": 14.0
+    },
+    {
+     "word": " derajat",
+     "start": 14.0,
+     "end": 14.9
+    },
+    {
+     "word": " selsyus.",
+     "start": 14.9,
+     "end": 15.44
+    }
+   ]
+  },
+  {
+   "start": 16.12,
+   "end": 19.02,
+   "text": "Pedal ditekan makin dalam, mobil tetap meluncur.",
+   "words": [
+    {
+     "word": " Pedal",
+     "start": 16.12,
+     "end": 16.54
+    },
+    {
+     "word": " ditekan",
+     "start": 16.54,
+     "end": 16.86
+    },
+    {
+     "word": " makin",
+     "start": 16.86,
+     "end": 17.1
+    },
+    {
+     "word": " dalam,",
+     "start": 17.1,
+     "end": 17.34
+    },
+    {
+     "word": " mobil",
+     "start": 17.78,
+     "end": 18.14
+    },
+    {
+     "word": " tetap",
+     "start": 18.14,
+     "end": 18.58
+    },
+    {
+     "word": " meluncur.",
+     "start": 18.58,
+     "end": 19.02
+    }
+   ]
+  },
+  {
+   "start": 19.78,
+   "end": 21.82,
+   "text": "Yang harus menahan mobil itu, mesin.",
+   "words": [
+    {
+     "word": " Yang",
+     "start": 19.78,
+     "end": 19.98
+    },
+    {
+     "word": " harus",
+     "start": 19.98,
+     "end": 20.24
+    },
+    {
+     "word": " menahan",
+     "start": 20.24,
+     "end": 20.54
+    },
+    {
+     "word": " mobil",
+     "start": 20.54,
+     "end": 20.84
+    },
+    {
+     "word": " itu,",
+     "start": 20.84,
+     "end": 21.14
+    },
+    {
+     "word": " mesin.",
+     "start": 21.5,
+     "end": 21.82
+    }
+   ]
+  },
+  {
+   "start": 22.46,
+   "end": 25.94,
+   "text": "Turunkan gigi sebelum turunan dimulai, biar engine brake bekerja.",
+   "words": [
+    {
+     "word": " Turunkan",
+     "start": 22.46,
+     "end": 22.96
+    },
+    {
+     "word": " gigi",
+     "start": 22.96,
+     "end": 23.3
+    },
+    {
+     "word": " sebelum",
+     "start": 23.3,
+     "end": 23.62
+    },
+    {
+     "word": " turunan",
+     "start": 23.62,
+     "end": 23.94
+    },
+    {
+     "word": " dimulai,",
+     "start": 23.94,
+     "end": 24.4
+    },
+    {
+     "word": " biar",
+     "start": 24.74,
+     "end": 24.98
+    },
+    {
+     "word": " engine",
+     "start": 24.98,
+     "end": 25.26
+    },
+    {
+     "word": " brake",
+     "start": 25.26,
+     "end": 25.48
+    },
+    {
+     "word": " bekerja.",
+     "start": 25.48,
+     "end": 25.94
+    }
+   ]
+  },
+  {
+   "start": 26.54,
+   "end": 29.76,
+   "text": "Di mobil metik, pakai mode manual atau gigi rendah yang tersedia.",
+   "words": [
+    {
+     "word": " Di",
+     "start": 26.54,
+     "end": 26.82
+    },
+    {
+     "word": " mobil",
+     "start": 26.82,
+     "end": 27.02
+    },
+    {
+     "word": " metik,",
+     "start": 27.02,
+     "end": 27.38
+    },
+    {
+     "word": " pakai",
+     "start": 27.74,
+     "end": 27.84
+    },
+    {
+     "word": " mode",
+     "start": 27.84,
+     "end": 28.06
+    },
+    {
+     "word": " manual",
+     "start": 28.06,
+     "end": 28.44
+    },
+    {
+     "word": " atau",
+     "start": 28.44,
+     "end": 28.76
+    },
+    {
+     "word": " gigi",
+     "start": 28.76,
+     "end": 28.98
+    },
+    {
+     "word": " rendah",
+     "start": 28.98,
+     "end": 29.28
+    },
+    {
+     "word": " yang",
+     "start": 29.28,
+     "end": 29.4
+    },
+    {
+     "word": " tersedia.",
+     "start": 29.4,
+     "end": 29.76
+    }
+   ]
+  },
+  {
+   "start": 30.64,
+   "end": 33.1,
+   "text": "Rem dipakai sebentar untuk mengurangi kecepatan,",
+   "words": [
+    {
+     "word": " Rem",
+     "start": 30.54,
+     "end": 30.86
+    },
+    {
+     "word": " dipakai",
+     "start": 30.86,
+     "end": 31.28
+    },
+    {
+     "word": " sebentar",
+     "start": 31.28,
+     "end": 31.64
+    },
+    {
+     "word": " untuk",
+     "start": 31.64,
+     "end": 32.0
+    },
+    {
+     "word": " mengurangi",
+     "start": 32.0,
+     "end": 32.44
+    },
+    {
+     "word": " kecepatan,",
+     "start": 32.44,
+     "end": 33.1
+    }
+   ]
+  },
+  {
+   "start": 33.3,
+   "end": 34.9,
+   "text": "lalu lepas supaya sempat tinggin.",
+   "words": [
+    {
+     "word": " lalu",
+     "start": 33.3,
+     "end": 33.6
+    },
+    {
+     "word": " lepas",
+     "start": 33.6,
+     "end": 33.94
+    },
+    {
+     "word": " supaya",
+     "start": 33.94,
+     "end": 34.26
+    },
+    {
+     "word": " sempat",
+     "start": 34.26,
+     "end": 34.56
+    },
+    {
+     "word": " tinggin.",
+     "start": 34.56,
+     "end": 34.9
+    }
+   ]
+  },
+  {
+   "start": 35.38,
+   "end": 40.08,
+   "text": "Manual FMSCA menyebut rem hanya pelengkap di turunan, bukan penahan utama.",
+   "words": [
+    {
+     "word": " Manual",
+     "start": 35.38,
+     "end": 35.9
+    },
+    {
+     "word": " FMSCA",
+     "start": 35.9,
+     "end": 36.84
+    },
+    {
+     "word": " menyebut",
+     "start": 36.84,
+     "end": 37.28
+    },
+    {
+     "word": " rem",
+     "start": 37.28,
+     "end": 37.54
+    },
+    {
+     "word": " hanya",
+     "start": 37.54,
+     "end": 37.82
+    },
+    {
+     "word": " pelengkap",
+     "start": 37.82,
+     "end": 38.34
+    },
+    {
+     "word": " di",
+     "start": 38.34,
+     "end": 38.52
+    },
+    {
+     "word": " turunan,",
+     "start": 38.52,
+     "end": 38.92
+    },
+    {
+     "word": " bukan",
+     "start": 39.1,
+     "end": 39.32
+    },
+    {
+     "word": " penahan",
+     "start": 39.32,
+     "end": 39.68
+    },
+    {
+     "word": " utama.",
+     "start": 39.68,
+     "end": 40.08
+    }
+   ]
+  },
+  {
+   "start": 40.54,
+   "end": 44.46,
+   "text": "Kalau pedal terasa lembek atau bau gosong, menepi dan dinginkan.",
+   "words": [
+    {
+     "word": " Kalau",
+     "start": 40.54,
+     "end": 41.02
+    },
+    {
+     "word": " pedal",
+     "start": 41.02,
+     "end": 41.32
+    },
+    {
+     "word": " terasa",
+     "start": 41.32,
+     "end": 41.6
+    },
+    {
+     "word": " lembek",
+     "start": 41.6,
+     "end": 41.94
+    },
+    {
+     "word": " atau",
+     "start": 41.94,
+     "end": 42.22
+    },
+    {
+     "word": " bau",
+     "start": 42.22,
+     "end": 42.4
+    },
+    {
+     "word": " gosong,",
+     "start": 42.4,
+     "end": 42.84
+    },
+    {
+     "word": " menepi",
+     "start": 43.16,
+     "end": 43.72
+    },
+    {
+     "word": " dan",
+     "start": 43.72,
+     "end": 43.92
+    },
+    {
+     "word": " dinginkan.",
+     "start": 43.92,
+     "end": 44.46
+    }
+   ]
+  },
+  {
+   "start": 44.98,
+   "end": 45.82,
+   "text": "Jangan si ram air.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 44.98,
+     "end": 45.26
+    },
+    {
+     "word": " si",
+     "start": 45.26,
+     "end": 45.46
+    },
+    {
+     "word": " ram",
+     "start": 45.46,
+     "end": 45.58
+    },
+    {
+     "word": " air.",
+     "start": 45.58,
+     "end": 45.82
+    }
+   ]
+  },
+  {
+   "start": 46.56,
+   "end": 48.78,
+   "text": "Lo tim injak rem terus atau tim turun gigi?",
+   "words": [
+    {
+     "word": " Lo",
+     "start": 46.56,
+     "end": 46.8
+    },
+    {
+     "word": " tim",
+     "start": 46.8,
+     "end": 47.0
+    },
+    {
+     "word": " injak",
+     "start": 47.0,
+     "end": 47.3
+    },
+    {
+     "word": " rem",
+     "start": 47.3,
+     "end": 47.44
+    },
+    {
+     "word": " terus",
+     "start": 47.44,
+     "end": 47.66
+    },
+    {
+     "word": " atau",
+     "start": 47.66,
+     "end": 48.06
+    },
+    {
+     "word": " tim",
+     "start": 48.06,
+     "end": 48.26
+    },
+    {
+     "word": " turun",
+     "start": 48.26,
+     "end": 48.48
+    },
+    {
+     "word": " gigi?",
+     "start": 48.48,
+     "end": 48.78
+    }
+   ]
+  },
+  {
+   "start": 49.24,
+   "end": 50.1,
+   "text": "Ceritain di komentar.",
+   "words": [
+    {
+     "word": " Ceritain",
+     "start": 49.24,
+     "end": 49.64
+    },
+    {
+     "word": " di",
+     "start": 49.64,
+     "end": 49.78
+    },
+    {
+     "word": " komentar.",
+     "start": 49.78,
+     "end": 50.1
+    }
+   ]
+  },
+  {
+   "start": 50.88,
+   "end": 53.38,
+   "text": "Jangan lupa like, komen dan follow.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 50.88,
+     "end": 51.04
+    },
+    {
+     "word": " lupa",
+     "start": 51.04,
+     "end": 51.3
+    },
+    {
+     "word": " like,",
+     "start": 51.3,
+     "end": 51.94
+    },
+    {
+     "word": " komen",
+     "start": 52.46,
+     "end": 52.6
+    },
+    {
+     "word": " dan",
+     "start": 52.6,
+     "end": 53.1
+    },
+    {
+     "word": " follow.",
+     "start": 53.1,
+     "end": 53.38
+    }
+   ]
+  }
+ ]
+}

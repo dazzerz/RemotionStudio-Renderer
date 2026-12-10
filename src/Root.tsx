@@ -206,6 +206,10 @@ import {
   SikatGigiDekatKlosetExplainer,
   CottonBudExplainer,
   LensaKontakExplainer,
+  BanKurangAnginExplainer,
+  RemBlongExplainer,
+  BlindSpotTrukExplainer,
+  RadiatorPanasExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1735,6 +1739,38 @@ export const RemotionRoot: React.FC = () => {
           id="LensaKontakExplainer"
           component={LensaKontakExplainer}
           durationInFrames={1762}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="BanKurangAnginExplainer"
+          component={BanKurangAnginExplainer}
+          durationInFrames={1471}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="RemBlongExplainer"
+          component={RemBlongExplainer}
+          durationInFrames={1608}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="BlindSpotTrukExplainer"
+          component={BlindSpotTrukExplainer}
+          durationInFrames={1438}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="RadiatorPanasExplainer"
+          component={RadiatorPanasExplainer}
+          durationInFrames={1494}
           fps={30}
           width={1080}
           height={1920}

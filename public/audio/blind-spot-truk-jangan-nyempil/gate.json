@@ -1,0 +1,967 @@
+{
+ "audio_sec": 47.91,
+ "verdict": "LOLOS",
+ "bad": [],
+ "per_sentence": [
+  {
+   "i": 1,
+   "sentence": "Di samping truk, lo bisa hilang.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 0.0,
+   "span_end": 2.0,
+   "span_sec": 2.0,
+   "sec_per_word": 0.33,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 2,
+   "sentence": "Sopirnya bukan cuek, dia memang tidak melihat lo.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 2.52,
+   "span_end": 4.92,
+   "span_sec": 2.4,
+   "sec_per_word": 0.3,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 3,
+   "sentence": "Truk besar punya titik buta di empat sisi.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 5.5,
+   "span_end": 8.1,
+   "span_sec": 2.6,
+   "sec_per_word": 0.32,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 4,
+   "sentence": "Di depan kapnya, mobil bisa hilang sampai enam meter.",
+   "cov": 1.0,
+   "hit": 9,
+   "total": 9,
+   "span_start": 8.78,
+   "span_end": 11.6,
+   "span_sec": 2.82,
+   "sec_per_word": 0.31,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 5,
+   "sentence": "Di belakang bak, sopir juga tidak bisa melihat lo.",
+   "cov": 1.0,
+   "hit": 9,
+   "total": 9,
+   "span_start": 12.22,
+   "span_end": 14.6,
+   "span_sec": 2.38,
+   "sec_per_word": 0.26,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 6,
+   "sentence": "Sisi kiri truk Indonesia paling luas titik butanya.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 15.18,
+   "span_end": 18.4,
+   "span_sec": 3.22,
+   "sec_per_word": 0.4,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 7,
+   "sentence": "Zona itu bisa melebar sampai tiga lajur.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 18.96,
+   "span_end": 21.02,
+   "span_sec": 2.06,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 8,
+   "sentence": "Motor yang nyempil di kiri bisa hilang total.",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 21.68,
+   "span_end": 24.3,
+   "span_sec": 2.62,
+   "sec_per_word": 0.33,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 9,
+   "sentence": "Apalagi saat truk mulai belok kiri.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 24.86,
+   "span_end": 26.82,
+   "span_sec": 1.96,
+   "sec_per_word": 0.33,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 10,
+   "sentence": "Ban belakangnya menyapu area yang tadi kosong.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 26.82,
+   "span_end": 29.68,
+   "span_sec": 2.86,
+   "sec_per_word": 0.41,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 11,
+   "sentence": "Aturan gampangnya begini.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 30.1,
+   "span_end": 31.52,
+   "span_sec": 1.42,
+   "sec_per_word": 0.47,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 12,
+   "sentence": "Kalau lo tidak melihat spion sopir, anggap sopir juga tidak melihat lo.",
+   "cov": 1.0,
+   "hit": 12,
+   "total": 12,
+   "span_start": 31.86,
+   "span_end": 36.32,
+   "span_sec": 4.46,
+   "sec_per_word": 0.37,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 13,
+   "sentence": "Jangan berlama lama sejajar dengan badan truk.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 36.9,
+   "span_end": 39.18,
+   "span_sec": 2.28,
+   "sec_per_word": 0.33,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 14,
+   "sentence": "Mundur atau lewati sekalian dengan aman.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 39.42,
+   "span_end": 41.58,
+   "span_sec": 2.16,
+   "sec_per_word": 0.36,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 15,
+   "sentence": "Lo pernah nyempil di kiri truk pas belok?",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 42.3,
+   "span_end": 44.26,
+   "span_sec": 1.96,
+   "sec_per_word": 0.25,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 16,
+   "sentence": "Ceritain di komentar.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 44.72,
+   "span_end": 45.44,
+   "span_sec": 0.72,
+   "sec_per_word": 0.24,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 17,
+   "sentence": "Jangan lupa Like, Komen, dan Follow.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 45.96,
+   "span_end": 47.78,
+   "span_sec": 1.82,
+   "sec_per_word": 0.3,
+   "fits": true,
+   "ok": true
+  }
+ ],
+ "transcript": "Di samping trek, lo bisa hilang. Sopirnya bukan cuwek, dia memang tidak melihat lo. Trek besar punya titik buta di empat sisi. Di depan kapnya, mobil bisa hilang sampai 6 meter. Di belakang bak, sopir juga tidak bisa melihat lo. Sisi kiri trek Indonesia paling luas titik butanya. Zona itu bisa melebar sampai 3 lajur. Motor yang nyempil di kiri bisa hilang total. Apalagi saat trek mulai balok kiri, ban belakangnya menyapu area yang tadi kosong. Aturan gampangnya begini. Kalau lo tidak melihat spyon sopir, anggap sopir juga tidak melihat lo. Jangan berlama-lama sejajar dengan badan trek. Mundur atau lewati sekalian dengan aman. Lo pernah nyempil di kiri trek pas balok? Cerita ini di komentar. Jangan lupa like, komen dan follow.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "Di samping trek, lo bisa hilang.",
+   "words": [
+    {
+     "word": " Di",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": " samping",
+     "start": 0.16,
+     "end": 0.56
+    },
+    {
+     "word": " trek,",
+     "start": 0.56,
+     "end": 0.9
+    },
+    {
+     "word": " lo",
+     "start": 1.06,
+     "end": 1.26
+    },
+    {
+     "word": " bisa",
+     "start": 1.26,
+     "end": 1.52
+    },
+    {
+     "word": " hilang.",
+     "start": 1.52,
+     "end": 2.0
+    }
+   ]
+  },
+  {
+   "start": 2.52,
+   "end": 4.92,
+   "text": "Sopirnya bukan cuwek, dia memang tidak melihat lo.",
+   "words": [
+    {
+     "word": " Sopirnya",
+     "start": 2.52,
+     "end": 2.86
+    },
+    {
+     "word": " bukan",
+     "start": 2.86,
+     "end": 3.02
+    },
+    {
+     "word": " cuwek,",
+     "start": 3.02,
+     "end": 3.62
+    },
+    {
+     "word": " dia",
+     "start": 3.84,
+     "end": 3.96
+    },
+    {
+     "word": " memang",
+     "start": 3.96,
+     "end": 4.14
+    },
+    {
+     "word": " tidak",
+     "start": 4.14,
+     "end": 4.36
+    },
+    {
+     "word": " melihat",
+     "start": 4.36,
+     "end": 4.74
+    },
+    {
+     "word": " lo.",
+     "start": 4.74,
+     "end": 4.92
+    }
+   ]
+  },
+  {
+   "start": 5.5,
+   "end": 8.1,
+   "text": "Trek besar punya titik buta di empat sisi.",
+   "words": [
+    {
+     "word": " Trek",
+     "start": 5.5,
+     "end": 5.86
+    },
+    {
+     "word": " besar",
+     "start": 5.86,
+     "end": 6.14
+    },
+    {
+     "word": " punya",
+     "start": 6.14,
+     "end": 6.62
+    },
+    {
+     "word": " titik",
+     "start": 6.62,
+     "end": 6.94
+    },
+    {
+     "word": " buta",
+     "start": 6.94,
+     "end": 7.28
+    },
+    {
+     "word": " di",
+     "start": 7.28,
+     "end": 7.44
+    },
+    {
+     "word": " empat",
+     "start": 7.44,
+     "end": 7.78
+    },
+    {
+     "word": " sisi.",
+     "start": 7.78,
+     "end": 8.1
+    }
+   ]
+  },
+  {
+   "start": 8.78,
+   "end": 11.6,
+   "text": "Di depan kapnya, mobil bisa hilang sampai 6 meter.",
+   "words": [
+    {
+     "word": " Di",
+     "start": 8.78,
+     "end": 8.94
+    },
+    {
+     "word": " depan",
+     "start": 8.94,
+     "end": 9.14
+    },
+    {
+     "word": " kapnya,",
+     "start": 9.14,
+     "end": 9.62
+    },
+    {
+     "word": " mobil",
+     "start": 9.96,
+     "end": 10.2
+    },
+    {
+     "word": " bisa",
+     "start": 10.2,
+     "end": 10.48
+    },
+    {
+     "word": " hilang",
+     "start": 10.48,
+     "end": 10.82
+    },
+    {
+     "word": " sampai",
+     "start": 10.82,
+     "end": 11.12
+    },
+    {
+     "word": " 6",
+     "start": 11.12,
+     "end": 11.36
+    },
+    {
+     "word": " meter.",
+     "start": 11.36,
+     "end": 11.6
+    }
+   ]
+  },
+  {
+   "start": 12.22,
+   "end": 14.6,
+   "text": "Di belakang bak, sopir juga tidak bisa melihat lo.",
+   "words": [
+    {
+     "word": " Di",
+     "start": 12.22,
+     "end": 12.34
+    },
+    {
+     "word": " belakang",
+     "start": 12.34,
+     "end": 12.66
+    },
+    {
+     "word": " bak,",
+     "start": 12.66,
+     "end": 12.86
+    },
+    {
+     "word": " sopir",
+     "start": 13.14,
+     "end": 13.52
+    },
+    {
+     "word": " juga",
+     "start": 13.52,
+     "end": 13.7
+    },
+    {
+     "word": " tidak",
+     "start": 13.7,
+     "end": 13.86
+    },
+    {
+     "word": " bisa",
+     "start": 13.86,
+     "end": 14.06
+    },
+    {
+     "word": " melihat",
+     "start": 14.06,
+     "end": 14.4
+    },
+    {
+     "word": " lo.",
+     "start": 14.4,
+     "end": 14.6
+    }
+   ]
+  },
+  {
+   "start": 15.18,
+   "end": 18.4,
+   "text": "Sisi kiri trek Indonesia paling luas titik butanya.",
+   "words": [
+    {
+     "word": " Sisi",
+     "start": 15.18,
+     "end": 15.52
+    },
+    {
+     "word": " kiri",
+     "start": 15.52,
+     "end": 15.78
+    },
+    {
+     "word": " trek",
+     "start": 15.78,
+     "end": 16.08
+    },
+    {
+     "word": " Indonesia",
+     "start": 16.08,
+     "end": 16.4
+    },
+    {
+     "word": " paling",
+     "start": 16.4,
+     "end": 17.2
+    },
+    {
+     "word": " luas",
+     "start": 17.2,
+     "end": 17.7
+    },
+    {
+     "word": " titik",
+     "start": 17.7,
+     "end": 18.0
+    },
+    {
+     "word": " butanya.",
+     "start": 18.0,
+     "end": 18.4
+    }
+   ]
+  },
+  {
+   "start": 18.96,
+   "end": 21.02,
+   "text": "Zona itu bisa melebar sampai 3 lajur.",
+   "words": [
+    {
+     "word": " Zona",
+     "start": 18.96,
+     "end": 19.24
+    },
+    {
+     "word": " itu",
+     "start": 19.24,
+     "end": 19.48
+    },
+    {
+     "word": " bisa",
+     "start": 19.48,
+     "end": 19.64
+    },
+    {
+     "word": " melebar",
+     "start": 19.64,
+     "end": 20.02
+    },
+    {
+     "word": " sampai",
+     "start": 20.02,
+     "end": 20.26
+    },
+    {
+     "word": " 3",
+     "start": 20.26,
+     "end": 20.5
+    },
+    {
+     "word": " lajur.",
+     "start": 20.5,
+     "end": 21.02
+    }
+   ]
+  },
+  {
+   "start": 21.68,
+   "end": 24.3,
+   "text": "Motor yang nyempil di kiri bisa hilang total.",
+   "words": [
+    {
+     "word": " Motor",
+     "start": 21.68,
+     "end": 22.08
+    },
+    {
+     "word": " yang",
+     "start": 22.08,
+     "end": 22.36
+    },
+    {
+     "word": " nyempil",
+     "start": 22.36,
+     "end": 22.86
+    },
+    {
+     "word": " di",
+     "start": 22.86,
+     "end": 23.06
+    },
+    {
+     "word": " kiri",
+     "start": 23.06,
+     "end": 23.38
+    },
+    {
+     "word": " bisa",
+     "start": 23.38,
+     "end": 23.72
+    },
+    {
+     "word": " hilang",
+     "start": 23.72,
+     "end": 23.98
+    },
+    {
+     "word": " total.",
+     "start": 23.98,
+     "end": 24.3
+    }
+   ]
+  },
+  {
+   "start": 24.86,
+   "end": 26.82,
+   "text": "Apalagi saat trek mulai balok kiri,",
+   "words": [
+    {
+     "word": " Apalagi",
+     "start": 24.86,
+     "end": 25.44
+    },
+    {
+     "word": " saat",
+     "start": 25.44,
+     "end": 25.66
+    },
+    {
+     "word": " trek",
+     "start": 25.66,
+     "end": 25.94
+    },
+    {
+     "word": " mulai",
+     "start": 25.94,
+     "end": 26.26
+    },
+    {
+     "word": " balok",
+     "start": 26.26,
+     "end": 26.5
+    },
+    {
+     "word": " kiri,",
+     "start": 26.5,
+     "end": 26.82
+    }
+   ]
+  },
+  {
+   "start": 26.82,
+   "end": 29.68,
+   "text": "ban belakangnya menyapu area yang tadi kosong.",
+   "words": [
+    {
+     "word": " ban",
+     "start": 26.82,
+     "end": 27.38
+    },
+    {
+     "word": " belakangnya",
+     "start": 27.38,
+     "end": 27.94
+    },
+    {
+     "word": " menyapu",
+     "start": 27.94,
+     "end": 28.36
+    },
+    {
+     "word": " area",
+     "start": 28.36,
+     "end": 28.6
+    },
+    {
+     "word": " yang",
+     "start": 28.6,
+     "end": 28.86
+    },
+    {
+     "word": " tadi",
+     "start": 28.86,
+     "end": 29.02
+    },
+    {
+     "word": " kosong.",
+     "start": 29.02,
+     "end": 29.68
+    }
+   ]
+  },
+  {
+   "start": 30.1,
+   "end": 31.52,
+   "text": "Aturan gampangnya begini.",
+   "words": [
+    {
+     "word": " Aturan",
+     "start": 30.1,
+     "end": 30.7
+    },
+    {
+     "word": " gampangnya",
+     "start": 30.7,
+     "end": 31.12
+    },
+    {
+     "word": " begini.",
+     "start": 31.12,
+     "end": 31.52
+    }
+   ]
+  },
+  {
+   "start": 31.86,
+   "end": 33.86,
+   "text": "Kalau lo tidak melihat spyon sopir,",
+   "words": [
+    {
+     "word": " Kalau",
+     "start": 31.86,
+     "end": 32.08
+    },
+    {
+     "word": " lo",
+     "start": 32.08,
+     "end": 32.3
+    },
+    {
+     "word": " tidak",
+     "start": 32.3,
+     "end": 32.56
+    },
+    {
+     "word": " melihat",
+     "start": 32.56,
+     "end": 33.0
+    },
+    {
+     "word": " spyon",
+     "start": 33.0,
+     "end": 33.36
+    },
+    {
+     "word": " sopir,",
+     "start": 33.36,
+     "end": 33.86
+    }
+   ]
+  },
+  {
+   "start": 34.1,
+   "end": 36.32,
+   "text": "anggap sopir juga tidak melihat lo.",
+   "words": [
+    {
+     "word": " anggap",
+     "start": 34.1,
+     "end": 34.5
+    },
+    {
+     "word": " sopir",
+     "start": 34.5,
+     "end": 34.88
+    },
+    {
+     "word": " juga",
+     "start": 34.88,
+     "end": 35.1
+    },
+    {
+     "word": " tidak",
+     "start": 35.1,
+     "end": 35.5
+    },
+    {
+     "word": " melihat",
+     "start": 35.5,
+     "end": 36.04
+    },
+    {
+     "word": " lo.",
+     "start": 36.04,
+     "end": 36.32
+    }
+   ]
+  },
+  {
+   "start": 36.9,
+   "end": 39.18,
+   "text": "Jangan berlama-lama sejajar dengan badan trek.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 36.9,
+     "end": 37.28
+    },
+    {
+     "word": " berlama",
+     "start": 37.28,
+     "end": 37.6
+    },
+    {
+     "word": "-lama",
+     "start": 37.6,
+     "end": 37.8
+    },
+    {
+     "word": " sejajar",
+     "start": 37.8,
+     "end": 38.42
+    },
+    {
+     "word": " dengan",
+     "start": 38.42,
+     "end": 38.58
+    },
+    {
+     "word": " badan",
+     "start": 38.58,
+     "end": 38.9
+    },
+    {
+     "word": " trek.",
+     "start": 38.9,
+     "end": 39.18
+    }
+   ]
+  },
+  {
+   "start": 39.42,
+   "end": 41.58,
+   "text": "Mundur atau lewati sekalian dengan aman.",
+   "words": [
+    {
+     "word": " Mundur",
+     "start": 39.42,
+     "end": 40.02
+    },
+    {
+     "word": " atau",
+     "start": 40.02,
+     "end": 40.28
+    },
+    {
+     "word": " lewati",
+     "start": 40.28,
+     "end": 40.6
+    },
+    {
+     "word": " sekalian",
+     "start": 40.6,
+     "end": 41.06
+    },
+    {
+     "word": " dengan",
+     "start": 41.06,
+     "end": 41.3
+    },
+    {
+     "word": " aman.",
+     "start": 41.3,
+     "end": 41.58
+    }
+   ]
+  },
+  {
+   "start": 42.3,
+   "end": 44.26,
+   "text": "Lo pernah nyempil di kiri trek pas balok?",
+   "words": [
+    {
+     "word": " Lo",
+     "start": 42.3,
+     "end": 42.56
+    },
+    {
+     "word": " pernah",
+     "start": 42.56,
+     "end": 42.76
+    },
+    {
+     "word": " nyempil",
+     "start": 42.76,
+     "end": 43.1
+    },
+    {
+     "word": " di",
+     "start": 43.1,
+     "end": 43.24
+    },
+    {
+     "word": " kiri",
+     "start": 43.24,
+     "end": 43.46
+    },
+    {
+     "word": " trek",
+     "start": 43.46,
+     "end": 43.76
+    },
+    {
+     "word": " pas",
+     "start": 43.76,
+     "end": 43.96
+    },
+    {
+     "word": " balok?",
+     "start": 43.96,
+     "end": 44.26
+    }
+   ]
+  },
+  {
+   "start": 44.72,
+   "end": 45.44,
+   "text": "Cerita ini di komentar.",
+   "words": [
+    {
+     "word": " Cerita",
+     "start": 44.72,
+     "end": 45.02
+    },
+    {
+     "word": " ini",
+     "start": 45.02,
+     "end": 45.12
+    },
+    {
+     "word": " di",
+     "start": 45.12,
+     "end": 45.2
+    },
+    {
+     "word": " komentar.",
+     "start": 45.2,
+     "end": 45.44
+    }
+   ]
+  },
+  {
+   "start": 45.96,
+   "end": 47.78,
+   "text": "Jangan lupa like, komen dan follow.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 45.96,
+     "end": 46.14
+    },
+    {
+     "word": " lupa",
+     "start": 46.14,
+     "end": 46.32
+    },
+    {
+     "word": " like,",
+     "start": 46.32,
+     "end": 46.56
+    },
+    {
+     "word": " komen",
+     "start": 47.02,
+     "end": 47.12
+    },
+    {
+     "word": " dan",
+     "start": 47.12,
+     "end": 47.54
+    },
+    {
+     "word": " follow.",
+     "start": 47.54,
+     "end": 47.78
+    }
+   ]
+  }
+ ]
+}
