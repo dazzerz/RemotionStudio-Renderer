@@ -1,0 +1,886 @@
+{
+ "audio_sec": 49.83,
+ "verdict": "LOLOS",
+ "bad": [],
+ "per_sentence": [
+  {
+   "i": 1,
+   "sentence": "Spons lo bisa jadi sarang bakteri.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 0.0,
+   "span_end": 1.88,
+   "span_sec": 1.88,
+   "sec_per_word": 0.31,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 2,
+   "sentence": "Benda buat bersih-bersih, isinya malah kotor.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 2.5,
+   "span_end": 5.1,
+   "span_sec": 2.6,
+   "sec_per_word": 0.37,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 3,
+   "sentence": "Pori spons menahan air dan sisa makanan.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 5.72,
+   "span_end": 8.16,
+   "span_sec": 2.44,
+   "sec_per_word": 0.35,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 4,
+   "sentence": "Itu rumah yang nyaman buat bakteri berkembang.",
+   "cov": 1.0,
+   "hit": 7,
+   "total": 7,
+   "span_start": 8.7,
+   "span_end": 10.88,
+   "span_sec": 2.18,
+   "sec_per_word": 0.31,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 5,
+   "sentence": "Studi di Scientific Reports menemukan kepadatan lokalnya bisa sampai lima puluh empat miliar sel per sentimeter kubik jaringan spons.",
+   "cov": 1.0,
+   "hit": 19,
+   "total": 19,
+   "span_start": 11.52,
+   "span_end": 19.32,
+   "span_sec": 7.8,
+   "sec_per_word": 0.41,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 6,
+   "sentence": "Bakterinya tidak diam di situ.",
+   "cov": 1.0,
+   "hit": 5,
+   "total": 5,
+   "span_start": 19.84,
+   "span_end": 21.24,
+   "span_sec": 1.4,
+   "sec_per_word": 0.28,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 7,
+   "sentence": "Spons yang sama lalu lo gosokkan ke piring berikutnya.",
+   "cov": 0.89,
+   "hit": 8,
+   "total": 9,
+   "span_start": 21.76,
+   "span_end": 24.36,
+   "span_sec": 2.6,
+   "sec_per_word": 0.29,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 8,
+   "sentence": "Jadi bakterinya ikut menyebar.",
+   "cov": 1.0,
+   "hit": 4,
+   "total": 4,
+   "span_start": 24.58,
+   "span_end": 26.36,
+   "span_sec": 1.78,
+   "sec_per_word": 0.45,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 9,
+   "sentence": "Catatan jujurnya, angka itu kepadatan lokal tertinggi, bukan rata-rata semua spons.",
+   "cov": 1.0,
+   "hit": 12,
+   "total": 12,
+   "span_start": 27.02,
+   "span_end": 32.04,
+   "span_sec": 5.02,
+   "sec_per_word": 0.42,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 10,
+   "sentence": "Cara paling masuk akal itu sederhana.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 32.62,
+   "span_end": 34.2,
+   "span_sec": 1.58,
+   "sec_per_word": 0.26,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 11,
+   "sentence": "Peras spons sampai kering setelah dipakai.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 34.92,
+   "span_end": 37.12,
+   "span_sec": 2.2,
+   "sec_per_word": 0.37,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 12,
+   "sentence": "Jangan pakai spons yang sama buat meja dan piring.",
+   "cov": 1.0,
+   "hit": 9,
+   "total": 9,
+   "span_start": 37.5,
+   "span_end": 39.76,
+   "span_sec": 2.26,
+   "sec_per_word": 0.25,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 13,
+   "sentence": "Dan ganti spons secara berkala, jangan tunggu sampai hancur.",
+   "cov": 1.0,
+   "hit": 9,
+   "total": 9,
+   "span_start": 40.26,
+   "span_end": 43.26,
+   "span_sec": 3.0,
+   "sec_per_word": 0.33,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 14,
+   "sentence": "Spons di rumah lo diganti tiap berapa lama?",
+   "cov": 1.0,
+   "hit": 8,
+   "total": 8,
+   "span_start": 43.8,
+   "span_end": 45.82,
+   "span_sec": 2.02,
+   "sec_per_word": 0.25,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 15,
+   "sentence": "Ceritain di komentar.",
+   "cov": 1.0,
+   "hit": 3,
+   "total": 3,
+   "span_start": 46.36,
+   "span_end": 47.26,
+   "span_sec": 0.9,
+   "sec_per_word": 0.3,
+   "fits": true,
+   "ok": true
+  },
+  {
+   "i": 16,
+   "sentence": "Jangan lupa Like, Komen, dan Follow.",
+   "cov": 1.0,
+   "hit": 6,
+   "total": 6,
+   "span_start": 47.72,
+   "span_end": 49.6,
+   "span_sec": 1.88,
+   "sec_per_word": 0.31,
+   "fits": true,
+   "ok": true
+  }
+ ],
+ "transcript": "Sponsor lo bisa jadi sarang bakteri. Benda buat bersih-bersih, isinya malah kotor. Poris sponsor, menahan air dan sisa makanan. Itu rumah yang nyaman buat bakteri berkembang. Studi di Scientific Reports menemukan kepadatan lokalnya bisa sampai 54 miliar sel per centimeter kubik jaringan sponsor. Bakterinya tidak diam di situ. Sponsor yang sama lalu logo sokkan ke piring berikutnya, jadi bakterinya ikut menyebar. Catatan jujurnya, angka itu kepadatan lokal tertinggi, bukan rata-rata semua spons. Cara paling masuk akali itu sederhana. Peras spons sampai kering setelah dipakai, jangan pakai spons yang sama buat meja dan piring, dan ganti spons secara berkala. Jangan tunggu sampai hancur. Spons di rumah lo, diganti tidak berapa lama. Ceritain di komentar. Jangan lupa like, komen, dan follow.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 5.1,
+   "text": "Sponsor lo bisa jadi sarang bakteri. Benda buat bersih-bersih, isinya malah kotor.",
+   "words": [
+    {
+     "word": " Sponsor",
+     "start": 0.0,
+     "end": 0.52
+    },
+    {
+     "word": " lo",
+     "start": 0.52,
+     "end": 0.64
+    },
+    {
+     "word": " bisa",
+     "start": 0.64,
+     "end": 0.88
+    },
+    {
+     "word": " jadi",
+     "start": 0.88,
+     "end": 1.14
+    },
+    {
+     "word": " sarang",
+     "start": 1.14,
+     "end": 1.44
+    },
+    {
+     "word": " bakteri.",
+     "start": 1.44,
+     "end": 1.88
+    },
+    {
+     "word": " Benda",
+     "start": 2.5,
+     "end": 2.94
+    },
+    {
+     "word": " buat",
+     "start": 2.94,
+     "end": 3.16
+    },
+    {
+     "word": " bersih",
+     "start": 3.16,
+     "end": 3.44
+    },
+    {
+     "word": "-bersih,",
+     "start": 3.44,
+     "end": 3.82
+    },
+    {
+     "word": " isinya",
+     "start": 4.14,
+     "end": 4.38
+    },
+    {
+     "word": " malah",
+     "start": 4.38,
+     "end": 4.6
+    },
+    {
+     "word": " kotor.",
+     "start": 4.6,
+     "end": 5.1
+    }
+   ]
+  },
+  {
+   "start": 5.72,
+   "end": 10.88,
+   "text": "Poris sponsor, menahan air dan sisa makanan. Itu rumah yang nyaman buat bakteri berkembang.",
+   "words": [
+    {
+     "word": " Poris",
+     "start": 5.72,
+     "end": 6.14
+    },
+    {
+     "word": " sponsor,",
+     "start": 6.14,
+     "end": 6.54
+    },
+    {
+     "word": " menahan",
+     "start": 6.62,
+     "end": 6.82
+    },
+    {
+     "word": " air",
+     "start": 6.82,
+     "end": 7.22
+    },
+    {
+     "word": " dan",
+     "start": 7.22,
+     "end": 7.46
+    },
+    {
+     "word": " sisa",
+     "start": 7.46,
+     "end": 7.7
+    },
+    {
+     "word": " makanan.",
+     "start": 7.7,
+     "end": 8.16
+    },
+    {
+     "word": " Itu",
+     "start": 8.7,
+     "end": 8.88
+    },
+    {
+     "word": " rumah",
+     "start": 8.88,
+     "end": 9.08
+    },
+    {
+     "word": " yang",
+     "start": 9.08,
+     "end": 9.28
+    },
+    {
+     "word": " nyaman",
+     "start": 9.28,
+     "end": 9.6
+    },
+    {
+     "word": " buat",
+     "start": 9.6,
+     "end": 9.96
+    },
+    {
+     "word": " bakteri",
+     "start": 9.96,
+     "end": 10.36
+    },
+    {
+     "word": " berkembang.",
+     "start": 10.36,
+     "end": 10.88
+    }
+   ]
+  },
+  {
+   "start": 11.52,
+   "end": 19.32,
+   "text": "Studi di Scientific Reports menemukan kepadatan lokalnya bisa sampai 54 miliar sel per centimeter kubik jaringan sponsor.",
+   "words": [
+    {
+     "word": " Studi",
+     "start": 11.52,
+     "end": 12.02
+    },
+    {
+     "word": " di",
+     "start": 12.02,
+     "end": 12.18
+    },
+    {
+     "word": " Scientific",
+     "start": 12.18,
+     "end": 12.5
+    },
+    {
+     "word": " Reports",
+     "start": 12.5,
+     "end": 13.16
+    },
+    {
+     "word": " menemukan",
+     "start": 13.16,
+     "end": 13.66
+    },
+    {
+     "word": " kepadatan",
+     "start": 13.66,
+     "end": 14.2
+    },
+    {
+     "word": " lokalnya",
+     "start": 14.2,
+     "end": 14.8
+    },
+    {
+     "word": " bisa",
+     "start": 14.8,
+     "end": 15.32
+    },
+    {
+     "word": " sampai",
+     "start": 15.32,
+     "end": 15.58
+    },
+    {
+     "word": " 54",
+     "start": 15.58,
+     "end": 16.04
+    },
+    {
+     "word": " miliar",
+     "start": 16.04,
+     "end": 16.92
+    },
+    {
+     "word": " sel",
+     "start": 16.92,
+     "end": 17.18
+    },
+    {
+     "word": " per",
+     "start": 17.18,
+     "end": 17.48
+    },
+    {
+     "word": " centimeter",
+     "start": 17.48,
+     "end": 17.8
+    },
+    {
+     "word": " kubik",
+     "start": 17.8,
+     "end": 18.3
+    },
+    {
+     "word": " jaringan",
+     "start": 18.3,
+     "end": 18.76
+    },
+    {
+     "word": " sponsor.",
+     "start": 18.76,
+     "end": 19.32
+    }
+   ]
+  },
+  {
+   "start": 19.84,
+   "end": 26.36,
+   "text": "Bakterinya tidak diam di situ. Sponsor yang sama lalu logo sokkan ke piring berikutnya, jadi bakterinya ikut menyebar.",
+   "words": [
+    {
+     "word": " Bakterinya",
+     "start": 19.84,
+     "end": 20.36
+    },
+    {
+     "word": " tidak",
+     "start": 20.36,
+     "end": 20.62
+    },
+    {
+     "word": " diam",
+     "start": 20.62,
+     "end": 20.82
+    },
+    {
+     "word": " di",
+     "start": 20.82,
+     "end": 20.96
+    },
+    {
+     "word": " situ.",
+     "start": 20.96,
+     "end": 21.24
+    },
+    {
+     "word": " Sponsor",
+     "start": 21.76,
+     "end": 22.12
+    },
+    {
+     "word": " yang",
+     "start": 22.12,
+     "end": 22.26
+    },
+    {
+     "word": " sama",
+     "start": 22.26,
+     "end": 22.58
+    },
+    {
+     "word": " lalu",
+     "start": 22.58,
+     "end": 22.86
+    },
+    {
+     "word": " logo",
+     "start": 22.86,
+     "end": 23.06
+    },
+    {
+     "word": " sokkan",
+     "start": 23.06,
+     "end": 23.44
+    },
+    {
+     "word": " ke",
+     "start": 23.44,
+     "end": 23.58
+    },
+    {
+     "word": " piring",
+     "start": 23.58,
+     "end": 23.74
+    },
+    {
+     "word": " berikutnya,",
+     "start": 23.74,
+     "end": 24.36
+    },
+    {
+     "word": " jadi",
+     "start": 24.58,
+     "end": 24.92
+    },
+    {
+     "word": " bakterinya",
+     "start": 24.92,
+     "end": 25.44
+    },
+    {
+     "word": " ikut",
+     "start": 25.44,
+     "end": 25.92
+    },
+    {
+     "word": " menyebar.",
+     "start": 25.92,
+     "end": 26.36
+    }
+   ]
+  },
+  {
+   "start": 27.02,
+   "end": 32.04,
+   "text": "Catatan jujurnya, angka itu kepadatan lokal tertinggi, bukan rata-rata semua spons.",
+   "words": [
+    {
+     "word": " Catatan",
+     "start": 27.02,
+     "end": 27.62
+    },
+    {
+     "word": " jujurnya,",
+     "start": 27.62,
+     "end": 28.18
+    },
+    {
+     "word": " angka",
+     "start": 28.4,
+     "end": 28.72
+    },
+    {
+     "word": " itu",
+     "start": 28.72,
+     "end": 28.92
+    },
+    {
+     "word": " kepadatan",
+     "start": 28.92,
+     "end": 29.36
+    },
+    {
+     "word": " lokal",
+     "start": 29.36,
+     "end": 29.7
+    },
+    {
+     "word": " tertinggi,",
+     "start": 29.7,
+     "end": 30.26
+    },
+    {
+     "word": " bukan",
+     "start": 30.5,
+     "end": 30.8
+    },
+    {
+     "word": " rata",
+     "start": 30.8,
+     "end": 31.08
+    },
+    {
+     "word": "-rata",
+     "start": 31.08,
+     "end": 31.3
+    },
+    {
+     "word": " semua",
+     "start": 31.3,
+     "end": 31.58
+    },
+    {
+     "word": " spons.",
+     "start": 31.58,
+     "end": 32.04
+    }
+   ]
+  },
+  {
+   "start": 32.62,
+   "end": 34.2,
+   "text": "Cara paling masuk akali itu sederhana.",
+   "words": [
+    {
+     "word": " Cara",
+     "start": 32.62,
+     "end": 32.94
+    },
+    {
+     "word": " paling",
+     "start": 32.94,
+     "end": 33.14
+    },
+    {
+     "word": " masuk",
+     "start": 33.14,
+     "end": 33.32
+    },
+    {
+     "word": " akali",
+     "start": 33.32,
+     "end": 33.66
+    },
+    {
+     "word": " itu",
+     "start": 33.66,
+     "end": 33.76
+    },
+    {
+     "word": " sederhana.",
+     "start": 33.76,
+     "end": 34.2
+    }
+   ]
+  },
+  {
+   "start": 34.92,
+   "end": 41.98,
+   "text": "Peras spons sampai kering setelah dipakai, jangan pakai spons yang sama buat meja dan piring, dan ganti spons secara berkala.",
+   "words": [
+    {
+     "word": " Peras",
+     "start": 34.92,
+     "end": 35.36
+    },
+    {
+     "word": " spons",
+     "start": 35.36,
+     "end": 35.7
+    },
+    {
+     "word": " sampai",
+     "start": 35.7,
+     "end": 35.96
+    },
+    {
+     "word": " kering",
+     "start": 35.96,
+     "end": 36.3
+    },
+    {
+     "word": " setelah",
+     "start": 36.3,
+     "end": 36.64
+    },
+    {
+     "word": " dipakai,",
+     "start": 36.64,
+     "end": 37.12
+    },
+    {
+     "word": " jangan",
+     "start": 37.5,
+     "end": 37.74
+    },
+    {
+     "word": " pakai",
+     "start": 37.74,
+     "end": 37.94
+    },
+    {
+     "word": " spons",
+     "start": 37.94,
+     "end": 38.24
+    },
+    {
+     "word": " yang",
+     "start": 38.24,
+     "end": 38.38
+    },
+    {
+     "word": " sama",
+     "start": 38.38,
+     "end": 38.72
+    },
+    {
+     "word": " buat",
+     "start": 38.72,
+     "end": 38.98
+    },
+    {
+     "word": " meja",
+     "start": 38.98,
+     "end": 39.3
+    },
+    {
+     "word": " dan",
+     "start": 39.3,
+     "end": 39.44
+    },
+    {
+     "word": " piring,",
+     "start": 39.44,
+     "end": 39.76
+    },
+    {
+     "word": " dan",
+     "start": 40.26,
+     "end": 40.32
+    },
+    {
+     "word": " ganti",
+     "start": 40.32,
+     "end": 40.82
+    },
+    {
+     "word": " spons",
+     "start": 40.82,
+     "end": 41.26
+    },
+    {
+     "word": " secara",
+     "start": 41.26,
+     "end": 41.52
+    },
+    {
+     "word": " berkala.",
+     "start": 41.52,
+     "end": 41.98
+    }
+   ]
+  },
+  {
+   "start": 42.26,
+   "end": 45.82,
+   "text": "Jangan tunggu sampai hancur. Spons di rumah lo, diganti tidak berapa lama.",
+   "words": [
+    {
+     "word": " Jangan",
+     "start": 42.26,
+     "end": 42.4
+    },
+    {
+     "word": " tunggu",
+     "start": 42.4,
+     "end": 42.66
+    },
+    {
+     "word": " sampai",
+     "start": 42.66,
+     "end": 42.84
+    },
+    {
+     "word": " hancur.",
+     "start": 42.84,
+     "end": 43.26
+    },
+    {
+     "word": " Spons",
+     "start": 43.8,
+     "end": 44.14
+    },
+    {
+     "word": " di",
+     "start": 44.14,
+     "end": 44.28
+    },
+    {
+     "word": " rumah",
+     "start": 44.28,
+     "end": 44.48
+    },
+    {
+     "word": " lo,",
+     "start": 44.48,
+     "end": 44.7
+    },
+    {
+     "word": " diganti",
+     "start": 44.96,
+     "end": 45.26
+    },
+    {
+     "word": " tidak",
+     "start": 45.26,
+     "end": 45.4
+    },
+    {
+     "word": " berapa",
+     "start": 45.4,
+     "end": 45.64
+    },
+    {
+     "word": " lama.",
+     "start": 45.64,
+     "end": 45.82
+    }
+   ]
+  },
+  {
+   "start": 46.36,
+   "end": 49.6,
+   "text": "Ceritain di komentar. Jangan lupa like, komen, dan follow.",
+   "words": [
+    {
+     "word": " Ceritain",
+     "start": 46.36,
+     "end": 46.84
+    },
+    {
+     "word": " di",
+     "start": 46.84,
+     "end": 46.94
+    },
+    {
+     "word": " komentar.",
+     "start": 46.94,
+     "end": 47.26
+    },
+    {
+     "word": " Jangan",
+     "start": 47.72,
+     "end": 47.92
+    },
+    {
+     "word": " lupa",
+     "start": 47.92,
+     "end": 48.12
+    },
+    {
+     "word": " like,",
+     "start": 48.12,
+     "end": 48.36
+    },
+    {
+     "word": " komen,",
+     "start": 48.78,
+     "end": 48.88
+    },
+    {
+     "word": " dan",
+     "start": 49.34,
+     "end": 49.38
+    },
+    {
+     "word": " follow.",
+     "start": 49.38,
+     "end": 49.6
+    }
+   ]
+  }
+ ]
+}

@@ -4077,3 +4077,104 @@ export const TELUR_JANGAN_DICUCI_CONFIG: ExplainerConfig = {
 
 export const TelurJanganDicuciExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: TELUR_JANGAN_DICUCI_CONFIG });
+
+export const SPONS_CUCI_PIRING_CONFIG: ExplainerConfig = {
+  id: "SponsCuciPiringExplainer",
+  audioPath: "audio/spons-cuci-piring/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 49.83,
+  hookLine1: "SPONS PALING",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "JOROK?",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: 54 MILIAR SEL PER CM KUBIK!",
+  sourceText: "Scientific Reports 2017",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Spons lo diganti tiap berapa lama?",
+    startSec: 43.8,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/spons-cuci-piring/scene1.jpg", startSec: 0, endSec: 5.72, panDirection: "in", callouts: [{ label: "SARANG BAKTERI", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "ISINYA MALAH KOTOR", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/spons-cuci-piring/scene2.jpg", startSec: 5.72, endSec: 11.52, panDirection: "right", callouts: [{ label: "PORI MENAHAN AIR", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "SISA MAKANAN TERJEBAK", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.2, accentColor: "#00F2FE" }] },
+    { imagePath: "images/spons-cuci-piring/scene3.jpg", startSec: 11.52, endSec: 19.84, panDirection: "in", callouts: [{ label: "54 MILIAR SEL", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "PER SENTIMETER KUBIK", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.2, accentColor: "#00F2FE" }] },
+    { imagePath: "images/spons-cuci-piring/scene4.jpg", startSec: 19.84, endSec: 27.02, panDirection: "left", callouts: [{ label: "BAKTERINYA TIDAK DIAM", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "IKUT MENYEBAR KE PIRING", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/spons-cuci-piring/scene5.jpg", startSec: 27.02, endSec: 34.92, panDirection: "right", callouts: [{ label: "KEPADATAN LOKAL TERTINGGI", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "BUKAN RATA-RATA", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/spons-cuci-piring/scene6.jpg", startSec: 34.92, endSec: 37.5, panDirection: "in", callouts: [{ label: "PERAS SAMPAI KERING", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/spons-cuci-piring/scene7.jpg", startSec: 37.5, endSec: 40.26, panDirection: "left", callouts: [{ label: "PISAHKAN MEJA DAN PIRING", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/spons-cuci-piring/scene8.jpg", startSec: 40.26, endSec: 49.83, panDirection: "in", callouts: [{ label: "GANTI SECARA BERKALA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 6.2, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.0, endSec: 1.88, text: "Spons lo bisa jadi sarang bakteri.", highlightWord: "sarang bakteri" },
+    { startSec: 2.5, endSec: 5.1, text: "Benda buat bersih-bersih, isinya malah kotor.", highlightWord: "malah kotor" },
+    { startSec: 5.72, endSec: 8.16, text: "Pori spons menahan air dan sisa makanan.", highlightWord: "sisa makanan" },
+    { startSec: 8.7, endSec: 10.88, text: "Itu rumah yang nyaman buat bakteri berkembang.", highlightWord: "bakteri berkembang" },
+    { startSec: 11.52, endSec: 19.32, text: "Studi di Scientific Reports menemukan kepadatan lokalnya bisa sampai lima puluh empat miliar sel per sentimeter kubik jaringan spons.", highlightWord: "lima puluh empat miliar sel" },
+    { startSec: 19.84, endSec: 21.24, text: "Bakterinya tidak diam di situ.", highlightWord: "tidak diam" },
+    { startSec: 21.76, endSec: 24.36, text: "Spons yang sama lalu lo gosokkan ke piring berikutnya.", highlightWord: "piring berikutnya" },
+    { startSec: 24.58, endSec: 26.36, text: "Jadi bakterinya ikut menyebar.", highlightWord: "ikut menyebar" },
+    { startSec: 27.02, endSec: 32.04, text: "Catatan jujurnya, angka itu kepadatan lokal tertinggi, bukan rata-rata semua spons.", highlightWord: "kepadatan lokal tertinggi" },
+    { startSec: 32.62, endSec: 34.2, text: "Cara paling masuk akal itu sederhana.", highlightWord: "sederhana" },
+    { startSec: 34.92, endSec: 37.12, text: "Peras spons sampai kering setelah dipakai.", highlightWord: "sampai kering" },
+    { startSec: 37.5, endSec: 39.76, text: "Jangan pakai spons yang sama buat meja dan piring.", highlightWord: "meja dan piring" },
+    { startSec: 40.26, endSec: 43.26, text: "Dan ganti spons secara berkala, jangan tunggu sampai hancur.", highlightWord: "secara berkala" },
+    { startSec: 43.8, endSec: 45.82, text: "Spons di rumah lo diganti tiap berapa lama?", highlightWord: "tiap berapa lama" },
+    { startSec: 46.36, endSec: 47.26, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 47.72, endSec: 49.6, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const SponsCuciPiringExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: SPONS_CUCI_PIRING_CONFIG });
+
+export const PEMUTIH_JANGAN_DICAMPUR_CONFIG: ExplainerConfig = {
+  id: "PemutihJanganDicampurExplainer",
+  audioPath: "audio/pemutih-jangan-dicampur/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 57.4,
+  hookLine1: "PEMUTIH JANGAN",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "DICAMPUR",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: BISA JADI GAS BERACUN!",
+  sourceText: "CDC; NIOSH",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah campur dua pembersih?",
+    startSec: 51.02,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/pemutih-jangan-dicampur/scene1.jpg", startSec: 0, endSec: 8.1, panDirection: "in", callouts: [{ label: "JANGAN DICAMPUR", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "BISA GAS BERACUN", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.2, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pemutih-jangan-dicampur/scene2.jpg", startSec: 8.1, endSec: 12.8, panDirection: "right", callouts: [{ label: "CUKA ATAU ASAM", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "KETEMU PEMUTIH", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pemutih-jangan-dicampur/scene3.jpg", startSec: 12.8, endSec: 15.68, panDirection: "in", callouts: [{ label: "GAS KLORIN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/pemutih-jangan-dicampur/scene4.jpg", startSec: 15.68, endSec: 19.32, panDirection: "left", callouts: [{ label: "AMONIA KETEMU PEMUTIH", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "GAS KLORAMIN", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pemutih-jangan-dicampur/scene5.jpg", startSec: 19.32, endSec: 31.28, panDirection: "right", callouts: [{ label: "MATA DAN PARU TERIRITASI", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "BEREAKSI BEGITU KETEMU", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 6.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pemutih-jangan-dicampur/scene6.jpg", startSec: 31.28, endSec: 37.58, panDirection: "in", callouts: [{ label: "SATU PRODUK SAJA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "BUKA VENTILASI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pemutih-jangan-dicampur/scene7.jpg", startSec: 37.58, endSec: 47.24, panDirection: "left", callouts: [{ label: "SESAK, KELUAR RUANGAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "KECUALI LABEL MENYURUH", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 6.2, accentColor: "#00F2FE" }] },
+    { imagePath: "images/pemutih-jangan-dicampur/scene8.jpg", startSec: 47.24, endSec: 57.4, panDirection: "in", callouts: [{ label: "JANGAN RESEP INTERNET", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 6.6, accentColor: "#70FF00" }] },
+  ],
+  subtitles: [
+    { startSec: 0.0, endSec: 3.14, text: "Pemutih jangan pernah dicampur pembersih lain.", highlightWord: "jangan pernah dicampur" },
+    { startSec: 3.72, endSec: 7.5, text: "Niatnya biar makin kinclong, hasilnya bisa gas beracun.", highlightWord: "gas beracun" },
+    { startSec: 8.1, endSec: 14.98, text: "Menurut CDC dan NIOSH, cuka atau asam lain yang dicampur pemutih menghasilkan gas klorin.", highlightWord: "gas klorin" },
+    { startSec: 15.68, endSec: 18.76, text: "Amonia yang dicampur pemutih menghasilkan gas kloramin.", highlightWord: "gas kloramin" },
+    { startSec: 19.32, endSec: 22.24, text: "Dua gas itu bisa mengiritasi mata dan paru.", highlightWord: "mata dan paru" },
+    { startSec: 22.7, endSec: 24.72, text: "Kasus beratnya bisa berakibat fatal.", highlightWord: "berakibat fatal" },
+    { startSec: 25.44, endSec: 30.8, text: "Masalahnya, dua produk yang sendiri-sendiri terasa biasa saja bisa bereaksi begitu ketemu.", highlightWord: "bereaksi begitu ketemu" },
+    { startSec: 31.28, endSec: 34.34, text: "Jadi pakai satu produk saja, sesuai labelnya.", highlightWord: "satu produk saja" },
+    { startSec: 34.84, endSec: 37.2, text: "Buka ventilasi atau jendela saat bersih-bersih.", highlightWord: "Buka ventilasi" },
+    { startSec: 37.58, endSec: 42.62, text: "Kalau sudah terlanjur kecampur dan napas mulai sesak, keluar ruangan dan cari bantuan medis.", highlightWord: "keluar ruangan" },
+    { startSec: 43.62, endSec: 46.78, text: "Pengecualiannya cuma kalau label produk memang menyuruh dicampur.", highlightWord: "label produk" },
+    { startSec: 47.24, endSec: 50.36, text: "Di luar itu, jangan coba-coba resep bersih-bersih dari internet.", highlightWord: "resep bersih-bersih" },
+    { startSec: 51.02, endSec: 53.38, text: "Lo pernah campur dua pembersih biar makin kinclong?", highlightWord: "campur dua pembersih" },
+    { startSec: 53.7, endSec: 54.64, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 55.12, endSec: 57.2, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const PemutihJanganDicampurExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: PEMUTIH_JANGAN_DICAMPUR_CONFIG });
