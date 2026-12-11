@@ -4799,3 +4799,200 @@ export const GARASI_CO_CONFIG: ExplainerConfig = {
 
 export const GarasiCoExplainer: React.FC = () =>
   React.createElement(Explainer3DReel, { config: GARASI_CO_CONFIG });
+
+export const HAZARD_HUJAN_CONFIG: ExplainerConfig = {
+  id: "HazardHujanExplainer",
+  audioPath: "audio/lampu-hazard-hujan-deras/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 52.36,
+  hookLine1: "HAZARD HUJAN",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "BAHAYA",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: HAZARD ARTINYA MOBIL BERHENTI ATAU MOGOK!",
+  sourceText: "AAA; UU 22 Tahun 2009",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo tim nyalain hazard pas hujan atau tim lampu utama saja?",
+    startSec: 43.94,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/lampu-hazard-hujan-deras/scene1.jpg", startSec: 0, endSec: 4.98, panDirection: "in", callouts: [{ label: "HAZARD HUJAN BAHAYA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/lampu-hazard-hujan-deras/scene2.jpg", startSec: 4.98, endSec: 7.96, panDirection: "right", callouts: [{ label: "JUSTRU MEMBINGUNGKAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/lampu-hazard-hujan-deras/scene3.jpg", startSec: 7.96, endSec: 16.84, panDirection: "in", callouts: [{ label: "BERHENTI ATAU MOGOK", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "SEIN BERKEDIP BERSAMAAN", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.7, accentColor: "#00F2FE" }] },
+    { imagePath: "images/lampu-hazard-hujan-deras/scene4.jpg", startSec: 16.84, endSec: 23.04, panDirection: "left", callouts: [{ label: "REM SUSAH DIBEDAKAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "TIDAK TAHU MELAMBAT", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/lampu-hazard-hujan-deras/scene5.jpg", startSec: 23.04, endSec: 33.96, panDirection: "right", callouts: [{ label: "HAZARD HANYA DARURAT", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "UU 22 TAHUN 2009", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/lampu-hazard-hujan-deras/scene6.jpg", startSec: 33.96, endSec: 38.7, panDirection: "in", callouts: [{ label: "LAMPU UTAMA SAJA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "JAGA JARAK LEBIH JAUH", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/lampu-hazard-hujan-deras/scene7.jpg", startSec: 38.7, endSec: 43.94, panDirection: "left", callouts: [{ label: "HUJAN TERLALU DERAS", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "MENEPI DULU", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/lampu-hazard-hujan-deras/scene8.jpg", startSec: 43.94, endSec: 52.36, panDirection: "in", callouts: [{ label: "TIM LAMPU UTAMA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.7, accentColor: "#00F2FE" }] },
+  ],
+  subtitles: [
+    { startSec: 0.0, endSec: 2.14, text: "Hujan deras jangan nyalain hazard.", highlightWord: "jangan nyalain hazard" },
+    { startSec: 2.74, endSec: 4.98, text: "Banyak pengemudi menyalakannya biar kelihatan.", highlightWord: "biar kelihatan" },
+    { startSec: 5.38, endSec: 7.96, text: "Padahal itu justru membingungkan mobil di belakang.", highlightWord: "membingungkan mobil di belakang" },
+    { startSec: 8.52, endSec: 12.08, text: "Hazard artinya mobil berhenti atau mogok, bukan sedang jalan.", highlightWord: "berhenti atau mogok" },
+    { startSec: 12.66, endSec: 16.84, text: "Lampu sein kiri kanan berkedip bersamaan, jadi lo tidak bisa memberi tanda belok.", highlightWord: "tidak bisa memberi tanda belok" },
+    { startSec: 17.32, endSec: 19.94, text: "Lampu rem juga jadi susah dibedakan dari kedipan itu.", highlightWord: "susah dibedakan" },
+    { startSec: 20.46, endSec: 23.04, text: "Pengemudi di belakang tidak tahu lo melambat atau berhenti.", highlightWord: "tidak tahu lo melambat" },
+    { startSec: 24.12, endSec: 27.66, text: "AAA menegaskan jangan menyalakan hazard sambil jalan.", highlightWord: "jangan menyalakan hazard sambil jalan" },
+    { startSec: 27.66, endSec: 33.96, text: "Undang Undang 22 Tahun 2009 mengatur hazard hanya untuk darurat, seperti mogok atau ganti ban.", highlightWord: "hanya untuk darurat" },
+    { startSec: 34.44, endSec: 38.7, text: "Nyalakan lampu utama, pelankan laju, dan jaga jarak lebih jauh.", highlightWord: "lampu utama" },
+    { startSec: 38.9, endSec: 43.32, text: "Kalau hujan terlalu deras sampai tidak kelihatan, menepi dan baru nyalakan hazard.", highlightWord: "menepi dan baru nyalakan hazard" },
+    { startSec: 43.94, endSec: 47.12, text: "Lo tim nyalain hazard pas hujan atau tim lampu utama saja?", highlightWord: "tim lampu utama saja" },
+    { startSec: 47.68, endSec: 48.52, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 49.08, endSec: 52.18, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const HazardHujanExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: HAZARD_HUJAN_CONFIG });
+
+export const AIRBAG_DASHBOARD_CONFIG: ExplainerConfig = {
+  id: "AirbagDashboardExplainer",
+  audioPath: "audio/kaki-di-dashboard-airbag/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 53.16,
+  hookLine1: "KAKI DI",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "DASHBOARD",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: AIRBAG LEBIH CEPAT DARI KEDIPAN MATA!",
+  sourceText: "NHTSA",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah lihat penumpang selonjoran di dashboard?",
+    startSec: 46.16,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/kaki-di-dashboard-airbag/scene1.jpg", startSec: 0, endSec: 6.34, panDirection: "in", callouts: [{ label: "KAKI DI DASHBOARD", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "KELIHATAN SANTAI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kaki-di-dashboard-airbag/scene2.jpg", startSec: 6.34, endSec: 11.28, panDirection: "right", callouts: [{ label: "KURANG DARI 1/20 DETIK", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/kaki-di-dashboard-airbag/scene3.jpg", startSec: 11.28, endSec: 18.36, panDirection: "in", callouts: [{ label: "300 KM PER JAM", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "AIRBAG HANTAM LUTUT", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 4.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kaki-di-dashboard-airbag/scene4.jpg", startSec: 18.36, endSec: 23.84, panDirection: "left", callouts: [{ label: "LUTUT KE WAJAH", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "TULANG PAHA PATAH", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kaki-di-dashboard-airbag/scene5.jpg", startSec: 23.84, endSec: 30.36, panDirection: "right", callouts: [{ label: "PULUHAN RIBU NYAWA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "HANYA YANG DUDUK BENAR", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kaki-di-dashboard-airbag/scene6.jpg", startSec: 30.36, endSec: 37.22, panDirection: "in", callouts: [{ label: "KASUS NYATA AMERIKA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "HIDUNG LENGAN PAHA PATAH", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kaki-di-dashboard-airbag/scene7.jpg", startSec: 37.22, endSec: 46.16, panDirection: "left", callouts: [{ label: "SABUK TIDAK BEKERJA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "KAKI KE LANTAI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.0, accentColor: "#00F2FE" }] },
+    { imagePath: "images/kaki-di-dashboard-airbag/scene8.jpg", startSec: 46.16, endSec: 53.16, panDirection: "in", callouts: [{ label: "LO PERNAH LIHAT?", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.6, accentColor: "#00F2FE" }] },
+  ],
+  subtitles: [
+    { startSec: 0.0, endSec: 2.16, text: "Kaki di dashboard jangan coba coba.", highlightWord: "jangan coba coba" },
+    { startSec: 2.72, endSec: 6.34, text: "Kelihatannya santai, tapi airbag tidak kenal santai.", highlightWord: "tidak kenal santai" },
+    { startSec: 6.9, endSec: 11.28, text: "Airbag mengembang kurang dari seperdua puluh detik, lebih cepat dari kedipan mata.", highlightWord: "lebih cepat dari kedipan mata" },
+    { startSec: 11.88, endSec: 14.46, text: "Kecepatannya lebih dari tiga ratus kilometer per jam.", highlightWord: "tiga ratus kilometer per jam" },
+    { startSec: 15.12, endSec: 18.36, text: "Kalau kaki lo di dashboard, airbag menghantam lutut duluan.", highlightWord: "menghantam lutut duluan" },
+    { startSec: 18.86, endSec: 23.84, text: "Lutut terdorong ke wajah, paha terlipat ke panggul, dan tulang paha bisa patah.", highlightWord: "tulang paha bisa patah" },
+    { startSec: 24.38, endSec: 30.36, text: "NHTSA mencatat airbag menyelamatkan puluhan ribu nyawa, tapi hanya untuk penumpang yang duduk benar.", highlightWord: "puluhan ribu nyawa" },
+    { startSec: 30.92, endSec: 37.22, text: "Seorang penumpang di Amerika patah hidung, lengan, pergelangan kaki, dan tulang paha gara gara posisi ini.", highlightWord: "patah hidung, lengan, pergelangan kaki" },
+    { startSec: 37.74, endSec: 41.66, text: "Sabuk pengaman juga tidak bekerja benar karena pinggul terangkat dari kursi.", highlightWord: "tidak bekerja benar" },
+    { startSec: 42.26, endSec: 46.16, text: "Turunkan kaki ke lantai, duduk tegak, dan pakai sabuk dengan benar.", highlightWord: "pakai sabuk dengan benar" },
+    { startSec: 46.7, endSec: 48.88, text: "Lo pernah lihat penumpang selonjoran di dashboard?", highlightWord: "penumpang selonjoran di dashboard" },
+    { startSec: 49.32, endSec: 50.24, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 50.82, endSec: 52.94, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const AirbagDashboardExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: AIRBAG_DASHBOARD_CONFIG });
+
+export const HEADREST_CONFIG: ExplainerConfig = {
+  id: "HeadrestExplainer",
+  audioPath: "audio/headrest-terlalu-rendah-whiplash/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 53.88,
+  hookLine1: "HEADREST TERLALU",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "RENDAH",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: HEADREST ITU PENAHAN KEPALA!",
+  sourceText: "IIHS; Consumer Reports",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo pernah naik mobil yang headrestnya mentok di bawah?",
+    startSec: 50.46,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/headrest-terlalu-rendah-whiplash/scene1.jpg", startSec: 0, endSec: 5.9, panDirection: "in", callouts: [{ label: "HEADREST TERLALU RENDAH", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/headrest-terlalu-rendah-whiplash/scene2.jpg", startSec: 5.9, endSec: 9.38, panDirection: "right", callouts: [{ label: "BUKAN SANDARAN KEPALA", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/headrest-terlalu-rendah-whiplash/scene3.jpg", startSec: 9.38, endSec: 17.88, panDirection: "left", callouts: [{ label: "BADAN MAJU DULUAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "KEPALA TERTINGGAL", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/headrest-terlalu-rendah-whiplash/scene4.jpg", startSec: 17.88, endSec: 25.56, panDirection: "in", callouts: [{ label: "GERAKAN CAMBUK", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "LEHER MENANGGUNG SEMUA GAYA", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.5, accentColor: "#00F2FE" }] },
+    { imagePath: "images/headrest-terlalu-rendah-whiplash/scene5.jpg", startSec: 25.56, endSec: 38.32, panDirection: "right", callouts: [{ label: "CEDERA LEHER PALING SERING", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "PUNCAK SETINGGI PUNCAK KEPALA", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 5.8, accentColor: "#00F2FE" }] },
+    { imagePath: "images/headrest-terlalu-rendah-whiplash/scene6.jpg", startSec: 38.32, endSec: 45.6, panDirection: "left", callouts: [{ label: "KLAIM TURUN 37 PERSEN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "PABRIKAN NAIKKAN HEADREST", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.4, accentColor: "#00F2FE" }] },
+    { imagePath: "images/headrest-terlalu-rendah-whiplash/scene7.jpg", startSec: 45.6, endSec: 50.46, panDirection: "in", callouts: [{ label: "CEK HEADREST SEKARANG", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "HEADREST LO MENTOK?", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.1, accentColor: "#00F2FE" }] },
+    { imagePath: "images/headrest-terlalu-rendah-whiplash/scene8.jpg", startSec: 50.46, endSec: 53.88, panDirection: "right", callouts: [{ label: "CERITAIN DI KOMENTAR", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "JANGAN LUPA FOLLOW", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 1.3, accentColor: "#00F2FE" }] },
+  ],
+  subtitles: [
+    { startSec: 0.0, endSec: 1.92, text: "Headrest rendah bisa patahkan leher.", highlightWord: "patahkan leher" },
+    { startSec: 2.4, endSec: 5.4, text: "Namanya bukan sandaran kepala, tapi penahan kepala.", highlightWord: "penahan kepala" },
+    { startSec: 5.9, endSec: 8.9, text: "Fungsinya menahan kepala saat mobil ditabrak dari belakang.", highlightWord: "menahan kepala" },
+    { startSec: 9.38, endSec: 12.4, text: "Saat tabrakan, kursi mendorong badan lo ke depan duluan.", highlightWord: "ke depan duluan" },
+    { startSec: 12.82, endSec: 17.36, text: "Kepala tertinggal sepersekian detik, lalu terlempar ke belakang dan ke depan.", highlightWord: "terlempar ke belakang" },
+    { startSec: 17.88, endSec: 19.72, text: "Gerakan cambuk itu yang disebut whiplash.", highlightWord: "whiplash" },
+    { startSec: 20.4, endSec: 24.84, text: "Kalau headrest terlalu rendah, kepala tidak tertahan dan leher menanggung semua gaya.", highlightWord: "tidak tertahan" },
+    { startSec: 25.56, endSec: 30.92, text: "IIHS menyebut cedera leher sebagai cedera yang paling sering dilaporkan dalam klaim asuransi mobil.", highlightWord: "cedera yang paling sering" },
+    { startSec: 31.38, endSec: 37.86, text: "Aturannya gampang, puncak headrest setinggi puncak kepala dan jaraknya kurang dari sepuluh sentimeter dari belakang kepala.", highlightWord: "setinggi puncak kepala" },
+    { startSec: 38.32, endSec: 45.1, text: "Satu pabrikan yang menaikkan headrestnya mencatat klaim cedera leher turun sekitar tiga puluh tujuh persen pada pengemudi perempuan.", highlightWord: "tiga puluh tujuh persen" },
+    { startSec: 45.6, endSec: 47.16, text: "Cek headrest lo sekarang sebelum jalan.", highlightWord: "sebelum jalan" },
+    { startSec: 47.72, endSec: 50.08, text: "Lo pernah naik mobil yang headrestnya mentok di bawah?", highlightWord: "mentok di bawah" },
+    { startSec: 50.46, endSec: 51.12, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 51.74, endSec: 53.66, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const HeadrestExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: HEADREST_CONFIG });
+
+export const SABUK_BELAKANG_CONFIG: ExplainerConfig = {
+  id: "SabukBelakangExplainer",
+  audioPath: "audio/sabuk-belakang-tidak-dipakai/vo_riko.mp3",
+  bgmPath: "audio/bgm_ambient_bed.mp3",
+  bgmVolume: 0.5,
+  durationSec: 49.80,
+  hookLine1: "PENUMPANG BELAKANG",
+  hookLine1Color: "#FFFFFF",
+  hookLine2: "TERLEMPAR",
+  hookLine2Color: "#FFE600",
+  bottomBadge: "FAKTANYA: SOPIR BISA CELAKA KARENA PENUMPANG BELAKANG!",
+  sourceText: "Bose 2013; IIHS",
+  ctaBanner: {
+    actionText: "LIKE, KOMEN & FOLLOW!",
+    subText: "Lo selalu cek sabuk penumpang belakang sebelum jalan?",
+    startSec: 43.26,
+    accentColor: "#FFE600",
+  },
+  scenes: [
+    { imagePath: "images/sabuk-belakang-tidak-dipakai/scene1.jpg", startSec: 0, endSec: 4.28, panDirection: "in", callouts: [{ label: "PENUMPANG BELAKANG", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "SOPIR YANG CELAKA", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 1.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/sabuk-belakang-tidak-dipakai/scene2.jpg", startSec: 4.28, endSec: 8.86, panDirection: "right", callouts: [{ label: "BADAN TERUS MELAJU", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/sabuk-belakang-tidak-dipakai/scene3.jpg", startSec: 8.86, endSec: 12.16, panDirection: "in", callouts: [{ label: "BADAN JADI PROYEKTIL", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/sabuk-belakang-tidak-dipakai/scene4.jpg", startSec: 12.16, endSec: 16.24, panDirection: "left", callouts: [{ label: "HANTAM KURSI SOPIR", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "SOPIR TERDORONG KE SETIR", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 2.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/sabuk-belakang-tidak-dipakai/scene5.jpg", startSec: 16.24, endSec: 18.96, panDirection: "right", callouts: [{ label: "SABUK TAK TAHAN DORONGAN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }] },
+    { imagePath: "images/sabuk-belakang-tidak-dipakai/scene6.jpg", startSec: 18.96, endSec: 30.66, panDirection: "in", callouts: [{ label: "NAIK 137 PERSEN", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "HAMPIR 5X LIPAT", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 8.5, accentColor: "#00F2FE" }] },
+    { imagePath: "images/sabuk-belakang-tidak-dipakai/scene7.jpg", startSec: 30.66, endSec: 43.26, panDirection: "left", callouts: [{ label: "UU 22 TAHUN 2009", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "TABRAKAN TAK PILIH KURSI", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 6.6, accentColor: "#00F2FE" }] },
+    { imagePath: "images/sabuk-belakang-tidak-dipakai/scene8.jpg", startSec: 43.26, endSec: 49.80, panDirection: "in", callouts: [{ label: "SEMUA KLIK TERDENGAR", labelX: 38, labelY: 30, anchorX: 50, anchorY: 56, delaySec: 0.6, accentColor: "#FFE600" }, { label: "Ceritain di Komentar", labelX: 62, labelY: 62, anchorX: 62, anchorY: 50, delaySec: 3.4, accentColor: "#00F2FE" }] },
+  ],
+  subtitles: [
+    { startSec: 0.0, endSec: 1.28, text: "Penumpang belakang tidak pakai sabuk.", highlightWord: "tidak pakai sabuk" },
+    { startSec: 1.56, endSec: 4.28, text: "Yang celaka belum tentu dia, bisa jadi sopirnya.", highlightWord: "bisa jadi sopirnya" },
+    { startSec: 4.96, endSec: 8.86, text: "Saat tabrakan depan, mobil berhenti mendadak tapi badan terus melaju.", highlightWord: "badan terus melaju" },
+    { startSec: 9.58, endSec: 12.16, text: "Penumpang belakang yang tidak pakai sabuk terlempar ke depan.", highlightWord: "terlempar ke depan" },
+    { startSec: 12.72, endSec: 16.24, text: "Tubuhnya menghantam sandaran kursi sopir dan mendorong sopir ke setir.", highlightWord: "menghantam sandaran kursi sopir" },
+    { startSec: 16.88, endSec: 18.96, text: "Sabuk sopir tidak bisa menahan dorongan dari belakang.", highlightWord: "tidak bisa menahan" },
+    { startSec: 19.76, endSec: 24.7, text: "Studi Bose tahun dua ribu tiga belas mencatat peluang sopir meninggal naik seratus tiga puluh tujuh persen", highlightWord: "seratus tiga puluh tujuh persen" },
+    { startSec: 24.7, endSec: 26.88, text: "kalau penumpang di belakangnya tidak pakai sabuk.", highlightWord: "tidak pakai sabuk" },
+    { startSec: 27.5, endSec: 30.66, text: "Data Jepang bahkan mencatat risikonya naik hampir lima kali lipat.", highlightWord: "hampir lima kali lipat" },
+    { startSec: 31.12, endSec: 34.34, text: "Di Indonesia, Undang Undang 22 Tahun 2009", highlightWord: "Undang Undang 22 Tahun 2009" },
+    { startSec: 34.34, endSec: 36.72, text: "baru mewajibkan sabuk di kursi depan.", highlightWord: "mewajibkan sabuk di kursi depan" },
+    { startSec: 37.24, endSec: 38.94, text: "Tapi tabrakan tidak memilih kursi.", highlightWord: "tidak memilih kursi" },
+    { startSec: 39.6, endSec: 43.26, text: "Sebelum jalan, pastikan semua klik terdengar, termasuk kursi belakang.", highlightWord: "semua klik terdengar" },
+    { startSec: 43.76, endSec: 46.0, text: "Lo selalu cek sabuk penumpang belakang sebelum jalan?", highlightWord: "cek sabuk penumpang belakang" },
+    { startSec: 46.64, endSec: 47.38, text: "Ceritain di komentar.", highlightWord: "di komentar" },
+    { startSec: 47.98, endSec: 49.68, text: "Jangan lupa Like, Komen, dan Follow.", highlightWord: "Like, Komen" },
+  ],
+};
+
+export const SabukBelakangExplainer: React.FC = () =>
+  React.createElement(Explainer3DReel, { config: SABUK_BELAKANG_CONFIG });

@@ -214,6 +214,10 @@ import {
   JumperAkiExplainer,
   AnakMobilExplainer,
   GarasiCoExplainer,
+  HazardHujanExplainer,
+  AirbagDashboardExplainer,
+  HeadrestExplainer,
+  SabukBelakangExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1809,6 +1813,38 @@ export const RemotionRoot: React.FC = () => {
           id="GarasiCoExplainer"
           component={GarasiCoExplainer}
           durationInFrames={1556}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="HazardHujanExplainer"
+          component={HazardHujanExplainer}
+          durationInFrames={1571}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="AirbagDashboardExplainer"
+          component={AirbagDashboardExplainer}
+          durationInFrames={1595}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="HeadrestExplainer"
+          component={HeadrestExplainer}
+          durationInFrames={1617}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="SabukBelakangExplainer"
+          component={SabukBelakangExplainer}
+          durationInFrames={1494}
           fps={30}
           width={1080}
           height={1920}
