@@ -1,0 +1,31 @@
+// Timeline ban tubeless kena paku — kalimat dari WAV Piper asli (durasi ffprobe).
+// words: PROPOSIONAL per panjang kata (faster-whisper base tidak bisa
+// di VM ini — model.bin tidak ada di cache, unduh HF 403; Aturan §4
+// membolehkan estimasi proporsional, ditandai di sini).
+// Istilah Inggris (TUBELESS / INNER LINER / BEAD) teks layar saja,
+// tidak diucapkan; subtitle = teks VO asli.
+export interface DialogueWord { w: string; s: number; e: number }
+export interface DialogueLine {
+  id: number; text: string; start: number; dur: number; end: number;
+  words: DialogueWord[];
+}
+export const TOTAL_SEC = 48.269;
+export const TOTAL_FRAMES = 1449;
+export const DIALOGUE: DialogueLine[] = [
+  { id: 1, text: "Ban lo kena paku, kok aman.", start: 0.6, dur: 1.997, end: 2.597, words: [{"w": "Ban", "s": 0.0, "e": 0.3}, {"w": "lo", "s": 0.3, "e": 0.499}, {"w": "kena", "s": 0.499, "e": 0.899}, {"w": "paku,", "s": 0.899, "e": 1.298}, {"w": "kok", "s": 1.298, "e": 1.598}, {"w": "aman.", "s": 1.598, "e": 1.997}] },
+  { id: 2, text: "Padahal pakunya nancap di tengah tapak.", start: 2.997, dur: 2.554, end: 5.551, words: [{"w": "Padahal", "s": 0.0, "e": 0.542}, {"w": "pakunya", "s": 0.542, "e": 1.084}, {"w": "nancap", "s": 1.084, "e": 1.548}, {"w": "di", "s": 1.548, "e": 1.703}, {"w": "tengah", "s": 1.703, "e": 2.167}, {"w": "tapak.", "s": 2.167, "e": 2.554}] },
+  { id: 3, text: "Ini bukan ban lo yang sakti.", start: 5.951, dur: 1.997, end: 7.948, words: [{"w": "Ini", "s": 0.0, "e": 0.272}, {"w": "bukan", "s": 0.272, "e": 0.726}, {"w": "ban", "s": 0.726, "e": 0.998}, {"w": "lo", "s": 0.998, "e": 1.18}, {"w": "yang", "s": 1.18, "e": 1.543}, {"w": "sakti.", "s": 1.543, "e": 1.997}] },
+  { id: 4, text: "Pakunya sendiri yang menyumbat lubangnya rapat.", start: 8.348, dur: 2.74, end: 11.088, words: [{"w": "Pakunya", "s": 0.0, "e": 0.468}, {"w": "sendiri", "s": 0.468, "e": 0.936}, {"w": "yang", "s": 0.936, "e": 1.203}, {"w": "menyumbat", "s": 1.203, "e": 1.804}, {"w": "lubangnya", "s": 1.804, "e": 2.406}, {"w": "rapat.", "s": 2.406, "e": 2.74}] },
+  { id: 5, text: "Angin cuma rembes pelan mengelilingi paku.", start: 11.488, dur: 2.844, end: 14.332, words: [{"w": "Angin", "s": 0.0, "e": 0.395}, {"w": "cuma", "s": 0.395, "e": 0.711}, {"w": "rembes", "s": 0.711, "e": 1.185}, {"w": "pelan", "s": 1.185, "e": 1.58}, {"w": "mengelilingi", "s": 1.58, "e": 2.528}, {"w": "paku.", "s": 2.528, "e": 2.844}] },
+  { id: 6, text: "Ban ini memang tanpa ban dalam.", start: 14.732, dur: 2.125, end: 16.857, words: [{"w": "Ban", "s": 0.0, "e": 0.255}, {"w": "ini", "s": 0.255, "e": 0.51}, {"w": "memang", "s": 0.51, "e": 1.02}, {"w": "tanpa", "s": 1.02, "e": 1.445}, {"w": "ban", "s": 1.445, "e": 1.7}, {"w": "dalam.", "s": 1.7, "e": 2.125}] },
+  { id: 7, text: "Angin ditahan dinding ban dan velg.", start: 17.257, dur: 2.159, end: 19.417, words: [{"w": "Angin", "s": 0.0, "e": 0.372}, {"w": "ditahan", "s": 0.372, "e": 0.894}, {"w": "dinding", "s": 0.894, "e": 1.415}, {"w": "ban", "s": 1.415, "e": 1.638}, {"w": "dan", "s": 1.638, "e": 1.862}, {"w": "velg.", "s": 1.862, "e": 2.159}] },
+  { id: 8, text: "Tekanan angin menekan ban ke velg.", start: 19.817, dur: 2.218, end: 22.034, words: [{"w": "Tekanan", "s": 0.0, "e": 0.554}, {"w": "angin", "s": 0.554, "e": 0.95}, {"w": "menekan", "s": 0.95, "e": 1.505}, {"w": "ban", "s": 1.505, "e": 1.742}, {"w": "ke", "s": 1.742, "e": 1.901}, {"w": "velg.", "s": 1.901, "e": 2.218}] },
+  { id: 9, text: "Makin dipompa, segelnya makin rapat.", start: 22.434, dur: 2.45, end: 24.884, words: [{"w": "Makin", "s": 0.0, "e": 0.408}, {"w": "dipompa,", "s": 0.408, "e": 0.98}, {"w": "segelnya", "s": 0.98, "e": 1.633}, {"w": "makin", "s": 1.633, "e": 2.041}, {"w": "rapat.", "s": 2.041, "e": 2.45}] },
+  { id: 10, text: "Beda sama ban yang pakai dalaman.", start: 25.284, dur: 2.357, end: 27.641, words: [{"w": "Beda", "s": 0.0, "e": 0.349}, {"w": "sama", "s": 0.349, "e": 0.698}, {"w": "ban", "s": 0.698, "e": 0.96}, {"w": "yang", "s": 0.96, "e": 1.309}, {"w": "pakai", "s": 1.309, "e": 1.746}, {"w": "dalaman.", "s": 1.746, "e": 2.357}] },
+  { id: 11, text: "Sekali tertusuk, ban dalamnya bisa sobek.", start: 28.041, dur: 2.856, end: 30.897, words: [{"w": "Sekali", "s": 0.0, "e": 0.504}, {"w": "tertusuk,", "s": 0.504, "e": 1.176}, {"w": "ban", "s": 1.176, "e": 1.428}, {"w": "dalamnya", "s": 1.428, "e": 2.1}, {"w": "bisa", "s": 2.1, "e": 2.436}, {"w": "sobek.", "s": 2.436, "e": 2.856}] },
+  { id: 12, text: "Angin habis mendadak, motor langsung oleng.", start: 31.297, dur: 2.775, end: 34.071, words: [{"w": "Angin", "s": 0.0, "e": 0.385}, {"w": "habis", "s": 0.385, "e": 0.771}, {"w": "mendadak,", "s": 0.771, "e": 1.387}, {"w": "motor", "s": 1.387, "e": 1.773}, {"w": "langsung", "s": 1.773, "e": 2.389}, {"w": "oleng.", "s": 2.389, "e": 2.775}] },
+  { id: 13, text: "Makanya paku jangan dicabut di jalan.", start: 34.471, dur: 2.601, end: 37.072, words: [{"w": "Makanya", "s": 0.0, "e": 0.587}, {"w": "paku", "s": 0.587, "e": 0.923}, {"w": "jangan", "s": 0.923, "e": 1.426}, {"w": "dicabut", "s": 1.426, "e": 2.013}, {"w": "di", "s": 2.013, "e": 2.181}, {"w": "jalan.", "s": 2.181, "e": 2.601}] },
+  { id: 14, text: "Cabut paku, sumbatnya hilang, angin menyembur.", start: 37.472, dur: 2.937, end: 40.409, words: [{"w": "Cabut", "s": 0.0, "e": 0.386}, {"w": "paku,", "s": 0.386, "e": 0.696}, {"w": "sumbatnya", "s": 0.696, "e": 1.391}, {"w": "hilang,", "s": 1.391, "e": 1.855}, {"w": "angin", "s": 1.855, "e": 2.242}, {"w": "menyembur.", "s": 2.242, "e": 2.937}] },
+  { id: 15, text: "Jalan pelan saja ke tambal terdekat.", start: 40.809, dur: 2.322, end: 43.131, words: [{"w": "Jalan", "s": 0.0, "e": 0.387}, {"w": "pelan", "s": 0.387, "e": 0.774}, {"w": "saja", "s": 0.774, "e": 1.084}, {"w": "ke", "s": 1.084, "e": 1.238}, {"w": "tambal", "s": 1.238, "e": 1.703}, {"w": "terdekat.", "s": 1.703, "e": 2.322}] },
+  { id: 16, text: "Pernah kena paku tapi tetap jalan? Komen.", start: 43.531, dur: 2.937, end: 46.469, words: [{"w": "Pernah", "s": 0.0, "e": 0.534}, {"w": "kena", "s": 0.534, "e": 0.89}, {"w": "paku", "s": 0.89, "e": 1.246}, {"w": "tapi", "s": 1.246, "e": 1.602}, {"w": "tetap", "s": 1.602, "e": 2.047}, {"w": "jalan?", "s": 2.047, "e": 2.492}, {"w": "Komen.", "s": 2.492, "e": 2.937}] },
+];
