@@ -249,6 +249,7 @@ import { MotorBrebetExplainer } from "./projects/educational/video-motor-brebet-
 import { BanSerepExplainer } from "./projects/educational/video-ban-serep/BanSerepExplainer";
 import { RemBlongTurunanExplainer } from "./projects/educational/video-rem-blong-turunan/RemBlongTurunanExplainer";
 import { BanTubelessKenaPakuExplainer } from "./projects/educational/video-ban-tubeless-kena-paku/BanTubelessKenaPakuExplainer";
+import { VisorHelmBerembunExplainer } from "./projects/educational/video-visor-helm-berembun/VisorHelmBerembunExplainer";
 // Dipulihkan 2026-11-30: 5 import ini hilang (kemungkinan tertimpa overwrite
 // Root.tsx Muse-1), sehingga `npx remotion compositions` crash dengan
 // ReferenceError dan render GH run 46411363279 gagal di step plan.
@@ -2053,6 +2054,14 @@ export const RemotionRoot: React.FC = () => {
           id="BanTubelessKenaPakuExplainer"
           component={BanTubelessKenaPakuExplainer}
           durationInFrames={1449}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="VisorHelmBerembunExplainer"
+          component={VisorHelmBerembunExplainer}
+          durationInFrames={1413}
           fps={30}
           width={1080}
           height={1920}
