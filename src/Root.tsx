@@ -218,6 +218,12 @@ import {
   AirbagDashboardExplainer,
   HeadrestExplainer,
   SabukBelakangExplainer,
+  MaduBayiExplainer,
+  AyamMentahExplainer,
+  TanganSetirExplainer,
+  ParkirRumputExplainer,
+  MaticPExplainer,
+  KorekGasExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1847,6 +1853,54 @@ export const RemotionRoot: React.FC = () => {
           id="SabukBelakangExplainer"
           component={SabukBelakangExplainer}
           durationInFrames={1494}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="MaduBayiExplainer"
+          component={MaduBayiExplainer}
+          durationInFrames={1646}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="AyamMentahExplainer"
+          component={AyamMentahExplainer}
+          durationInFrames={1674}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="TanganSetirExplainer"
+          component={TanganSetirExplainer}
+          durationInFrames={1824}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="ParkirRumputExplainer"
+          component={ParkirRumputExplainer}
+          durationInFrames={1466}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="MaticPExplainer"
+          component={MaticPExplainer}
+          durationInFrames={1629}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="KorekGasExplainer"
+          component={KorekGasExplainer}
+          durationInFrames={1736}
           fps={30}
           width={1080}
           height={1920}
