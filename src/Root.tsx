@@ -224,6 +224,12 @@ import {
   ParkirRumputExplainer,
   MaticPExplainer,
   KorekGasExplainer,
+  BanKadaluarsaExplainer,
+  DagingBekuExplainer,
+  BantalJamurExplainer,
+  SingkongPahitExplainer,
+  AnakPangkuExplainer,
+  HelmKlikExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1905,6 +1911,54 @@ export const RemotionRoot: React.FC = () => {
           id="KorekGasExplainer"
           component={KorekGasExplainer}
           durationInFrames={1736}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="BanKadaluarsaExplainer"
+          component={BanKadaluarsaExplainer}
+          durationInFrames={1678}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="DagingBekuExplainer"
+          component={DagingBekuExplainer}
+          durationInFrames={1677}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="BantalJamurExplainer"
+          component={BantalJamurExplainer}
+          durationInFrames={1654}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="SingkongPahitExplainer"
+          component={SingkongPahitExplainer}
+          durationInFrames={1818}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="AnakPangkuExplainer"
+          component={AnakPangkuExplainer}
+          durationInFrames={1665}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="HelmKlikExplainer"
+          component={HelmKlikExplainer}
+          durationInFrames={1588}
           fps={30}
           width={1080}
           height={1920}
