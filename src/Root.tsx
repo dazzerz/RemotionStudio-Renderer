@@ -268,6 +268,7 @@ import { BanBaruLicinExplainer } from "./projects/educational/video-ban-baru-lic
 import { KnalpotKeluarAirExplainer } from "./projects/educational/video-knalpot-keluar-air/KnalpotKeluarAirExplainer";
 import { MotorMaticGredegExplainer } from "./projects/educational/video-motor-matic-gredeg/MotorMaticGredegExplainer";
 import { AkiBaruTekorExplainer } from "./projects/educational/video-aki-baru-tekor/AkiBaruTekorExplainer";
+import { StangGoyangExplainer } from "./projects/educational/video-stang-goyang/StangGoyangExplainer";
 // Dipulihkan 2026-11-30: 5 import ini hilang (kemungkinan tertimpa overwrite
 // Root.tsx Muse-1), sehingga `npx remotion compositions` crash dengan
 // ReferenceError dan render GH run 46411363279 gagal di step plan.
@@ -2224,6 +2225,14 @@ export const RemotionRoot: React.FC = () => {
           id="AkiBaruTekorExplainer"
           component={AkiBaruTekorExplainer}
           durationInFrames={1341}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="StangGoyangExplainer"
+          component={StangGoyangExplainer}
+          durationInFrames={1271}
           fps={30}
           width={1080}
           height={1920}
