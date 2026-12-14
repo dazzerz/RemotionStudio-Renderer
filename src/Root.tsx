@@ -230,6 +230,12 @@ import {
   SingkongPahitExplainer,
   AnakPangkuExplainer,
   HelmKlikExplainer,
+  MundurAnakExplainer,
+  BendaLepasExplainer,
+  BerhentiRelExplainer,
+  BukaPintuExplainer,
+  PoncoRodaExplainer,
+  KakiAnakExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -1962,6 +1968,54 @@ export const RemotionRoot: React.FC = () => {
           id="HelmKlikExplainer"
           component={HelmKlikExplainer}
           durationInFrames={1588}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="MundurAnakExplainer"
+          component={MundurAnakExplainer}
+          durationInFrames={1758}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="BendaLepasExplainer"
+          component={BendaLepasExplainer}
+          durationInFrames={1764}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="BerhentiRelExplainer"
+          component={BerhentiRelExplainer}
+          durationInFrames={1834}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="BukaPintuExplainer"
+          component={BukaPintuExplainer}
+          durationInFrames={1583}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="PoncoRodaExplainer"
+          component={PoncoRodaExplainer}
+          durationInFrames={1566}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="KakiAnakExplainer"
+          component={KakiAnakExplainer}
+          durationInFrames={1784}
           fps={30}
           width={1080}
           height={1920}
