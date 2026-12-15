@@ -236,6 +236,12 @@ import {
   BukaPintuExplainer,
   PoncoRodaExplainer,
   KakiAnakExplainer,
+  BanSerepKecilExplainer,
+  NozzleKlikExplainer,
+  SegitigaTolExplainer,
+  SandalPedalExplainer,
+  KnalpotBetisExplainer,
+  StandarSampingNaikExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -2017,6 +2023,54 @@ export const RemotionRoot: React.FC = () => {
           id="KakiAnakExplainer"
           component={KakiAnakExplainer}
           durationInFrames={1784}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="BanSerepKecilExplainer"
+          component={BanSerepKecilExplainer}
+          durationInFrames={1560}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="NozzleKlikExplainer"
+          component={NozzleKlikExplainer}
+          durationInFrames={1734}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="SegitigaTolExplainer"
+          component={SegitigaTolExplainer}
+          durationInFrames={1778}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="SandalPedalExplainer"
+          component={SandalPedalExplainer}
+          durationInFrames={1635}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="KnalpotBetisExplainer"
+          component={KnalpotBetisExplainer}
+          durationInFrames={1627}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="StandarSampingNaikExplainer"
+          component={StandarSampingNaikExplainer}
+          durationInFrames={1757}
           fps={30}
           width={1080}
           height={1920}
