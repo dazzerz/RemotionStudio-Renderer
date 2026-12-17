@@ -248,6 +248,9 @@ import {
   RantaiKendorExplainer,
   BautRodaExplainer,
   DerekMaticExplainer,
+  MicrosleepTolExplainer,
+  BakPickupExplainer,
+  LampuJauhExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -2127,6 +2130,30 @@ export const RemotionRoot: React.FC = () => {
           id="DerekMaticExplainer"
           component={DerekMaticExplainer}
           durationInFrames={1703}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="BakPickupExplainer"
+          component={BakPickupExplainer}
+          durationInFrames={1481}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="LampuJauhExplainer"
+          component={LampuJauhExplainer}
+          durationInFrames={1458}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="MicrosleepTolExplainer"
+          component={MicrosleepTolExplainer}
+          durationInFrames={1867}
           fps={30}
           width={1080}
           height={1920}
