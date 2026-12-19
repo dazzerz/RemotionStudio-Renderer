@@ -254,6 +254,9 @@ import {
   LampuRemMotorExplainer,
   KacaBerembunExplainer,
   PintuBagasiExplainer,
+  MundurTolExplainer,
+  ParkirTanjakanExplainer,
+  AnakDekMotorExplainer,
 } from "./projects/educational/explainer-reels/explainerData";
 import { CintaTanpaKataExplainer } from "./projects/educational/video-relate-5/CintaTanpaKataExplainer";
 import { GajianCepatHabisExplainer } from "./projects/educational/video-relate-5/GajianCepatHabisExplainer";
@@ -2181,6 +2184,30 @@ export const RemotionRoot: React.FC = () => {
           id="PintuBagasiExplainer"
           component={PintuBagasiExplainer}
           durationInFrames={1470}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="MundurTolExplainer"
+          component={MundurTolExplainer}
+          durationInFrames={1494}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="ParkirTanjakanExplainer"
+          component={ParkirTanjakanExplainer}
+          durationInFrames={1854}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="AnakDekMotorExplainer"
+          component={AnakDekMotorExplainer}
+          durationInFrames={1495}
           fps={30}
           width={1080}
           height={1920}
